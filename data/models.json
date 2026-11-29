@@ -27,7 +27,7 @@
     {
       "id": "aime",
       "inEci": true,
-      "models": 221,
+      "models": 222,
       "randomBaseline": 0.1,
       "releaseDate": "2024-12-19",
       "scoreCeiling": 100,
@@ -99,7 +99,7 @@
     {
       "id": "arc_ai2",
       "inEci": true,
-      "models": 16,
+      "models": 17,
       "randomBaseline": 25,
       "releaseDate": "2018-03-14",
       "scoreCeiling": 100,
@@ -195,7 +195,7 @@
     {
       "id": "balrog",
       "inEci": true,
-      "models": 49,
+      "models": 50,
       "randomBaseline": 0,
       "releaseDate": "2024-11-20",
       "scoreCeiling": 100,
@@ -207,7 +207,7 @@
     {
       "id": "bbh",
       "inEci": true,
-      "models": 15,
+      "models": 16,
       "randomBaseline": 25,
       "releaseDate": "2022-10-17",
       "scoreCeiling": 100,
@@ -375,7 +375,7 @@
     {
       "id": "dtbench",
       "inEci": true,
-      "models": 229,
+      "models": 230,
       "randomBaseline": 40,
       "releaseDate": "2026-08-12",
       "scoreCeiling": 100,
@@ -399,7 +399,7 @@
     {
       "id": "eci",
       "inEci": false,
-      "models": 225,
+      "models": 226,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -579,7 +579,7 @@
     {
       "id": "gpqa_diamond",
       "inEci": true,
-      "models": 223,
+      "models": 224,
       "randomBaseline": 25,
       "releaseDate": "2023-11-20",
       "scoreCeiling": 97,
@@ -615,7 +615,7 @@
     {
       "id": "hella_swag",
       "inEci": true,
-      "models": 14,
+      "models": 15,
       "randomBaseline": 25,
       "releaseDate": "2019-05-19",
       "scoreCeiling": 100,
@@ -711,7 +711,7 @@
     {
       "id": "lmca",
       "inEci": true,
-      "models": 213,
+      "models": 214,
       "randomBaseline": 0,
       "releaseDate": "2026-08-12",
       "scoreCeiling": 85,
@@ -723,7 +723,7 @@
     {
       "id": "math_level_5",
       "inEci": true,
-      "models": 94,
+      "models": 95,
       "randomBaseline": 0,
       "releaseDate": "2021-03-05",
       "scoreCeiling": 100,
@@ -735,7 +735,7 @@
     {
       "id": "metr_time_horizons",
       "inEci": true,
-      "models": 54,
+      "models": 55,
       "randomBaseline": null,
       "releaseDate": "2025-03-19",
       "scoreCeiling": null,
@@ -783,7 +783,7 @@
     {
       "id": "mmlu",
       "inEci": true,
-      "models": 48,
+      "models": 49,
       "randomBaseline": 25,
       "releaseDate": "2020-09-07",
       "scoreCeiling": 100,
@@ -855,7 +855,7 @@
     {
       "id": "piqa",
       "inEci": true,
-      "models": 16,
+      "models": 17,
       "randomBaseline": 50,
       "releaseDate": "2019-11-26",
       "scoreCeiling": 100,
@@ -1155,7 +1155,7 @@
     {
       "id": "the_agent_company",
       "inEci": true,
-      "models": 24,
+      "models": 25,
       "randomBaseline": 0,
       "releaseDate": "2024-12-18",
       "scoreCeiling": 100,
@@ -1167,7 +1167,7 @@
     {
       "id": "trivia_qa",
       "inEci": true,
-      "models": 16,
+      "models": 17,
       "randomBaseline": 0,
       "releaseDate": "2017-05-09",
       "scoreCeiling": 100,
@@ -1227,7 +1227,7 @@
     {
       "id": "weirdml",
       "inEci": true,
-      "models": 151,
+      "models": 152,
       "randomBaseline": 0,
       "releaseDate": "2025-01-16",
       "scoreCeiling": 100,
@@ -1251,7 +1251,7 @@
     {
       "id": "wino_grande",
       "inEci": true,
-      "models": 19,
+      "models": 20,
       "randomBaseline": 50,
       "releaseDate": "2019-07-24",
       "scoreCeiling": 100,
@@ -1261,7 +1261,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-11-28T13:41:30.453Z",
+  "generatedAt": "2026-11-29T01:42:42.175Z",
   "models": [
     {
       "benchmarks": {
@@ -1801,8 +1801,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.12,
-        "inputPerMTok": 0.24,
-        "outputPerMTok": 0.48
+        "inputPerMTok": 0.351,
+        "outputPerMTok": 0.555
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -1960,13 +1960,14 @@
         "pricing.outputPerMTok": "openrouter",
         "releaseDate": "epoch.ai",
         "releaseDatePrecision": "epoch.ai",
+        "retiredAt": "derived",
         "scores": "derived",
         "trainingComputeFlop": "epoch.ai",
         "vendorId": "derived"
       },
       "releaseDate": "2024-09-19",
       "releaseDatePrecision": "day",
-      "retiredAt": null,
+      "retiredAt": "2026-11-29",
       "scores": [
         {
           "attribution": "third-party",
@@ -3401,6 +3402,218 @@
     },
     {
       "benchmarks": {
+        "aime": 8.06,
+        "arc_agi_2": null,
+        "eci": 127.19,
+        "fiction_live": null,
+        "gpqa_diamond": 49.15,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": false,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 131072,
+      "firstSeenAt": "2026-11-29T01:42:42.175Z",
+      "id": "alibaba/qwen2.5-72b-instruct",
+      "knowledgeCutoff": null,
+      "license": "LicenseRef-Qwen",
+      "maxOutput": 8192,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen2.5 72B Instruct",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 72.71
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": 0.36,
+        "outputPerMTok": 0.4
+      },
+      "provenance": {
+        "benchmarks.aime": "epoch.ai",
+        "benchmarks.eci": "epoch.ai",
+        "benchmarks.gpqa_diamond": "epoch.ai",
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "scores": "derived",
+        "trainingComputeFlop": "epoch.ai",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2024-09-19",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [
+        {
+          "attribution": "third-party",
+          "league": "aime",
+          "score": 8.06,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_ai2",
+          "score": 94.5,
+          "source": "epoch.ai",
+          "sourceUrl": "http://arxiv.org/abs/2412.19437",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "balrog",
+          "score": 16.2,
+          "source": "epoch.ai",
+          "sourceUrl": "https://balrogai.com/",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "bbh",
+          "score": 79.8,
+          "source": "epoch.ai",
+          "sourceUrl": "https://arxiv.org/pdf/2412.19437",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "dtbench",
+          "score": 62.93,
+          "source": "epoch.ai",
+          "sourceUrl": "https://conceptualreasoning.ai/dtbench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "eci",
+          "score": 127.19,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "gpqa_diamond",
+          "score": 49.15,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "hella_swag",
+          "score": 84.8,
+          "source": "epoch.ai",
+          "sourceUrl": "https://arxiv.org/pdf/2412.19437",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "lmca",
+          "score": 13.42,
+          "source": "epoch.ai",
+          "sourceUrl": "https://conceptualreasoning.ai/lmca",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "math_level_5",
+          "score": 63.17,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "metr_time_horizons",
+          "score": 5.17,
+          "source": "epoch.ai",
+          "sourceUrl": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+          "unit": "minutes"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mmlu",
+          "score": 85.3,
+          "source": "epoch.ai",
+          "sourceUrl": "http://arxiv.org/abs/2412.08905",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "piqa",
+          "score": 82.6,
+          "source": "epoch.ai",
+          "sourceUrl": "http://arxiv.org/abs/2412.19437",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "the_agent_company",
+          "score": 5.7,
+          "source": "epoch.ai",
+          "sourceUrl": "https://github.com/TheAgentCompany/experiments/tree/main/evaluation/1.0.0/20241217_OpenHands-0.14.2-qwen2.5-72b",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "trivia_qa",
+          "score": 71.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://arxiv.org/pdf/2412.19437",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "weirdml",
+          "score": 15.97,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "wino_grande",
+          "score": 82.3,
+          "source": "epoch.ai",
+          "sourceUrl": "https://arxiv.org/pdf/2412.19437",
+          "unit": "pct"
+        }
+      ],
+      "slug": "alibaba-qwen2-5-72b-instruct",
+      "trainingComputeFlop": 7.8e+24,
+      "vendorId": "alibaba"
+    },
+    {
+      "benchmarks": {
         "aime": 2.5,
         "arc_agi_2": null,
         "eci": null,
@@ -3743,10 +3956,10 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
-        "reasoning": null,
+        "promptCaching": true,
+        "reasoning": true,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": true
       },
       "coding": [
         {
@@ -3758,12 +3971,12 @@
           "unit": "pct"
         }
       ],
-      "contextWindow": 40960,
+      "contextWindow": 131072,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "alibaba/qwen3-14b",
       "knowledgeCutoff": null,
-      "license": null,
-      "maxOutput": 16384,
+      "license": "Apache-2.0",
+      "maxOutput": 32768,
       "modalities": {
         "input": [
           "text"
@@ -3773,15 +3986,15 @@
         ]
       },
       "name": "Qwen3 14B",
-      "openWeights": null,
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "totalB": 14
+        "confidence": "exact",
+        "totalB": 14.77
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": 0.12,
+        "cachedInputPerMTok": 0.04,
+        "inputPerMTok": 0.07472374,
         "outputPerMTok": 0.24
       },
       "provenance": {
@@ -3789,16 +4002,21 @@
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
         "coding": "derived",
-        "contextWindow": "openrouter",
-        "maxOutput": "openrouter",
-        "modalities": "openrouter",
-        "name": "derived",
-        "params.totalB": "derived",
-        "pricing.inputPerMTok": "openrouter",
-        "pricing.outputPerMTok": "openrouter",
-        "releaseDate": "epoch.ai",
-        "releaseDatePrecision": "epoch.ai",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
         "scores": "derived",
         "trainingComputeFlop": "epoch.ai",
         "vendorId": "derived"
@@ -5828,8 +6046,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.039,
-        "inputPerMTok": 0.07,
-        "outputPerMTok": 0.18
+        "inputPerMTok": 0.195,
+        "outputPerMTok": 0.47
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -6125,8 +6343,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.014,
-        "inputPerMTok": 0.1,
-        "outputPerMTok": 0.4
+        "inputPerMTok": 0.10461323,
+        "outputPerMTok": 0.41845294
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -7937,32 +8155,33 @@
       },
       "capabilities": {
         "promptCaching": true,
-        "reasoning": null,
+        "reasoning": false,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": true
       },
       "coding": [],
       "contextWindow": 262144,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "alibaba/qwen3-vl-8b-instruct",
       "knowledgeCutoff": null,
-      "license": null,
-      "maxOutput": 235929,
+      "license": "Apache-2.0",
+      "maxOutput": 32768,
       "modalities": {
         "input": [
           "image",
-          "text"
+          "text",
+          "video"
         ],
         "output": [
           "text"
         ]
       },
       "name": "Qwen3 VL 8B Instruct",
-      "openWeights": null,
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "totalB": 8
+        "confidence": "exact",
+        "totalB": 8.77
       },
       "pricing": {
         "cachedInputPerMTok": 0.12,
@@ -7971,14 +8190,18 @@
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
-        "contextWindow": "openrouter",
-        "maxOutput": "openrouter",
-        "modalities": "openrouter",
-        "name": "derived",
-        "params.totalB": "derived",
-        "pricing.cachedInputPerMTok": "openrouter",
-        "pricing.inputPerMTok": "openrouter",
-        "pricing.outputPerMTok": "openrouter",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "openrouter",
         "releaseDatePrecision": "openrouter",
         "vendorId": "derived"
@@ -29784,6 +30007,71 @@
         "toolCall": false
       },
       "coding": [],
+      "contextWindow": 4000,
+      "firstSeenAt": "2026-11-29T01:42:42.175Z",
+      "id": "bytedance-seed/seed-translation",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 3000,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Seed Translation",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2025-09-15",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "bytedance-seed-seed-translation",
+      "trainingComputeFlop": null,
+      "vendorId": "bytedance-seed"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": false
+      },
+      "coding": [],
       "contextWindow": null,
       "firstSeenAt": "2026-10-06T13:47:17.099Z",
       "id": "bytedance-seed/seedance-2.0",
@@ -29913,17 +30201,17 @@
       },
       "capabilities": {
         "promptCaching": true,
-        "reasoning": null,
+        "reasoning": false,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": false
       },
       "coding": [],
       "contextWindow": 128000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "bytedance-seed/ui-tars-1.5-7b",
       "knowledgeCutoff": null,
-      "license": null,
-      "maxOutput": 2048,
+      "license": "Apache-2.0",
+      "maxOutput": 128000,
       "modalities": {
         "input": [
           "image",
@@ -29933,12 +30221,12 @@
           "text"
         ]
       },
-      "name": "UI Tars 1.5 7B",
-      "openWeights": null,
+      "name": "UI-TARS 1.5 7B",
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "totalB": 7
+        "confidence": "exact",
+        "totalB": 8.29
       },
       "pricing": {
         "cachedInputPerMTok": 0.1,
@@ -29947,19 +30235,23 @@
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
-        "contextWindow": "openrouter",
-        "maxOutput": "openrouter",
-        "modalities": "openrouter",
-        "name": "derived",
-        "params.totalB": "derived",
-        "pricing.cachedInputPerMTok": "openrouter",
-        "pricing.inputPerMTok": "openrouter",
-        "pricing.outputPerMTok": "openrouter",
-        "releaseDate": "openrouter",
-        "releaseDatePrecision": "openrouter",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
       },
-      "releaseDate": "2025-07-22",
+      "releaseDate": "2025-04-16",
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [],
@@ -33687,8 +33979,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.05977899,
-        "inputPerMTok": 0.7,
-        "outputPerMTok": 2.4
+        "inputPerMTok": 0.59778991,
+        "outputPerMTok": 2.39115964
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -39149,7 +39441,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.2,
-        "outputPerMTok": 0.74
+        "outputPerMTok": 0.66
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -39504,7 +39796,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.27,
-        "outputPerMTok": 1.08
+        "outputPerMTok": 1
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -55114,11 +55406,12 @@
         "pricing.outputPerMTok": "openrouter",
         "releaseDate": "vercel-gateway",
         "releaseDatePrecision": "vercel-gateway",
+        "retiredAt": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-10-13",
       "releaseDatePrecision": "day",
-      "retiredAt": null,
+      "retiredAt": "2026-11-29",
       "scores": [],
       "slug": "liquid-lfm-2-5-24b-a2b",
       "trainingComputeFlop": null,
@@ -55255,6 +55548,77 @@
       "retiredAt": null,
       "scores": [],
       "slug": "liquid-lfm2-24b-a2b",
+      "trainingComputeFlop": null,
+      "vendorId": "liquid"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 131072,
+      "firstSeenAt": "2026-11-29T01:42:42.175Z",
+      "id": "liquid/lfm2.5-24b-a2b",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 131072,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "LFM2.5 24B A2B",
+      "openWeights": true,
+      "params": {
+        "activeB": 2,
+        "confidence": "exact",
+        "totalB": 23.97
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.025,
+        "inputPerMTok": 0.05,
+        "outputPerMTok": 0.7
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.activeB": "derived",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-10-13",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "liquid-lfm2-5-24b-a2b",
       "trainingComputeFlop": null,
       "vendorId": "liquid"
     },
@@ -56576,8 +56940,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.02,
-        "outputPerMTok": 0.02
+        "inputPerMTok": 0.01,
+        "outputPerMTok": 0.01
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -60584,17 +60948,17 @@
       },
       "capabilities": {
         "promptCaching": false,
-        "reasoning": null,
+        "reasoning": false,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": false
       },
       "coding": [],
       "contextWindow": 16384,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "microsoft/phi-4",
-      "knowledgeCutoff": null,
-      "license": null,
-      "maxOutput": 14745,
+      "knowledgeCutoff": "2024-06",
+      "license": "MIT",
+      "maxOutput": 16384,
       "modalities": {
         "input": [
           "text"
@@ -60603,14 +60967,12 @@
           "text"
         ]
       },
-      "name": "PHI 4",
-      "openWeights": null,
+      "name": "Phi-4",
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 1,
-        "sizeTierBasis": "price",
-        "totalB": null
+        "confidence": "exact",
+        "totalB": 14.66
       },
       "pricing": {
         "cachedInputPerMTok": null,
@@ -60622,15 +60984,20 @@
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
-        "contextWindow": "openrouter",
-        "maxOutput": "openrouter",
-        "modalities": "openrouter",
-        "name": "derived",
-        "params.sizeTier": "derived",
-        "pricing.inputPerMTok": "openrouter",
-        "pricing.outputPerMTok": "openrouter",
-        "releaseDate": "epoch.ai",
-        "releaseDatePrecision": "epoch.ai",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
         "scores": "derived",
         "trainingComputeFlop": "epoch.ai",
         "vendorId": "derived"
@@ -71226,7 +71593,7 @@
         "totalB": 1014.69
       },
       "pricing": {
-        "cachedInputPerMTok": 0.15,
+        "cachedInputPerMTok": 0.3,
         "inputPerMTok": 0.57971014,
         "outputPerMTok": 2.5
       },
@@ -75070,7 +75437,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.1,
         "inputPerMTok": 0.5,
-        "outputPerMTok": 2.2
+        "outputPerMTok": 2.15
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -94275,7 +94642,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.015,
         "inputPerMTok": 0.05,
-        "outputPerMTok": 0.194
+        "outputPerMTok": 0.2
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -101455,6 +101822,208 @@
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": false
+      },
+      "coding": [],
+      "contextWindow": 8192,
+      "firstSeenAt": "2026-11-29T01:42:42.175Z",
+      "id": "tencent/hy-mt3-1.8b",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 4096,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy-MT3-1.8B",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 1.79
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-24",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "tencent-hy-mt3-1-8b",
+      "trainingComputeFlop": null,
+      "vendorId": "tencent"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": false
+      },
+      "coding": [],
+      "contextWindow": 8192,
+      "firstSeenAt": "2026-11-29T01:42:42.175Z",
+      "id": "tencent/hy-mt3-30b-a3b",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 4096,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy-MT3-30B-A3B",
+      "openWeights": true,
+      "params": {
+        "activeB": 3,
+        "confidence": "exact",
+        "totalB": 30.06
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.activeB": "derived",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-24",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "tencent-hy-mt3-30b-a3b",
+      "trainingComputeFlop": null,
+      "vendorId": "tencent"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": false
+      },
+      "coding": [],
+      "contextWindow": 8192,
+      "firstSeenAt": "2026-11-29T01:42:42.175Z",
+      "id": "tencent/hy-mt3-7b",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 4096,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy-MT3-7B",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 7.5
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-24",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "tencent-hy-mt3-7b",
+      "trainingComputeFlop": null,
+      "vendorId": "tencent"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
         "swe_bench_pro": 57.9,
         "swe_bench_vendor": 78,
         "swe_bench_verified": null,
@@ -102915,6 +103484,76 @@
       "slug": "thinkingmachines-inkling-small",
       "trainingComputeFlop": null,
       "vendorId": "thinkingmachines"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": false,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 163840,
+      "firstSeenAt": "2026-11-29T01:42:42.175Z",
+      "id": "tngtech/deepseek-tng-r1t2-chimera",
+      "knowledgeCutoff": null,
+      "license": "MIT",
+      "maxOutput": 163840,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek R1T2 Chimera",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 680.57
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 1.2
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2025-07-02",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "tngtech-deepseek-tng-r1t2-chimera",
+      "trainingComputeFlop": null,
+      "vendorId": "tngtech"
     },
     {
       "benchmarks": {
@@ -109541,8 +110180,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.0071,
-        "inputPerMTok": 0.522,
-        "outputPerMTok": 1.7143
+        "inputPerMTok": 0.48,
+        "outputPerMTok": 1.044
       },
       "provenance": {
         "benchmarks.swe_bench_pro": "models.dev",
@@ -114182,42 +114821,42 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-11-28T13:41:30.453Z",
+      "fetchedAt": "2026-11-29T01:42:42.175Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-11-28T13:41:30.453Z",
+      "fetchedAt": "2026-11-29T01:42:42.175Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 345 行；去重后 432 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-11-28T13:41:30.453Z",
-      "note": "请求 335 个开源模型，成功 334，失败 1",
+      "fetchedAt": "2026-11-29T01:42:42.175Z",
+      "note": "请求 345 个开源模型，成功 344，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-11-28T13:41:30.453Z",
+      "fetchedAt": "2026-11-29T01:42:42.175Z",
       "note": "7193 条（对话类 4948 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-11-28T13:41:30.453Z",
+      "fetchedAt": "2026-11-29T01:42:42.175Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-11-28T13:41:30.453Z",
+      "fetchedAt": "2026-11-29T01:42:42.175Z",
       "note": "7/7 个分榜，共 354 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-11-28T13:41:30.453Z",
-      "note": "models.json 650 条；api.json 327 provider / 10077 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-11-29T01:42:42.175Z",
+      "note": "models.json 661 条；api.json 327 provider / 10116 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-11-28T13:41:30.453Z",
+      "fetchedAt": "2026-11-29T01:42:42.175Z",
       "note": "476 条；已剔除 artificial_analysis 218 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -114227,7 +114866,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-11-28T13:41:30.453Z",
+      "fetchedAt": "2026-11-29T01:42:42.175Z",
       "note": "522 条（language 322 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
@@ -115022,6 +115661,16 @@
       "motif": "gear",
       "name": "Thinking Machines",
       "nameZh": "Thinking Machines"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": null,
+      "id": "tngtech",
+      "motif": "wanderer",
+      "name": "Tngtech",
+      "nameZh": "Tngtech"
     },
     {
       "accentColor": "#f27a1a",
