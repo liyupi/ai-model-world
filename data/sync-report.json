@@ -121,7 +121,7 @@
     "promotedDiscoveries": 78,
     "quickPromotedDiscoveries": 21,
     "releaseDateOutliersDropped": 23,
-    "resurrected": 1,
+    "resurrected": 0,
     "retiredThisRun": 53,
     "retiredTotal": 53,
     "vendors": 94
@@ -183,8 +183,8 @@
       "total": 810
     },
     "capabilities.promptCaching": {
-      "filled": 669,
-      "pct": 82.6,
+      "filled": 668,
+      "pct": 82.5,
       "total": 810
     },
     "capabilities.reasoning": {
@@ -288,18 +288,18 @@
       "total": 810
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 494,
-      "pct": 61,
+      "filled": 493,
+      "pct": 60.9,
       "total": 810
     },
     "pricing.inputPerMTok": {
-      "filled": 669,
-      "pct": 82.6,
+      "filled": 668,
+      "pct": 82.5,
       "total": 810
     },
     "pricing.outputPerMTok": {
-      "filled": 659,
-      "pct": 81.4,
+      "filled": 658,
+      "pct": 81.2,
       "total": 810
     },
     "releaseDate": {
@@ -337,7 +337,7 @@
     "_note": "有分数的 CSV 行数，仅用于确认解析器读到了东西。**不是模型数，不要当覆盖率分母用**，见 epochMatch。",
     "aime": 316,
     "arc_agi_2": 311,
-    "eci": 238,
+    "eci": 239,
     "fiction_live": 40,
     "gpqa_diamond": 336,
     "swe_bench_verified": 35,
@@ -765,9 +765,9 @@
         "landed": 227,
         "multiplier": 1,
         "outOfRange": 0,
-        "rows": 263,
+        "rows": 264,
         "scoreColumn": "eci",
-        "scored": 238,
+        "scored": 239,
         "selfRun": true,
         "supersededBy": null,
         "unit": "index",
@@ -1632,8 +1632,8 @@
       "eci": {
         "landedModels": 227,
         "matchedModels": 156,
-        "upstreamModels": 220,
-        "upstreamRows": 238
+        "upstreamModels": 221,
+        "upstreamRows": 239
       },
       "fiction_live": {
         "landedModels": 46,
@@ -1904,7 +1904,7 @@
         "organization": "DeepSeek"
       }
     ],
-    "upstreamEntities": 433
+    "upstreamEntities": 434
   },
   "failures": [],
   "fallbackCoverage": {
@@ -1913,15 +1913,15 @@
       "contextWindow": 745,
       "maxOutput": 716,
       "modalities": 757,
-      "pricing.inputPerMTok": 630,
-      "pricing.outputPerMTok": 621
+      "pricing.inputPerMTok": 629,
+      "pricing.outputPerMTok": 620
     },
     "before": {
       "contextWindow": 664,
       "maxOutput": 634,
       "modalities": 679,
-      "pricing.inputPerMTok": 507,
-      "pricing.outputPerMTok": 500
+      "pricing.inputPerMTok": 506,
+      "pricing.outputPerMTok": 499
     },
     "bySource": {
       "contextWindow": {
@@ -1956,7 +1956,7 @@
     },
     "liveModels": 757
   },
-  "generatedAt": "2026-12-02T01:52:47.399Z",
+  "generatedAt": "2026-12-02T13:45:30.693Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2040,20 +2040,14 @@
       "zhipuai/glm-5.3-prime"
     ]
   },
-  "releaseDateConflicts": [
-    {
-      "from": "2025-12-28",
-      "id": "bytedance-seed/seed-1-8",
-      "to": "2025-12-18"
-    }
-  ],
+  "releaseDateConflicts": [],
   "sources": {
     "derived": {
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 345 行；去重后 433 个模型实体；合规拦截 1 个文件",
+      "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 345 行；去重后 434 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
@@ -2073,11 +2067,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 679 条；api.json 326 provider / 9793 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "note": "models.json 679 条；api.json 326 provider / 9798 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "note": "469 条；已剔除 artificial_analysis 214 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "465 条；已剔除 artificial_analysis 214 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -2085,7 +2079,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "note": "520 条（language 323 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "521 条（language 324 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -2201,7 +2195,5 @@
     "withFlop": 94
   },
   "vendorRegistrySource": "src/data/vendor-registry.ts",
-  "warnings": [
-    "1 个已存在模型的发布日期发生变化，已记入 data/sync-report.json 待审"
-  ]
+  "warnings": []
 }
