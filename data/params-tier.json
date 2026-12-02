@@ -1,6 +1,6 @@
 {
   "_note": "闭源模型的「体型」代理指标：输出价格档位 × 厂商命名档位合成的 1–5 档规模。这份档位已经并进 data/models.json 的 params.sizeTier / params.sizeTierBasis，本文件只作为独立索引保留，方便离线核对。",
-  "generatedAt": "2026-12-01T13:46:26.429Z",
+  "generatedAt": "2026-12-02T01:52:47.399Z",
   "tiers": {
     "aion-labs/aion-2.0": {
       "basis": "price",
@@ -85,6 +85,14 @@
     "alibaba/qwen3.5-flash-02-23": {
       "basis": "price+naming",
       "tier": 1
+    },
+    "alibaba/qwen3.5-omni-flash": {
+      "basis": "price+naming",
+      "tier": 2
+    },
+    "alibaba/qwen3.5-omni-plus": {
+      "basis": "price+naming",
+      "tier": 4
     },
     "alibaba/qwen3.5-plus": {
       "basis": "price+naming",
@@ -370,14 +378,6 @@
       "basis": "price+naming",
       "tier": 4
     },
-    "deepseek/deepseek-v3.1-terminus": {
-      "basis": "price",
-      "tier": 1
-    },
-    "deepseek/deepseek-v3.2-exp": {
-      "basis": "price",
-      "tier": 1
-    },
     "deepseek/deepseek-v3.2-thinking": {
       "basis": "price",
       "tier": 1
@@ -548,11 +548,11 @@
     },
     "google/gemini-4-argon": {
       "basis": "price",
-      "tier": 3
+      "tier": 4
     },
     "google/gemini-4-carbon": {
       "basis": "price",
-      "tier": 3
+      "tier": 4
     },
     "google/gemini-4-hydrogen": {
       "basis": "price",
@@ -619,10 +619,6 @@
       "tier": 1
     },
     "inclusionai/ling-3.0-flash-sante": {
-      "basis": "price+naming",
-      "tier": 1
-    },
-    "inclusionai/ling-3.1-flash-1019": {
       "basis": "price+naming",
       "tier": 1
     },
@@ -863,8 +859,8 @@
       "tier": 3
     },
     "openai/gpt-5-image-mini": {
-      "basis": "price+naming",
-      "tier": 2
+      "basis": "naming",
+      "tier": 1
     },
     "openai/gpt-5-mini": {
       "basis": "price+naming",
@@ -1384,10 +1380,6 @@
     },
     "zhipuai/glm-5.3-fast": {
       "basis": "price+naming",
-      "tier": 2
-    },
-    "zhipuai/glm-5.3-flashx": {
-      "basis": "price",
       "tier": 2
     },
     "zhipuai/glm-5.3-flashx-legal": {
