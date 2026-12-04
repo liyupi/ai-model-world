@@ -1,6 +1,6 @@
 {
   "_note": "闭源模型的「体型」代理指标：输出价格档位 × 厂商命名档位合成的 1–5 档规模。这份档位已经并进 data/models.json 的 params.sizeTier / params.sizeTierBasis，本文件只作为独立索引保留，方便离线核对。",
-  "generatedAt": "2026-12-03T13:46:50.702Z",
+  "generatedAt": "2026-12-04T01:51:52.840Z",
   "tiers": {
     "aion-labs/aion-2.0": {
       "basis": "price",
@@ -714,6 +714,10 @@
       "basis": "price+naming",
       "tier": 1
     },
+    "minimax/minimax-m4": {
+      "basis": "price",
+      "tier": 2
+    },
     "minimax/minimax-text-01": {
       "basis": "price",
       "tier": 2
@@ -1218,6 +1222,10 @@
       "basis": "price",
       "tier": 2
     },
+    "subquadratic/subq-savant-1.4": {
+      "basis": "price",
+      "tier": 1
+    },
     "tencent/hy-mt2-lite": {
       "basis": "price+naming",
       "tier": 1
@@ -1287,7 +1295,7 @@
       "tier": 1
     },
     "xai/grok-4.1-fast-reasoning": {
-      "basis": "price+naming",
+      "basis": "naming",
       "tier": 1
     },
     "xai/grok-4.20": {
