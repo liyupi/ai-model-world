@@ -1,6 +1,6 @@
 {
   "_note": "闭源模型的「体型」代理指标：输出价格档位 × 厂商命名档位合成的 1–5 档规模。这份档位已经并进 data/models.json 的 params.sizeTier / params.sizeTierBasis，本文件只作为独立索引保留，方便离线核对。",
-  "generatedAt": "2026-12-04T13:41:59.189Z",
+  "generatedAt": "2026-12-05T01:42:40.151Z",
   "tiers": {
     "aion-labs/aion-2.0": {
       "basis": "price",
@@ -253,6 +253,10 @@
     "anthropic/claude-mythos-5-1": {
       "basis": "price",
       "tier": 5
+    },
+    "anthropic/claude-mythos-5.2": {
+      "basis": "price",
+      "tier": 4
     },
     "anthropic/claude-opus-4-0": {
       "basis": "naming",
