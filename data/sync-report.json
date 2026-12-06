@@ -83,7 +83,7 @@
         "zhipuai/glm-5.4"
       ]
     },
-    "liveModels": 764,
+    "liveModels": 762,
     "modelsOnlyElo": 35,
     "modelsWithAny": 276
   },
@@ -119,12 +119,12 @@
     "fromModelsDev": 684,
     "models": 817,
     "pendingDiscoveries": 87,
-    "promotedDiscoveries": 80,
+    "promotedDiscoveries": 78,
     "quickPromotedDiscoveries": 21,
-    "releaseDateOutliersDropped": 23,
+    "releaseDateOutliersDropped": 22,
     "resurrected": 0,
-    "retiredThisRun": 53,
-    "retiredTotal": 53,
+    "retiredThisRun": 55,
+    "retiredTotal": 55,
     "vendors": 96
   },
   "coverage": {
@@ -184,8 +184,8 @@
       "total": 817
     },
     "capabilities.promptCaching": {
-      "filled": 672,
-      "pct": 82.3,
+      "filled": 671,
+      "pct": 82.1,
       "total": 817
     },
     "capabilities.reasoning": {
@@ -289,18 +289,18 @@
       "total": 817
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 500,
-      "pct": 61.2,
+      "filled": 499,
+      "pct": 61.1,
       "total": 817
     },
     "pricing.inputPerMTok": {
-      "filled": 671,
-      "pct": 82.1,
+      "filled": 670,
+      "pct": 82,
       "total": 817
     },
     "pricing.outputPerMTok": {
-      "filled": 661,
-      "pct": 80.9,
+      "filled": 660,
+      "pct": 80.8,
       "total": 817
     },
     "releaseDate": {
@@ -1664,7 +1664,7 @@
     "matchTiers": {
       "loose": 33,
       "param-stripped": 4,
-      "strict": 238
+      "strict": 237
     },
     "matchedEntities": 302,
     "unmatchedSamples": [
@@ -1911,32 +1911,32 @@
   "fallbackCoverage": {
     "_note": "models.dev 缺项时的兜底源贡献（存活模型口径）。before 是只认 models.dev 时的覆盖数，after 是兜底之后。仲裁顺序：定价 models.dev → LiteLLM → OpenRouter → Vercel；上下文 / 最大输出 / 模态 models.dev → OpenRouter → Vercel → LiteLLM。LiteLLM 只在第一方 provider 有条目、或所有托管商条目一致时才采信；图像/语音按张按分钟的价一律不折算。OpenRouter 的 benchmarks.* 已整段剔除，兜底只读 pricing / context_length / architecture。",
     "after": {
-      "contextWindow": 752,
-      "maxOutput": 723,
-      "modalities": 764,
-      "pricing.inputPerMTok": 632,
-      "pricing.outputPerMTok": 623
+      "contextWindow": 750,
+      "maxOutput": 721,
+      "modalities": 762,
+      "pricing.inputPerMTok": 629,
+      "pricing.outputPerMTok": 620
     },
     "before": {
       "contextWindow": 669,
       "maxOutput": 639,
       "modalities": 684,
-      "pricing.inputPerMTok": 509,
-      "pricing.outputPerMTok": 502
+      "pricing.inputPerMTok": 508,
+      "pricing.outputPerMTok": 501
     },
     "bySource": {
       "contextWindow": {
         "litellm": 3,
-        "openrouter": 48,
+        "openrouter": 46,
         "vercel-gateway": 32
       },
       "maxOutput": {
         "litellm": 4,
-        "openrouter": 48,
+        "openrouter": 46,
         "vercel-gateway": 32
       },
       "modalities": {
-        "openrouter": 48,
+        "openrouter": 46,
         "vercel-gateway": 32
       },
       "pricing.cachedInputPerMTok": {
@@ -1945,19 +1945,19 @@
         "vercel-gateway": 11
       },
       "pricing.inputPerMTok": {
-        "litellm": 82,
-        "openrouter": 30,
+        "litellm": 81,
+        "openrouter": 29,
         "vercel-gateway": 11
       },
       "pricing.outputPerMTok": {
-        "litellm": 80,
-        "openrouter": 30,
+        "litellm": 79,
+        "openrouter": 29,
         "vercel-gateway": 11
       }
     },
-    "liveModels": 764
+    "liveModels": 762
   },
-  "generatedAt": "2026-12-05T13:42:02.768Z",
+  "generatedAt": "2026-12-06T01:42:37.095Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2056,7 +2056,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7337 条（对话类 4999 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7341 条（对话类 4999 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2068,11 +2068,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 684 条；api.json 327 provider / 9879 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "note": "models.json 684 条；api.json 327 provider / 9883 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "note": "472 条；已剔除 artificial_analysis 218 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "464 条；已剔除 artificial_analysis 217 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -2087,7 +2087,7 @@
   "trainingCompute": {
     "_note": "ModelRecord.trainingComputeFlop 的落地情况，来源 Epoch model_metadata.csv。闭源模型从不公布参数量，训练算力是唯一有第三方估算的「体型」代理，closedFlagships 数的是 openai / anthropic / google / xai 里有 ECI 的模型。without 如实列出没拿到的闭源旗舰——多数是 Epoch 也没估算，不是匹配问题。",
     "closedFlagships": {
-      "total": 109,
+      "total": 108,
       "withFlop": 10,
       "without": [
         "anthropic/claude-3-5-haiku-20241022",
@@ -2139,7 +2139,6 @@
         "google/gemma-4-26b-a4b-it",
         "google/gemma-4-31b-it",
         "openai/gpt-3.5-turbo",
-        "openai/gpt-3.5-turbo-0613",
         "openai/gpt-4-turbo",
         "openai/gpt-4.1",
         "openai/gpt-4.1-mini",
@@ -2191,7 +2190,7 @@
         "xai/grok-4.7"
       ]
     },
-    "liveModels": 764,
+    "liveModels": 762,
     "upstreamRows": 351,
     "withFlop": 94
   },

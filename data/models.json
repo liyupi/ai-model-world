@@ -1261,7 +1261,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-05T13:42:02.768Z",
+  "generatedAt": "2026-12-06T01:42:37.095Z",
   "models": [
     {
       "benchmarks": {
@@ -11194,7 +11194,7 @@
         "totalB": 35.95
       },
       "pricing": {
-        "cachedInputPerMTok": 0.085,
+        "cachedInputPerMTok": 0.104,
         "inputPerMTok": 0.375,
         "outputPerMTok": 2.25
       },
@@ -33335,8 +33335,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.007,
-        "inputPerMTok": 0.2574,
-        "outputPerMTok": 1.0287
+        "inputPerMTok": 0.29,
+        "outputPerMTok": 0.89
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -54831,7 +54831,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": null,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -54859,12 +54859,11 @@
         "totalB": 7.89
       },
       "pricing": {
-        "cachedInputPerMTok": 0.003,
-        "inputPerMTok": 0.015,
-        "outputPerMTok": 0.045
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -54874,9 +54873,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -66894,8 +66890,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.2,
-        "inputPerMTok": 2,
-        "outputPerMTok": 6
+        "inputPerMTok": 2.006,
+        "outputPerMTok": 6.001
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -69817,9 +69813,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.02,
-        "inputPerMTok": 0.2,
-        "outputPerMTok": 0.6
+        "cachedInputPerMTok": 0.02116,
+        "inputPerMTok": 0.1989,
+        "outputPerMTok": 0.595
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -70874,9 +70870,9 @@
         "totalB": 140.63
       },
       "pricing": {
-        "cachedInputPerMTok": 0.2,
-        "inputPerMTok": 2,
-        "outputPerMTok": 6
+        "cachedInputPerMTok": 0.2116,
+        "inputPerMTok": 2.116,
+        "outputPerMTok": 6.348
       },
       "provenance": {
         "benchmarks.eci": "epoch.ai",
@@ -77934,12 +77930,13 @@
         "pricing.outputPerMTok": "openrouter",
         "releaseDate": "epoch.ai",
         "releaseDatePrecision": "epoch.ai",
+        "retiredAt": "derived",
         "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2023-06-13",
       "releaseDatePrecision": "day",
-      "retiredAt": null,
+      "retiredAt": "2026-12-06",
       "scores": [
         {
           "attribution": "third-party",
@@ -78164,11 +78161,12 @@
         "pricing.outputPerMTok": "litellm",
         "releaseDate": "openrouter",
         "releaseDatePrecision": "openrouter",
+        "retiredAt": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2023-08-28",
       "releaseDatePrecision": "day",
-      "retiredAt": null,
+      "retiredAt": "2026-12-06",
       "scores": [],
       "slug": "openai-gpt-3-5-turbo-16k",
       "trainingComputeFlop": null,
@@ -78430,7 +78428,7 @@
       "contextWindow": 8192,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-4",
-      "knowledgeCutoff": "2023-11",
+      "knowledgeCutoff": "2023-12",
       "license": null,
       "maxOutput": 8192,
       "modalities": {
@@ -78997,7 +78995,7 @@
       "contextWindow": 1047576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-4.1",
-      "knowledgeCutoff": "2024-04",
+      "knowledgeCutoff": "2024-06",
       "license": null,
       "maxOutput": 32768,
       "modalities": {
@@ -79290,7 +79288,7 @@
       "contextWindow": 1047576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-4.1-mini",
-      "knowledgeCutoff": "2024-04",
+      "knowledgeCutoff": "2024-06",
       "license": null,
       "maxOutput": 32768,
       "modalities": {
@@ -79542,7 +79540,7 @@
       "contextWindow": 1047576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-4.1-nano",
-      "knowledgeCutoff": "2024-04",
+      "knowledgeCutoff": "2024-06",
       "license": null,
       "maxOutput": 32768,
       "modalities": {
@@ -79777,7 +79775,7 @@
       "contextWindow": 128000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-4o",
-      "knowledgeCutoff": "2023-09",
+      "knowledgeCutoff": "2023-10",
       "license": null,
       "maxOutput": 16384,
       "modalities": {
@@ -80141,7 +80139,7 @@
       "contextWindow": 128000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-4o-2024-05-13",
-      "knowledgeCutoff": "2023-09",
+      "knowledgeCutoff": "2023-10",
       "license": null,
       "maxOutput": 4096,
       "modalities": {
@@ -80503,7 +80501,7 @@
       "contextWindow": 128000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-4o-2024-08-06",
-      "knowledgeCutoff": "2023-09",
+      "knowledgeCutoff": "2023-10",
       "license": null,
       "maxOutput": 16384,
       "modalities": {
@@ -80874,7 +80872,7 @@
       "contextWindow": 128000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-4o-2024-11-20",
-      "knowledgeCutoff": "2023-09",
+      "knowledgeCutoff": "2023-10",
       "license": null,
       "maxOutput": 16384,
       "modalities": {
@@ -81229,7 +81227,7 @@
       "contextWindow": 128000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-4o-mini",
-      "knowledgeCutoff": "2023-09",
+      "knowledgeCutoff": "2023-10",
       "license": null,
       "maxOutput": 16384,
       "modalities": {
@@ -82355,12 +82353,12 @@
           "unit": "elo"
         }
       ],
-      "contextWindow": 400000,
+      "contextWindow": 128000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/gpt-5-chat-latest",
       "knowledgeCutoff": "2024-09-30",
       "license": null,
-      "maxOutput": 128000,
+      "maxOutput": 16384,
       "modalities": {
         "input": [
           "image",
@@ -95894,7 +95892,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.02,
-        "inputPerMTok": 0.055,
+        "inputPerMTok": 0.05,
         "outputPerMTok": 0.2
       },
       "provenance": {
@@ -96317,7 +96315,7 @@
       "contextWindow": 200000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/o1",
-      "knowledgeCutoff": "2023-09",
+      "knowledgeCutoff": "2023-10",
       "license": null,
       "maxOutput": 100000,
       "modalities": {
@@ -96460,7 +96458,7 @@
       "contextWindow": 200000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/o1-pro",
-      "knowledgeCutoff": "2023-09",
+      "knowledgeCutoff": "2023-10",
       "license": null,
       "maxOutput": 100000,
       "modalities": {
@@ -96568,7 +96566,7 @@
       "contextWindow": 200000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/o3",
-      "knowledgeCutoff": "2024-05",
+      "knowledgeCutoff": "2024-06",
       "license": null,
       "maxOutput": 100000,
       "modalities": {
@@ -96728,7 +96726,7 @@
       "contextWindow": 200000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/o3-deep-research",
-      "knowledgeCutoff": "2024-05",
+      "knowledgeCutoff": "2024-06",
       "license": null,
       "maxOutput": 100000,
       "modalities": {
@@ -96819,7 +96817,7 @@
       "contextWindow": 200000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/o3-mini",
-      "knowledgeCutoff": "2024-05",
+      "knowledgeCutoff": "2023-10",
       "license": null,
       "maxOutput": 100000,
       "modalities": {
@@ -97093,7 +97091,7 @@
       "contextWindow": 200000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/o3-pro",
-      "knowledgeCutoff": "2024-05",
+      "knowledgeCutoff": "2024-06",
       "license": null,
       "maxOutput": 100000,
       "modalities": {
@@ -97277,7 +97275,7 @@
       "contextWindow": 200000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/o4-mini",
-      "knowledgeCutoff": "2024-05",
+      "knowledgeCutoff": "2024-06",
       "license": null,
       "maxOutput": 100000,
       "modalities": {
@@ -97607,7 +97605,7 @@
       "contextWindow": 200000,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "openai/o4-mini-deep-research",
-      "knowledgeCutoff": "2024-05",
+      "knowledgeCutoff": "2024-06",
       "license": null,
       "maxOutput": 100000,
       "modalities": {
@@ -116682,43 +116680,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-05T13:42:02.768Z",
+      "fetchedAt": "2026-12-06T01:42:37.095Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-05T13:42:02.768Z",
+      "fetchedAt": "2026-12-06T01:42:37.095Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 351 行；去重后 436 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-05T13:42:02.768Z",
+      "fetchedAt": "2026-12-06T01:42:37.095Z",
       "note": "请求 361 个开源模型，成功 360，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-05T13:42:02.768Z",
-      "note": "7337 条（对话类 4999 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-06T01:42:37.095Z",
+      "note": "7341 条（对话类 4999 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-05T13:42:02.768Z",
+      "fetchedAt": "2026-12-06T01:42:37.095Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-05T13:42:02.768Z",
+      "fetchedAt": "2026-12-06T01:42:37.095Z",
       "note": "7/7 个分榜，共 360 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-05T13:42:02.768Z",
-      "note": "models.json 684 条；api.json 327 provider / 9879 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-06T01:42:37.095Z",
+      "note": "models.json 684 条；api.json 327 provider / 9883 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-05T13:42:02.768Z",
-      "note": "472 条；已剔除 artificial_analysis 218 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-06T01:42:37.095Z",
+      "note": "464 条；已剔除 artificial_analysis 217 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -116727,7 +116725,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-05T13:42:02.768Z",
+      "fetchedAt": "2026-12-06T01:42:37.095Z",
       "note": "531 条（language 328 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
