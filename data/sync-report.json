@@ -83,7 +83,7 @@
         "zhipuai/glm-5.4"
       ]
     },
-    "liveModels": 762,
+    "liveModels": 763,
     "modelsOnlyElo": 35,
     "modelsWithAny": 276
   },
@@ -119,12 +119,12 @@
     "fromModelsDev": 685,
     "models": 818,
     "pendingDiscoveries": 87,
-    "promotedDiscoveries": 77,
-    "quickPromotedDiscoveries": 20,
+    "promotedDiscoveries": 78,
+    "quickPromotedDiscoveries": 21,
     "releaseDateOutliersDropped": 22,
-    "resurrected": 0,
-    "retiredThisRun": 56,
-    "retiredTotal": 56,
+    "resurrected": 1,
+    "retiredThisRun": 55,
+    "retiredTotal": 55,
     "vendors": 96
   },
   "coverage": {
@@ -1911,11 +1911,11 @@
   "fallbackCoverage": {
     "_note": "models.dev 缺项时的兜底源贡献（存活模型口径）。before 是只认 models.dev 时的覆盖数，after 是兜底之后。仲裁顺序：定价 models.dev → LiteLLM → OpenRouter → Vercel；上下文 / 最大输出 / 模态 models.dev → OpenRouter → Vercel → LiteLLM。LiteLLM 只在第一方 provider 有条目、或所有托管商条目一致时才采信；图像/语音按张按分钟的价一律不折算。OpenRouter 的 benchmarks.* 已整段剔除，兜底只读 pricing / context_length / architecture。",
     "after": {
-      "contextWindow": 750,
-      "maxOutput": 721,
-      "modalities": 762,
-      "pricing.inputPerMTok": 629,
-      "pricing.outputPerMTok": 620
+      "contextWindow": 751,
+      "maxOutput": 722,
+      "modalities": 763,
+      "pricing.inputPerMTok": 630,
+      "pricing.outputPerMTok": 621
     },
     "before": {
       "contextWindow": 670,
@@ -1927,37 +1927,37 @@
     "bySource": {
       "contextWindow": {
         "litellm": 3,
-        "openrouter": 45,
+        "openrouter": 46,
         "vercel-gateway": 32
       },
       "maxOutput": {
         "litellm": 4,
-        "openrouter": 45,
+        "openrouter": 46,
         "vercel-gateway": 32
       },
       "modalities": {
-        "openrouter": 45,
+        "openrouter": 46,
         "vercel-gateway": 32
       },
       "pricing.cachedInputPerMTok": {
         "litellm": 57,
-        "openrouter": 30,
+        "openrouter": 31,
         "vercel-gateway": 11
       },
       "pricing.inputPerMTok": {
         "litellm": 81,
-        "openrouter": 28,
+        "openrouter": 29,
         "vercel-gateway": 11
       },
       "pricing.outputPerMTok": {
         "litellm": 79,
-        "openrouter": 28,
+        "openrouter": 29,
         "vercel-gateway": 11
       }
     },
-    "liveModels": 762
+    "liveModels": 763
   },
-  "generatedAt": "2026-12-07T01:43:38.750Z",
+  "generatedAt": "2026-12-07T13:41:18.439Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2018,6 +2018,7 @@
   "quickPromoted": {
     "_note": "走「注册厂商单源快速晋升」进入快照的模型：厂商在 src/data/vendor-registry.ts 里登记过，且被 openrouter 或 vercel-gateway 任一源收录（litellm 单源不算）。目的是大厂新模型上线当天就能进站，不必等第二个网关跟上。",
     "models": [
+      "baidu/ernie-5.5-flash-preview",
       "baidu/ernie-light-dt-1.0-intl",
       "cohere/command-a-plus",
       "deepseek/deepseek-v4.1-flash-1017-ultrafast",
@@ -2067,11 +2068,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 685 条；api.json 327 provider / 9888 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "note": "models.json 685 条；api.json 327 provider / 9898 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "note": "464 条；已剔除 artificial_analysis 217 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "464 条；已剔除 artificial_analysis 221 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -2189,7 +2190,7 @@
         "xai/grok-4.7"
       ]
     },
-    "liveModels": 762,
+    "liveModels": 763,
     "upstreamRows": 351,
     "withFlop": 94
   },
