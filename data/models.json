@@ -255,7 +255,7 @@
     {
       "id": "chess_puzzles",
       "inEci": true,
-      "models": 120,
+      "models": 121,
       "randomBaseline": 4.96,
       "releaseDate": "2025-12-10",
       "scoreCeiling": 100,
@@ -1261,7 +1261,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-07T13:41:18.439Z",
+  "generatedAt": "2026-12-08T01:43:28.980Z",
   "models": [
     {
       "benchmarks": {
@@ -9455,7 +9455,7 @@
         "totalB": 4.66
       },
       "pricing": {
-        "cachedInputPerMTok": 0.066,
+        "cachedInputPerMTok": 0.02,
         "inputPerMTok": 0.04,
         "outputPerMTok": 0.07
       },
@@ -12902,7 +12902,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.05,
-        "inputPerMTok": 0.33,
+        "inputPerMTok": 0.35,
         "outputPerMTok": 2.4
       },
       "provenance": {
@@ -16069,8 +16069,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 1.325,
-        "inputPerMTok": 2.65,
-        "outputPerMTok": 5.29
+        "inputPerMTok": 2.5,
+        "outputPerMTok": 5
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -38274,7 +38274,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.028,
         "inputPerMTok": 0.15,
-        "outputPerMTok": 0.399
+        "outputPerMTok": 0.399625
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -39899,7 +39899,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.2,
-        "outputPerMTok": 0.74
+        "outputPerMTok": 0.8
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -40253,8 +40253,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.006,
-        "inputPerMTok": 0.27,
-        "outputPerMTok": 1.07
+        "inputPerMTok": 0.25,
+        "outputPerMTok": 1
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41005,6 +41005,78 @@
       "slug": "fireworks-ember-1",
       "trainingComputeFlop": null,
       "vendorId": "fireworks"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 131072,
+      "firstSeenAt": "2026-12-08T01:43:28.980Z",
+      "id": "gnani/evon-v3.5",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 131072,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Evon v3.5",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.04301578,
+        "inputPerMTok": 0.15055523,
+        "outputPerMTok": 0.59146698
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-01",
+      "releaseDatePrecision": "month",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "gnani-evon-v3-5",
+      "trainingComputeFlop": null,
+      "vendorId": "gnani"
     },
     {
       "benchmarks": {
@@ -52083,8 +52155,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.02,
-        "inputPerMTok": 0.05,
-        "outputPerMTok": 0.09
+        "inputPerMTok": 0.04,
+        "outputPerMTok": 0.08
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -52421,9 +52493,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.045,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.27
+        "cachedInputPerMTok": 0.0125,
+        "inputPerMTok": 0.04455,
+        "outputPerMTok": 0.16335
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -55109,7 +55181,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": null,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -55137,15 +55209,16 @@
         "activeB": null,
         "confidence": "estimated",
         "sizeTier": 1,
-        "sizeTierBasis": "naming",
+        "sizeTierBasis": "price+naming",
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": null,
-        "outputPerMTok": null
+        "cachedInputPerMTok": 0.06,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 0.9
       },
       "provenance": {
+        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -55154,6 +55227,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -58996,7 +59072,7 @@
       "id": "meta/muse-ember",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 524288,
+      "maxOutput": 943718,
       "modalities": {
         "input": [
           "audio",
@@ -70911,7 +70987,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": false,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -70940,9 +71016,9 @@
         "totalB": 140.63
       },
       "pricing": {
-        "cachedInputPerMTok": 0.2116,
-        "inputPerMTok": 2.116,
-        "outputPerMTok": 6.348
+        "cachedInputPerMTok": null,
+        "inputPerMTok": 2.2,
+        "outputPerMTok": 6.6
       },
       "provenance": {
         "benchmarks.eci": "epoch.ai",
@@ -70957,7 +71033,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -76514,8 +76589,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.1,
-        "inputPerMTok": 0.5,
-        "outputPerMTok": 2.15
+        "inputPerMTok": 0.25,
+        "outputPerMTok": 2
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -116518,6 +116593,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "chess_puzzles",
+          "score": 39,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontiermath_tier_4_v2",
           "score": 41.46,
           "source": "epoch.ai",
@@ -116750,43 +116833,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-07T13:41:18.439Z",
+      "fetchedAt": "2026-12-08T01:43:28.980Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-07T13:41:18.439Z",
+      "fetchedAt": "2026-12-08T01:43:28.980Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 351 行；去重后 436 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-07T13:41:18.439Z",
+      "fetchedAt": "2026-12-08T01:43:28.980Z",
       "note": "请求 362 个开源模型，成功 361，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-07T13:41:18.439Z",
-      "note": "7341 条（对话类 4999 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-08T01:43:28.980Z",
+      "note": "7344 条（对话类 5000 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-07T13:41:18.439Z",
+      "fetchedAt": "2026-12-08T01:43:28.980Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-07T13:41:18.439Z",
+      "fetchedAt": "2026-12-08T01:43:28.980Z",
       "note": "7/7 个分榜，共 360 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-07T13:41:18.439Z",
-      "note": "models.json 685 条；api.json 327 provider / 9898 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-08T01:43:28.980Z",
+      "note": "models.json 686 条；api.json 329 provider / 9981 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-07T13:41:18.439Z",
-      "note": "464 条；已剔除 artificial_analysis 221 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-08T01:43:28.980Z",
+      "note": "470 条；已剔除 artificial_analysis 227 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -116795,7 +116878,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-07T13:41:18.439Z",
+      "fetchedAt": "2026-12-08T01:43:28.980Z",
       "note": "531 条（language 328 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
@@ -117060,6 +117143,16 @@
       "motif": "wanderer",
       "name": "Fireworks",
       "nameZh": "Fireworks"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": "https://docs.gnani.ai",
+      "id": "gnani",
+      "motif": "wanderer",
+      "name": "Gnani AI",
+      "nameZh": "Gnani AI"
     },
     {
       "accentColor": "#4285f4",

@@ -1,6 +1,6 @@
 {
   "_note": "闭源模型的「体型」代理指标：输出价格档位 × 厂商命名档位合成的 1–5 档规模。这份档位已经并进 data/models.json 的 params.sizeTier / params.sizeTierBasis，本文件只作为独立索引保留，方便离线核对。",
-  "generatedAt": "2026-12-07T13:41:18.439Z",
+  "generatedAt": "2026-12-08T01:43:28.980Z",
   "tiers": {
     "aion-labs/aion-2.0": {
       "basis": "price",
@@ -414,6 +414,10 @@
       "basis": "price",
       "tier": 3
     },
+    "gnani/evon-v3.5": {
+      "basis": "price",
+      "tier": 1
+    },
     "google/deep-research-max-preview-04-2026": {
       "basis": "price+naming",
       "tier": 4
@@ -635,7 +639,7 @@
       "tier": 1
     },
     "inclusionai/ling-3.2-flash": {
-      "basis": "naming",
+      "basis": "price+naming",
       "tier": 1
     },
     "inference-net/schematron-v2-small": {
