@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
+import './crests.css';
 import { DEFAULT_LANG, getDict, htmlLang } from '@/lib/i18n';
 import { SiteFooter } from '@/components/world/SiteFooter';
 import { asset } from '@/lib/asset';

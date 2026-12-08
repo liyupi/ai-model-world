@@ -35,6 +35,7 @@ const CODE_PATHS = [
   'assets',
   'scripts/sprites',
   'scripts/search-index',
+  'scripts/crests',
   'scripts/toy/pack.ts',
   'next.config.ts',
   'postcss.config.mjs',

@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { APTITUDES, type AptitudeRow } from '@/lib/aptitude';
 
 /**
@@ -7,7 +8,7 @@ import { APTITUDES, type AptitudeRow } from '@/lib/aptitude';
  * 而不像后台管理系统。方块数固定，格数一眼可数，横向扫过一排卡片时
  * 「谁的格子多」比「谁的条长」更快分辨。
  *
- * 缺数据的那一条画成带斜纹的空槽加问号，与填了 0 格的条在视觉上截然不同——
+ * 缺数据的那一条画成带描边的空槽加「暂无」，与填了 0 格的条在视觉上截然不同——
  * 「没测过」和「得了零分」必须一眼可辨，这是全站数据诚信原则的界面落点。
  */
 
@@ -23,52 +24,28 @@ const TONE: Record<string, string> = {
 
 function Bar({
   fill,
-  color,
+  aptId,
   compact,
 }: {
   fill: number | null;
-  color: string;
+  aptId: string;
   compact: boolean;
 }) {
-  const w = compact ? 7 : 9;
-  const h = compact ? 7 : 9;
-  const gap = 2;
-  const total = SEGMENTS * (w + gap) - gap;
-  // 每格一个 <rect> 时首页光这些格子就有两百多 KB，合成 path 是为了守住 B 站 Toy 入口文件 1 MB 的上限
-  const cells = (from: number, to: number) =>
-    Array.from({ length: to - from }, (_, k) => `M${(from + k) * (w + gap)} 0h${w}v${h}h-${w}z`).join('');
-
   if (fill == null) {
-    return (
-      <svg
-        viewBox={`0 0 ${total} ${h}`}
-        width={total}
-        height={h}
-        shapeRendering="crispEdges"
-        className="shrink-0"
-        aria-hidden
-      >
-        <path d={cells(0, SEGMENTS)} fill="none" stroke="rgb(255 255 255 / 0.16)" strokeWidth={1} />
-      </svg>
-    );
+    return <span className={compact ? 'ab-e ab-sm' : 'ab-e'} aria-hidden />;
   }
 
   // 向上取整，保证有数据但分位极低的模型也至少亮一格：
   // 一格都不亮会和「没数据」的空槽混淆。
   const lit = Math.max(1, Math.ceil(fill * SEGMENTS));
+  const style = { '--n': lit } as CSSProperties;
 
   return (
-    <svg
-      viewBox={`0 0 ${total} ${h}`}
-      width={total}
-      height={h}
-      shapeRendering="crispEdges"
-      className="shrink-0"
+    <span
+      className={compact ? `ab ab-sm ab-${aptId}` : `ab ab-${aptId}`}
+      style={style}
       aria-hidden
-    >
-      <path d={cells(0, lit)} fill={color} />
-      {lit < SEGMENTS && <path d={cells(lit, SEGMENTS)} fill="rgb(255 255 255 / 0.08)" />}
-    </svg>
+    />
   );
 }
 
@@ -89,25 +66,24 @@ export function AbilityBars({ row, compact = false, highlight = null }: AbilityB
         return (
           <div
             key={apt.id}
-            className="flex items-center gap-1.5"
-            style={{
-              // 高亮不用边框，边框会让这一行变高、把整排卡片的基线顶歪
-              background: on ? 'rgb(255 255 255 / 0.07)' : undefined,
-            }}
+            className={on ? 'flex items-center gap-1.5 bg-white/[0.07]' : 'flex items-center gap-1.5'}
             title={`${apt.label}｜${apt.blurb}\n\n${v.title}`}
           >
             <span
-              className={`shrink-0 ${compact ? 'text-[12px]' : 'text-[14px]'} leading-none`}
-              style={{ color: on ? TONE[apt.id] : 'rgb(255 255 255 / 0.55)', width: compact ? 24 : 30 }}
+              className={
+                compact
+                  ? 'w-6 shrink-0 text-[12px] leading-none text-white/55'
+                  : 'w-[30px] shrink-0 text-[14px] leading-none text-white/55'
+              }
+              style={on ? { color: TONE[apt.id] } : undefined}
             >
               {v.labelOverride ?? apt.label}
             </span>
-            <Bar fill={v.fill} color={TONE[apt.id]} compact={compact} />
+            <Bar fill={v.fill} aptId={apt.id} compact={compact} />
             <span
-              className={`ml-auto flex shrink-0 items-baseline gap-0.5 tabular-nums ${
+              className={`ml-auto flex shrink-0 items-baseline gap-0.5 tabular-nums leading-none ${
                 compact ? 'text-[12px]' : 'text-[14px]'
-              } leading-none`}
-              style={{ color: v.fill == null ? 'rgb(255 255 255 / 0.3)' : 'var(--color-parchment)' }}
+              } ${v.fill == null ? 'text-white/30' : 'text-[var(--color-parchment)]'}`}
             >
               {v.literal ?? '暂无'}
               {/*
@@ -116,12 +92,7 @@ export function AbilityBars({ row, compact = false, highlight = null }: AbilityB
                 摆在一起不加标注，读者一定会得出错误结论。
               */}
               {v.selfReported && (
-                <span
-                  className="shrink-0 text-[11px] leading-none"
-                  style={{ color: 'rgb(255 255 255 / 0.4)' }}
-                >
-                  自报
-                </span>
+                <span className="shrink-0 text-[11px] leading-none text-white/40">自报</span>
               )}
             </span>
           </div>

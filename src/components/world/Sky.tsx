@@ -19,6 +19,15 @@ function hash(n: number): number {
   return ((h ^ (h >>> 16)) >>> 0) / 0xffffffff;
 }
 
+/** 保留两位小数，避免 16 位浮点尾数塞满全站 900+ 个静态 HTML */
+function r(n: number): number {
+  return Math.round(n * 100) / 100;
+}
+
+function rectPath(x: number, y: number, w: number, h: number): string {
+  return `M${r(x)} ${r(y)}h${r(w)}v${r(h)}h${r(-w)}z`;
+}
+
 /** 星星只出现在西侧夜空，越往东越稀疏，到中线彻底消失 */
 function Stars() {
   const stars = Array.from({ length: 90 }, (_, i) => {
@@ -27,10 +36,10 @@ function Stars() {
     const bright = hash(i * 3 + 3);
     const size = bright > 0.88 ? 3 : bright > 0.6 ? 2 : 1;
     return {
-      left,
-      top,
+      left: r(left),
+      top: r(top),
       size,
-      opacity: Math.max(0, 1 - left / 58) * (0.3 + bright * 0.7),
+      opacity: r(Math.max(0, 1 - left / 58) * (0.3 + bright * 0.7)),
       twinkle: bright > 0.93,
     };
   });
@@ -40,16 +49,14 @@ function Stars() {
       {stars.map((s, i) => (
         <span
           key={i}
-          className={s.twinkle ? 'animate-pulse' : undefined}
+          className={s.twinkle ? 'sky-star animate-pulse' : 'sky-star'}
           style={{
-            position: 'absolute',
             left: `${s.left}%`,
             top: `${s.top}%`,
             width: s.size,
             height: s.size,
-            background: '#fffaf0',
             opacity: s.opacity,
-            animationDuration: `${2 + (i % 4)}s`,
+            animationDuration: s.twinkle ? `${2 + (i % 4)}s` : undefined,
           }}
         />
       ))}
@@ -157,6 +164,51 @@ function Clouds() {
 
 function Skyline({ height }: { height: string }) {
   const GROUND = 40;
+  let silhouettes = '';
+  let westWindows = '';
+  let eastLanterns = '';
+  const beacons: Array<{ key: number; x: number; y: number; dur: string }> = [];
+
+  westTowers().forEach((t, i) => {
+    silhouettes += rectPath(t.x, GROUND - t.h, t.w, t.h);
+    const rows = Math.floor(t.h / 3.2);
+    for (let row = 0; row < rows; row++) {
+      if (hash(i * 31 + row * 7) < 0.62) continue;
+      westWindows += rectPath(t.x + t.w * 0.28, GROUND - t.h + 1.6 + row * 3.2, t.w * 0.44, 0.7);
+    }
+    /*
+     * 高楼顶上的航空警示灯。只给最高的那几栋，各自错开节拍慢慢闪。
+     * viewBox 被 preserveAspectRatio="none" 横向拉伸约 14 倍、纵向约 2 倍，
+     * 想画一个方点就得先把这两个系数除回去，否则会变成一道横杠。
+     */
+    if (t.h > 26) {
+      beacons.push({
+        key: i,
+        x: r(t.x + t.w / 2 - 0.1),
+        y: r(GROUND - t.h - 1.7),
+        dur: `${r(2.2 + (i % 5) * 0.6)}s`,
+      });
+    }
+  });
+
+  eastRoofs().forEach((roof, i) => {
+    silhouettes += rectPath(roof.x, GROUND - roof.h, roof.body, roof.h);
+    for (let t = 0; t < roof.tiers; t++) {
+      const y = GROUND - roof.h + t * ((roof.h - 2) / roof.tiers);
+      // 上层屋檐比下层窄，形成塔的收分
+      const spread = 2.2 - t * 0.5;
+      const left = roof.x - spread;
+      const width = roof.body + spread * 2;
+      silhouettes += rectPath(left, y, width, 1.2);
+      // 两端上翘的檐角
+      silhouettes += rectPath(left - 0.7, y - 0.8, 1.1, 1.1);
+      silhouettes += rectPath(left + width - 0.4, y - 0.8, 1.1, 1.1);
+    }
+    if (hash(i * 13 + 3) > 0.4) {
+      eastLanterns += rectPath(roof.x + roof.body / 2 - 0.4, GROUND - roof.h * 0.35, 0.9, 1.3);
+    }
+  });
+
   return (
     <svg
       className="absolute inset-x-0 bottom-0 w-full"
@@ -165,73 +217,20 @@ function Skyline({ height }: { height: string }) {
       preserveAspectRatio="none"
       shapeRendering="crispEdges"
     >
-      {westTowers().map((t, i) => (
-        <g key={`w${i}`}>
-          <rect x={t.x} y={GROUND - t.h} width={t.w} height={t.h} fill="#0b0e15" />
-          {Array.from({ length: Math.floor(t.h / 3.2) }, (_, r) => {
-            if (hash(i * 31 + r * 7) < 0.62) return null;
-            return (
-              <rect
-                key={r}
-                x={t.x + t.w * 0.28}
-                y={GROUND - t.h + 1.6 + r * 3.2}
-                width={t.w * 0.44}
-                height={0.7}
-                fill="#62b6e0"
-                opacity={0.5}
-              />
-            );
-          })}
-          {/*
-            高楼顶上的航空警示灯。只给最高的那几栋，各自错开节拍慢慢闪。
-            这是全站性价比最高的科技感：一个像素、零布局成本、离任何文字都有一屏远，
-            但它让天际线从一张剪影变成一座还亮着灯的城。
-          */}
-          {t.h > 26 && (
-            <rect
-              className="animate-pulse"
-              style={{ animationDuration: `${2.2 + (i % 5) * 0.6}s` }}
-              // viewBox 被 preserveAspectRatio="none" 横向拉伸约 14 倍、纵向约 2 倍，
-              // 想画一个方点就得先把这两个系数除回去，否则会变成一道横杠
-              x={t.x + t.w / 2 - 0.1}
-              y={GROUND - t.h - 1.7}
-              width={0.2}
-              height={1.7}
-              fill="#ff7d68"
-            />
-          )}
-        </g>
-      ))}
-
-      {eastRoofs().map((r, i) => (
-        <g key={`e${i}`}>
-          <rect x={r.x} y={GROUND - r.h} width={r.body} height={r.h} fill="#0b0e15" />
-          {Array.from({ length: r.tiers }, (_, t) => {
-            const y = GROUND - r.h + t * ((r.h - 2) / r.tiers);
-            // 上层屋檐比下层窄，形成塔的收分
-            const spread = 2.2 - t * 0.5;
-            const left = r.x - spread;
-            const width = r.body + spread * 2;
-            return (
-              <g key={t}>
-                <rect x={left} y={y} width={width} height={1.2} fill="#0b0e15" />
-                {/* 两端上翘的檐角 */}
-                <rect x={left - 0.7} y={y - 0.8} width={1.1} height={1.1} fill="#0b0e15" />
-                <rect x={left + width - 0.4} y={y - 0.8} width={1.1} height={1.1} fill="#0b0e15" />
-              </g>
-            );
-          })}
-          {hash(i * 13 + 3) > 0.4 && (
-            <rect
-              x={r.x + r.body / 2 - 0.4}
-              y={GROUND - r.h * 0.35}
-              width={0.9}
-              height={1.3}
-              fill="#e2705c"
-              opacity={0.7}
-            />
-          )}
-        </g>
+      <path d={silhouettes} fill="#0b0e15" />
+      {westWindows && <path d={westWindows} fill="#62b6e0" opacity={0.5} />}
+      {eastLanterns && <path d={eastLanterns} fill="#e2705c" opacity={0.7} />}
+      {beacons.map((b) => (
+        <rect
+          key={b.key}
+          className="animate-pulse"
+          style={{ animationDuration: b.dur }}
+          x={b.x}
+          y={b.y}
+          width={0.2}
+          height={1.7}
+          fill="#ff7d68"
+        />
       ))}
     </svg>
   );

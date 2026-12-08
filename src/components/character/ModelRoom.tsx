@@ -1,26 +1,15 @@
 import Link from 'next/link';
-import type { CharacterVisual } from '@/lib/derive';
-import type { ModelRecord } from '@/lib/types';
-import {
-  bookshelfOf,
-  shelfDustOf,
-  type Scales,
-  type SweLeague,
-  type VisualPruning,
-} from '@/lib/derive';
+import type { CharacterVisual, SweLeague, VisualPruning } from '@/lib/derive';
+import type { RoomCardData } from '@/lib/plaza-data';
 import { profileFor } from '@/data/vendor-registry';
 import { readableOnDark } from '@/lib/color';
 import { VendorCrest } from './VendorCrest';
 import { StatRow } from './StatRow';
 import { TraitTags } from './TraitTags';
 import { AbilityBars } from './AbilityBars';
-import type { AptitudeRow } from '@/lib/aptitude';
 import { StateOverlays } from './StateOverlays';
-import { anchorsFor } from '@/lib/sprite-manifest';
 import { Bookshelf, Computer } from '@/components/room/Furniture';
 import { getDict, type Lang } from '@/lib/i18n';
-import type { Trait } from '@/lib/traits';
-import { asset } from '@/lib/asset';
 
 /**
  * 村落里的一间屋子，也是整个界面的核心单元。
@@ -76,41 +65,6 @@ const WEAR: Record<CharacterVisual['stage'], { wall: string; dim: number }> = {
   unknown: { wall: 'var(--color-wall-mid)', dim: 0.1 },
 };
 
-/** 屋顶：西岸是平顶带霓虹檐口，东方是层叠瓦檐 */
-function Roof({ continent, color }: { continent: 'west' | 'east'; color: string }) {
-  if (continent === 'east') {
-    return (
-      <svg
-        viewBox="0 0 100 14"
-        preserveAspectRatio="none"
-        shapeRendering="crispEdges"
-        className="block h-[18px] w-full"
-        aria-hidden
-      >
-        <rect x="0" y="6" width="100" height="8" fill={color} />
-        <rect x="3" y="3" width="94" height="3" fill={color} opacity="0.75" />
-        {/* 两端上翘的檐角 */}
-        <rect x="0" y="3" width="5" height="3" fill={color} />
-        <rect x="95" y="3" width="5" height="3" fill={color} />
-        <rect x="0" y="10" width="100" height="2" fill="rgb(0 0 0 / 0.35)" />
-      </svg>
-    );
-  }
-  return (
-    <svg
-      viewBox="0 0 100 14"
-      preserveAspectRatio="none"
-      shapeRendering="crispEdges"
-      className="block h-[18px] w-full"
-      aria-hidden
-    >
-      <rect x="0" y="4" width="100" height="10" fill={color} />
-      <rect x="0" y="2" width="100" height="2" fill={color} opacity="0.6" />
-      <rect x="0" y="11" width="100" height="3" fill="rgb(0 0 0 / 0.35)" />
-    </svg>
-  );
-}
-
 /**
  * 编程成绩的赛制说明与可信度。
  * 只有第三方测出来的成绩才让屏幕亮起来——厂商自评的屏幕是暗的，
@@ -124,39 +78,56 @@ export const SWE_LEAGUE: Record<SweLeague, { name: string; thirdParty: boolean }
 };
 
 export interface ModelRoomProps {
-  model: ModelRecord;
-  visual: CharacterVisual;
-  continent: 'west' | 'east';
+  card: RoomCardData;
   lang: Lang;
-  hasSprite: boolean;
-  traits: Trait[];
-  scales: Scales;
+  /** 精灵图目录前缀，由服务端用 asset('/sprites/') 算好传入，适配 Toy 版本化挂载路径 */
+  spritesBase: string;
   /** 精灵图未烘焙状态层时为 true，由前端补画。避免画出双份皇冠。 */
   overlaysNeeded: boolean;
-  /** 四条能力横条的取值 */
-  aptitude: AptitudeRow;
-  /** 一句话人设，由 src/lib/persona.ts 套模板生成，不经过任何 LLM */
-  persona: string;
   /** 当前排序依据，对应的那条能力会被高亮 */
   highlight?: string | null;
   /** 广场层的视觉裁剪：出现率过高的元素不画，见 buildVisualPruning */
   pruning: VisualPruning;
 }
 
-export function ModelRoom({
+/**
+ * 「本家更新」便条，钉在屋子下沿。
+ *
+ * 屋里站的是这家当下最强的一位，这是对的；但读者看到自己刚在新闻里读到的型号
+ * 不在广场上，第一反应是「这站没更新」。便条把事实说出来，并给一条直达的路。
+ *
+ * 为什么在屋子外面而不是名牌里加一行：整间屋子本身就是一个指向门面的链接，
+ * 链接里不能再嵌链接。做成屋子的兄弟节点，HTML 合法，两个点击目标也不会打架。
+ */
+export function NewerNote({
   model,
-  visual,
-  continent,
   lang,
-  hasSprite,
-  traits,
-  scales,
+}: {
+  model: NonNullable<RoomCardData['newer']>;
+  lang: Lang;
+}) {
+  const dict = getDict(lang);
+  return (
+    <Link
+      href={`/model/${model.slug}/`}
+      title={dict.plaza.newerHint(model.name, model.releaseDate ?? '未知日期')}
+      className="mt-1 flex items-center gap-1 border-2 border-t-0 border-[var(--color-ink)] bg-white/[0.04] px-2 py-1 text-[12px] leading-tight text-[var(--color-parchment-dim)] transition-colors hover:text-[var(--color-gold)]"
+    >
+      <span className="shrink-0 text-[var(--color-gold)]">▲</span>
+      <span className="truncate">{dict.plaza.newer(model.name)}</span>
+    </Link>
+  );
+}
+
+export function ModelRoom({
+  card,
+  lang,
+  spritesBase,
   overlaysNeeded,
-  aptitude,
-  persona,
   highlight = null,
   pruning,
 }: ModelRoomProps) {
+  const { visual, continent, hasSprite, traits, shelf, dust, computer, aptitude, persona, anchors, stat } = card;
   const dict = getDict(lang);
   const profile = profileFor(visual.vendorId);
   // 屋顶用较暗的品牌色，厂商名要压在深色名牌上所以另取一档更亮的
@@ -165,15 +136,12 @@ export function ModelRoom({
   const wear = WEAR[visual.stage];
   const bob = `${phase(visual.slug)}s`;
 
-  const shelf = bookshelfOf(model);
-  const dust = shelfDustOf(model);
-  const computer = scales.computer.computerOf(model);
   const league = computer.league ? SWE_LEAGUE[computer.league] : null;
   const scale = TIER_SCALE[visual.size.tier] ?? 1;
   const cell = `calc(${FIGURE} * ${scale})`;
 
-  const birth = model.releaseDate
-    ? model.releaseDate.slice(0, 7).replace('-', '.')
+  const birth = card.releaseDate
+    ? card.releaseDate.slice(0, 7).replace('-', '.')
     : '????.??';
 
   const computerTitle = league
@@ -191,7 +159,11 @@ export function ModelRoom({
         className="relative transition-transform duration-150 group-hover:-translate-y-1"
         style={{ ['--bob-delay' as string]: bob }}
       >
-        <Roof continent={continent} color={accent} />
+        <div
+          className={continent === 'east' ? 'roof-e' : 'roof-w'}
+          style={{ color: accent }}
+          aria-hidden
+        />
 
         {/* 屋内剖面 */}
         <div
@@ -199,38 +171,17 @@ export function ModelRoom({
           style={{ height: ROOM_H, background: wear.wall }}
         >
           {/* 墙面砖缝 */}
-          <div
-            className="absolute inset-0 opacity-40"
-            style={{
-              backgroundImage:
-                'repeating-linear-gradient(0deg, rgb(0 0 0 / 0.16) 0 1px, transparent 1px 14px), repeating-linear-gradient(90deg, rgb(0 0 0 / 0.12) 0 1px, transparent 1px 22px)',
-            }}
-            aria-hidden
-          />
+          <div className="room-bricks" aria-hidden />
 
           {/* 门楣匾额：出生年月。这是「谁更老」最直接的答案。 */}
-          <div
-            className="absolute left-1.5 top-1.5 z-20 border border-black/40 px-1.5 py-px font-pixel text-[12px] leading-tight"
-            style={{ background: 'rgb(0 0 0 / 0.45)', color: 'var(--color-gold)' }}
-          >
-            {birth}
-          </div>
+          <div className="room-birth font-pixel">{birth}</div>
 
           {/* 地板 */}
-          <div
-            className="absolute inset-x-0 bottom-0 h-3.5"
-            style={{
-              background: 'var(--color-floor)',
-              boxShadow: 'inset 0 2px 0 rgb(0 0 0 / 0.4)',
-              backgroundImage:
-                'repeating-linear-gradient(90deg, rgb(255 255 255 / 0.05) 0 1px, transparent 1px 16px)',
-            }}
-            aria-hidden
-          />
+          <div className="room-floor" aria-hidden />
 
           {/* 陈设：左书架、中角色、右电脑，全部贴地对齐 */}
           <div className="absolute inset-x-0 bottom-3.5 flex items-end justify-between px-1.5">
-            <div className="shrink-0" title={`上下文 ${model.contextWindow ?? '未知'}`}>
+            <div className="shrink-0" title={`上下文 ${stat.contextWindow ?? '未知'}`}>
               {shelf ? (
                 <Bookshelf tier={shelf} dust={dust} size={1.4} title="上下文窗口" muted />
               ) : (
@@ -244,19 +195,16 @@ export function ModelRoom({
                 width: cell,
                 height: cell,
                 // 幽灵态整体作用在角色和它的叠加层上
-                opacity: visual.stage === 'ghost' ? 0.45 : 1,
+                opacity: visual.stage === 'ghost' ? 0.45 : undefined,
                 filter: visual.stage === 'ghost' ? 'grayscale(0.85)' : undefined,
               }}
             >
               {hasSprite ? (
                 <div
-                  className="anim-idle anim-walk absolute inset-0"
+                  className="anim-idle anim-walk room-sprite"
                   style={{
-                    backgroundImage: `url(${asset(`/sprites/${visual.slug}.png`)})`,
+                    backgroundImage: `url(${spritesBase}${visual.slug}.png)`,
                     backgroundSize: `calc(${cell} * ${SHEET_COLUMNS}) auto`,
-                    backgroundPosition: '0 0',
-                    backgroundRepeat: 'no-repeat',
-                    imageRendering: 'pixelated',
                     ['--sheet-width' as string]: `calc(${cell} * ${SHEET_COLUMNS})`,
                     ['--walk-row' as string]: `calc(${cell} * ${-ROW_WALK_FRONT})`,
                   }}
@@ -279,7 +227,7 @@ export function ModelRoom({
               {overlaysNeeded && (
                 <StateOverlays
                   visual={visual}
-                  anchors={anchorsFor(visual.slug)}
+                  anchors={anchors}
                   hideFog={pruning.fog}
                 />
               )}
@@ -316,10 +264,7 @@ export function ModelRoom({
         </div>
 
         {/* 名牌 */}
-        <div
-          className="border-[3px] border-t-0 border-[var(--color-ink)] px-2 py-1.5"
-          style={{ background: 'var(--color-plate)' }}
-        >
+        <div className="border-[3px] border-t-0 border-[var(--color-ink)] bg-[var(--color-plate)] px-2 py-1.5">
           {/*
             标签排在最上面，是整间屋子最先该被读到的东西。
             「全球最强」「白菜价」「刚出生」这类人话，比任何视觉隐喻都好懂。
@@ -342,8 +287,8 @@ export function ModelRoom({
             <span className="truncate" style={{ color: nameColor }}>
               {profile.nameZh}
             </span>
-            <span className="ml-auto shrink-0 flex items-center gap-1.5">
-              <StatRow model={model} accent={nameColor} numbers={false} prune={pruning} />
+            <span className="ml-auto flex shrink-0 items-center gap-1.5">
+              <StatRow model={stat} accent={nameColor} numbers={false} prune={pruning} />
             </span>
           </div>
 

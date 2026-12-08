@@ -210,7 +210,74 @@ async function main() {
       check(before !== (await fingerprint(lb)), `${label} #${i + 1} 生效`);
     }
   }
+  // 厂商下拉面板按需展开校验
+  const vendorSummary = lb.locator('details summary', { hasText: /厂商/ }).first();
+  if ((await vendorSummary.count()) > 0) {
+    await vendorSummary.click();
+    await lb.waitForTimeout(300);
+    const firstVendorCheck = lb.locator('details ul input[type="checkbox"]').first();
+    const hasVendors = (await firstVendorCheck.count()) > 0;
+    check(hasVendors, '厂商筛选下拉可按需展开');
+    if (hasVendors) {
+      const before = await fingerprint(lb);
+      await firstVendorCheck.click();
+      await lb.waitForTimeout(400);
+      check(before !== (await fingerprint(lb)), '厂商多选筛选生效');
+    }
+  }
   await lb.close();
+
+  // ---------------------------------------------------------------- 按需展开（首页更多厂商 / 时间线历史归档）
+  console.log('\n— 按需展开 —');
+  const more = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+  let moreJsonOk = false;
+  const badMoreSprites: string[] = [];
+  more.on('response', (r) => {
+    if (r.url().includes('plaza-more.json') && r.status() === 200) moreJsonOk = true;
+    if (r.url().includes('/sprites/') && r.status() >= 400) badMoreSprites.push(r.url());
+  });
+  await more.goto(`${BASE}/index.html`, { waitUntil: 'networkidle' });
+  await more.waitForTimeout(800);
+  const moreSummary = more.locator('details summary').first();
+  const hasMore = (await moreSummary.count()) > 0;
+  check(hasMore, '首页存在折叠区入口');
+  if (hasMore) {
+    await moreSummary.click();
+    await more.waitForTimeout(1200);
+    const expandedLinks = await more.locator('details[open] a[href*="model/"]').count();
+    check(moreJsonOk, '首页折叠区数据可加载');
+    check(expandedLinks > 5, '首页折叠区展开出屋子', `${expandedLinks} 条链接`);
+    check(badMoreSprites.length === 0, '首页折叠区精灵图可加载', badMoreSprites.slice(0, 2).join(' | '));
+    if (expandedLinks > 0) {
+      await more.locator('details[open] a[href*="model/"]').first().click();
+      await more.waitForTimeout(1600);
+      const ok = await more.evaluate(() => document.body.innerText.length > 400 && !document.body.innerText.includes('not found'));
+      check(ok, '首页折叠区屋子可点进详情');
+    }
+  }
+  await more.close();
+
+  const chr = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+  let archiveOk = false;
+  chr.on('response', (r) => {
+    if (r.url().includes('chronicle-archive.json') && r.status() === 200) archiveOk = true;
+  });
+  await chr.goto(`${BASE}/chronicle/index.html`, { waitUntil: 'networkidle' });
+  await chr.waitForTimeout(600);
+  const initialChr = await chr.locator('ol > li a[href*="model/"]').count();
+  const loadBtn = chr.locator('button', { hasText: /展开更早/ });
+  if ((await loadBtn.count()) > 0) {
+    await loadBtn.scrollIntoViewIfNeeded();
+    await chr.waitForTimeout(1200);
+    if ((await loadBtn.count()) > 0) {
+      await loadBtn.click().catch(() => {});
+      await chr.waitForTimeout(1000);
+    }
+    const afterChr = await chr.locator('ol > li a[href*="model/"]').count();
+    check(archiveOk, '时间线历史归档可加载');
+    check(afterChr > initialChr, '时间线历史归档展开成功', `${initialChr} → ${afterChr}`);
+  }
+  await chr.close();
 
   // ---------------------------------------------------------------- 站内跳转
   console.log('\n— 站内跳转 —');

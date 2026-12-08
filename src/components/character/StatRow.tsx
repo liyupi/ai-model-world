@@ -7,79 +7,13 @@ import type { ModelRecord } from '@/lib/types';
  * （上下文 74%、价格 62%、感官 74%）用形象表达要么看不清、要么会撞车。
  * 一行「1M · $15 · 眼耳」比十个视觉隐喻更快回答「这俩到底差在哪」。
  *
- * 图标是 8×8 的像素 SVG，与全站的像素语言一致，但数字用可读的无衬线字体。
+ * 6 枚 8×8 像素图标定义在 globals.css（.si-*），用 currentColor 随厂商色染色，
+ * 与内联 SVG 逐像素等价，同时避免在首页几十间屋子里重复展开上百段 <svg>。
  */
 
-const ICON = 11;
-
-function Icon({ children, title }: { children: React.ReactNode; title: string }) {
-  return (
-    <svg
-      viewBox="0 0 8 8"
-      width={ICON}
-      height={ICON}
-      shapeRendering="crispEdges"
-      role="img"
-      aria-label={title}
-      className="shrink-0"
-    >
-      <title>{title}</title>
-      {children}
-    </svg>
-  );
+function Icon({ kind, title }: { kind: string; title: string }) {
+  return <span className={`si si-${kind}`} role="img" aria-label={title} title={title} />;
 }
-
-const EyeIcon = (c: string) => (
-  <Icon title="能看图">
-    <rect x="1" y="3" width="6" height="2" fill={c} />
-    <rect x="2" y="2" width="4" height="1" fill={c} />
-    <rect x="2" y="5" width="4" height="1" fill={c} />
-    <rect x="3" y="3" width="2" height="2" fill="#10101c" />
-  </Icon>
-);
-
-const EarIcon = (c: string) => (
-  <Icon title="能听声">
-    <rect x="1" y="2" width="2" height="4" fill={c} />
-    <rect x="5" y="2" width="2" height="4" fill={c} />
-    <rect x="3" y="1" width="2" height="1" fill={c} />
-  </Icon>
-);
-
-const BrushIcon = (c: string) => (
-  <Icon title="能画图">
-    <rect x="5" y="1" width="2" height="2" fill={c} />
-    <rect x="3" y="3" width="2" height="2" fill={c} />
-    <rect x="1" y="5" width="2" height="2" fill={c} />
-  </Icon>
-);
-
-const ToolIcon = (c: string) => (
-  <Icon title="会用工具">
-    <rect x="1" y="1" width="2" height="2" fill={c} />
-    <rect x="3" y="3" width="2" height="2" fill={c} />
-    <rect x="5" y="5" width="2" height="2" fill={c} />
-    <rect x="1" y="5" width="2" height="2" fill={c} />
-  </Icon>
-);
-
-const ThinkIcon = (c: string) => (
-  <Icon title="会深思">
-    <rect x="2" y="1" width="4" height="4" fill={c} />
-    <rect x="3" y="5" width="2" height="1" fill={c} />
-    <rect x="3" y="6" width="2" height="1" fill={c} />
-    <rect x="3" y="2" width="2" height="2" fill="#10101c" />
-  </Icon>
-);
-
-const KeyIcon = (c: string) => (
-  <Icon title="开源权重">
-    <rect x="1" y="2" width="3" height="3" fill={c} />
-    <rect x="2" y="3" width="1" height="1" fill="#10101c" />
-    <rect x="4" y="3" width="3" height="1" fill={c} />
-    <rect x="6" y="4" width="1" height="1" fill={c} />
-  </Icon>
-);
 
 function shortContext(tokens: number | null): string | null {
   if (tokens == null) return null;
@@ -97,8 +31,14 @@ function shortPrice(usd: number | null): string | null {
   return `$${Math.round(usd)}`;
 }
 
+/** StatRow 真正消费的字段子集，方便首页折叠区按需加载时只传轻量 JSON */
+export type StatRowModel = Pick<
+  ModelRecord,
+  'contextWindow' | 'pricing' | 'modalities' | 'capabilities' | 'openWeights'
+>;
+
 export interface StatRowProps {
-  model: ModelRecord;
+  model: StatRowModel;
   accent: string;
   /**
    * 是否显示上下文与价格的数字。
@@ -122,14 +62,17 @@ export function StatRow({ model, accent, numbers = true, prune }: StatRowProps) 
   const input = new Set(model.modalities.input);
   const output = new Set(model.modalities.output);
 
-  const icons = [
-    input.has('image') && EyeIcon(accent),
-    (input.has('audio') || output.has('audio')) && EarIcon(accent),
-    output.has('image') && BrushIcon(accent),
-    model.capabilities.reasoning === true && !prune?.thinkIcon && ThinkIcon(accent),
-    model.capabilities.toolCall === true && !prune?.toolIcon && ToolIcon(accent),
-    model.openWeights === true && KeyIcon(accent),
-  ].filter(Boolean);
+  const icons: Array<{ kind: string; title: string }> = [];
+  if (input.has('image')) icons.push({ kind: 'eye', title: '能看图' });
+  if (input.has('audio') || output.has('audio')) icons.push({ kind: 'ear', title: '能听声' });
+  if (output.has('image')) icons.push({ kind: 'brush', title: '能画图' });
+  if (model.capabilities.reasoning === true && !prune?.thinkIcon) {
+    icons.push({ kind: 'think', title: '会深思' });
+  }
+  if (model.capabilities.toolCall === true && !prune?.toolIcon) {
+    icons.push({ kind: 'tool', title: '会用工具' });
+  }
+  if (model.openWeights === true) icons.push({ kind: 'key', title: '开源权重' });
 
   return (
     <div className="flex items-center gap-2 text-[13px] leading-tight">
@@ -149,11 +92,16 @@ export function StatRow({ model, accent, numbers = true, prune }: StatRowProps) 
           </span>
         </>
       )}
-      <span className={`flex items-center gap-1 ${numbers ? 'ml-auto' : ''}`}>
-        {icons.map((icon, i) => (
-          <span key={i}>{icon}</span>
-        ))}
-      </span>
+      {icons.length > 0 && (
+        <span
+          className={numbers ? 'ml-auto flex items-center gap-1' : 'flex items-center gap-1'}
+          style={{ color: accent }}
+        >
+          {icons.map((ic) => (
+            <Icon key={ic.kind} kind={ic.kind} title={ic.title} />
+          ))}
+        </span>
+      )}
     </div>
   );
 }

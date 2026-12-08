@@ -4,32 +4,30 @@ import { Plaza } from '@/components/world/Plaza';
 import { SiteNav } from '@/components/world/SiteNav';
 import { DEFAULT_LANG, getDict } from '@/lib/i18n';
 import { isSampleData, loadSnapshot } from '@/lib/snapshot';
-import { buildPlazaRoster } from '@/lib/roster';
 import { listSpriteSlugs, spriteOverlaysBaked } from '@/lib/sprites-available';
 import { canonicalVendorId, VENDOR_REGISTRY } from '@/data/vendor-registry';
-import { attributionFor, loadAttribution } from '@/lib/attribution';
+import { preparePlaza } from '@/lib/plaza-server';
 import { buildChampions } from '@/lib/champions';
 import { ChampionRow } from '@/components/world/ChampionRow';
 import { buildKindGroups } from '@/lib/kind';
 import { KindRow } from '@/components/world/KindRow';
 import { PageJump } from '@/components/world/PageJump';
+import { asset } from '@/lib/asset';
 
 export default function Page() {
   const dict = getDict(DEFAULT_LANG);
   const snapshot = loadSnapshot();
   const now = new Date(snapshot.generatedAt);
   const registryHas = (id: string) => canonicalVendorId(id) in VENDOR_REGISTRY;
-  const rosters = buildPlazaRoster(snapshot.models, snapshot.vendors, now, registryHas);
   const spriteSlugs = listSpriteSlugs();
+  const overlaysNeeded = !spriteOverlaysBaked();
+  const plaza = preparePlaza(snapshot, spriteSlugs, overlaysNeeded);
+  const { rosters } = plaza;
   const champions = buildChampions(snapshot.models, snapshot.vendors, now, registryHas);
   const kindGroups = buildKindGroups(snapshot.models, now, registryHas);
 
   const alive = snapshot.models.filter((m) => !m.retiredAt).length;
   const updated = `${now.getUTCMonth() + 1} 月 ${now.getUTCDate()} 日`;
-
-  const attribution = loadAttribution();
-  const proIsThirdParty = (id: string) =>
-    attributionFor(attribution, id, 'swe_bench_pro')?.attributionType === 'third-party';
 
   return (
     <main className="flex min-h-dvh flex-col">
@@ -118,14 +116,12 @@ export default function Page() {
           </div>
 
           <Plaza
-            rosters={rosters}
-            allModels={snapshot.models}
-            vendors={snapshot.vendors}
+            continents={plaza.continents}
+            pruning={plaza.pruning}
             lang={DEFAULT_LANG}
-            spriteSlugs={spriteSlugs}
-            now={now}
-            proIsThirdParty={proIsThirdParty}
-            overlaysNeeded={!spriteOverlaysBaked()}
+            spritesBase={asset('/sprites/')}
+            moreDataUrl={asset('/plaza-more.json')}
+            overlaysNeeded={overlaysNeeded}
           />
         </div>
       </div>

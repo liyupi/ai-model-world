@@ -1,14 +1,11 @@
-import Link from 'next/link';
-import { ModelRoom } from '@/components/character/ModelRoom';
-import { buildScales, buildVisualPruning, rankByEci, visualOf } from '@/lib/derive';
-import { assignTraits, buildTraitContext } from '@/lib/traits';
-import { buildAptitudeScale } from '@/lib/aptitude';
-import { buildPersonaContext, personaFor } from '@/lib/persona';
-import { newerThanFlagship } from '@/lib/roster';
-import type { ContinentRoster, PlazaTier, RosterEntry } from '@/lib/roster';
-import type { Continent, ModelRecord, Vendor } from '@/lib/types';
+import { ModelRoom, NewerNote } from '@/components/character/ModelRoom';
+import type { VisualPruning } from '@/lib/derive';
+import type { PlazaContinentView } from '@/lib/plaza-server';
+import type { PlazaTier } from '@/lib/roster';
+import type { Continent } from '@/lib/types';
 import { getDict, type Lang } from '@/lib/i18n';
 import { SectionFrame } from './SectionFrame';
+import { MoreVendors } from './MoreVendors';
 
 /**
  * 广场：国外、国内两个区，各自按厂商实力分成三条街，每条街整行铺满。
@@ -32,7 +29,6 @@ import { SectionFrame } from './SectionFrame';
  * 区内的三块路牌回答「多强」，屏幕不留空白，又不用来回滚动。
  */
 
-const TIER_ORDER: PlazaTier[] = ['top', 'main', 'unscored'];
 const CONTINENT_ORDER: Continent[] = ['west', 'east'];
 
 /** 分区底色只用一层从顶边落下来的极淡识别色晕，不画任何线——线会干扰读字 */
@@ -76,114 +72,34 @@ function Signpost({ tier, count, lang }: { tier: PlazaTier; count: number; lang:
   );
 }
 
-/**
- * 「本家更新」便条，钉在屋子下沿。
- *
- * 屋里站的是这家当下最强的一位，这是对的；但读者看到自己刚在新闻里读到的型号
- * 不在广场上，第一反应是「这站没更新」。便条把事实说出来，并给一条直达的路。
- *
- * 为什么在屋子外面而不是名牌里加一行：整间屋子本身就是一个指向门面的链接，
- * 链接里不能再嵌链接。做成屋子的兄弟节点，HTML 合法，两个点击目标也不会打架。
- */
-function NewerNote({ model, lang }: { model: ModelRecord; lang: Lang }) {
-  const dict = getDict(lang);
-  return (
-    <Link
-      href={`/model/${model.slug}/`}
-      title={dict.plaza.newerHint(model.name, model.releaseDate ?? '未知日期')}
-      className="mt-1 flex items-center gap-1 border-2 border-t-0 border-[var(--color-ink)] px-2 py-1 text-[12px] leading-tight text-[var(--color-parchment-dim)] transition-colors hover:text-[var(--color-gold)]"
-      style={{ background: 'rgb(255 255 255 / 0.04)' }}
-    >
-      <span className="shrink-0 text-[var(--color-gold)]">▲</span>
-      <span className="truncate">{dict.plaza.newer(model.name)}</span>
-    </Link>
-  );
-}
-
 interface PlazaProps {
-  rosters: ContinentRoster[];
-  allModels: ModelRecord[];
-  /** 人设里的「国内厂商里」「国外厂商里」这类限定域要按厂商归属判定 */
-  vendors: Vendor[];
+  continents: PlazaContinentView[];
+  pruning: VisualPruning;
   lang: Lang;
-  spriteSlugs: ReadonlySet<string>;
-  now: Date;
-  /** SWE-Bench Pro 的成绩是不是第三方测的。两类来源中位数差 18 分，必须分开分档。 */
-  proIsThirdParty: (modelId: string) => boolean;
+  /** 精灵图目录前缀，由服务端用 asset('/sprites/') 算好传入 */
+  spritesBase: string;
+  /** 折叠区长尾厂商的数据文件地址，由服务端用 asset('/plaza-more.json') 算好传入 */
+  moreDataUrl: string;
   /** 精灵图未烘焙皇冠、光环等状态层，需要前端补画 */
   overlaysNeeded: boolean;
 }
 
 export function Plaza({
-  rosters,
-  allModels,
-  vendors,
+  continents,
+  pruning,
   lang,
-  spriteSlugs,
-  now,
-  proIsThirdParty,
+  spritesBase,
+  moreDataUrl,
   overlaysNeeded,
 }: PlazaProps) {
   const dict = getDict(lang);
-  const ranks = rankByEci(allModels);
-  // 档位与标签都按全体模型自校准，所以必须用完整模型集而不是广场阵容来建标尺
-  const scales = buildScales(allModels, proIsThirdParty);
-  // 名次与档位要跟全体模型比，但标签的稀有度只跟**同屏展示的这批**比——
-  // 「百万记性」放在 485 个模型里算稀有，放在一屏旗舰里就人手一块了
-  const traitCtx = buildTraitContext(allModels);
-  const displayed = rosters.flatMap((r) => [...r.entries, ...r.others].map((e) => e.model));
-  const traitMap = assignTraits(displayed, traitCtx, now);
-  // 能力条同样跟全体模型比。只跟同屏这几十个比的话，「记性」会因为旗舰模型
-  // 普遍是百万上下文而全部顶格，条子就白画了。
-  const aptitude = buildAptitudeScale(allModels);
-  // 人设要在**全体模型**里评「谁是第一」。只跟同屏这几十个比的话，
-  // 「全世界最便宜的模型」会颁给广场上最便宜的那个，而不是真的全球最便宜。
-  const personaCtx = buildPersonaContext(allModels, vendors);
-  // 视觉裁剪只看**同屏这批**：全库 485 个里空桌占八成没有意义，
-  // 广场上这几十个当家门面里占八成才说明这个视觉元素失效了
-  const pruning = buildVisualPruning(displayed, scales);
+  const byContinent = new Map(continents.map((c) => [c.continent, c]));
 
-  // 「本家更新」那行提示要在同厂全部模型里找，而不是只在广场阵容里找
-  const byVendor = new Map<string, ModelRecord[]>();
-  for (const m of allModels) {
-    const list = byVendor.get(m.vendorId);
-    if (list) list.push(m);
-    else byVendor.set(m.vendorId, [m]);
-  }
-
-  const renderRoom = (continent: Continent, entry: RosterEntry) => {
-    const newer = newerThanFlagship(entry.model, byVendor.get(entry.model.vendorId) ?? []);
-    return (
-      <div key={entry.model.id}>
-        <ModelRoom
-          model={entry.model}
-          visual={visualOf(entry.model, ranks.get(entry.model.id) ?? null, now, scales)}
-          continent={continent}
-          lang={lang}
-          hasSprite={spriteSlugs.has(entry.model.slug)}
-          traits={traitMap.get(entry.model.id) ?? []}
-          scales={scales}
-          overlaysNeeded={overlaysNeeded}
-          aptitude={aptitude.rowOf(entry.model)}
-          persona={personaFor(entry.model, personaCtx)}
-          pruning={pruning}
-        />
-        {newer && <NewerNote model={newer} lang={lang} />}
-      </div>
-    );
-  };
-
-  const byContinent = new Map(rosters.map((r) => [r.continent, r]));
-
-  /** 一块大陆：标题 + 三条街 + 折叠区，整行铺满 */
+  /** 一块大陆：标题 + 三条街 + 按需加载折叠区，整行铺满 */
   const renderContinent = (continent: Continent) => {
-    const roster = byContinent.get(continent);
-    if (!roster) return null;
+    const view = byContinent.get(continent);
+    if (!view) return null;
     const style = CONTINENT_STYLE[continent];
-    const streets = TIER_ORDER.map((tier) => ({
-      tier,
-      entries: roster.entries.filter((e) => e.tier === tier),
-    })).filter((s) => s.entries.length > 0);
 
     return (
       <div>
@@ -196,7 +112,7 @@ export function Plaza({
             {dict.continent[continent]}
           </h2>
           <span className="text-[13px] text-[var(--color-ghost)]">
-            {dict.plaza.vendorCount(roster.entries.length)}
+            {dict.plaza.vendorCount(view.featuredCount)}
           </span>
         </header>
 
@@ -206,25 +122,35 @@ export function Plaza({
           scanDelay={continent === 'west' ? '-6s' : '-1.5s'}
           className="px-2 pb-5 pt-4 sm:px-3"
         >
-          {streets.map((street, i) => (
+          {view.streets.map((street, i) => (
             <div key={street.tier} className={i > 0 ? 'mt-7 border-t border-white/10 pt-5' : ''}>
-              <Signpost tier={street.tier} count={street.entries.length} lang={lang} />
+              <Signpost tier={street.tier} count={street.cards.length} lang={lang} />
               <div className="flex flex-wrap justify-center gap-x-2 gap-y-5 sm:justify-start sm:gap-x-3 sm:gap-y-6">
-                {street.entries.map((e) => renderRoom(continent, e))}
+                {street.cards.map((card) => (
+                  <div key={card.id}>
+                    <ModelRoom
+                      card={card}
+                      lang={lang}
+                      spritesBase={spritesBase}
+                      overlaysNeeded={overlaysNeeded}
+                      pruning={pruning}
+                    />
+                    {card.newer && <NewerNote model={card.newer} lang={lang} />}
+                  </div>
+                ))}
               </div>
             </div>
           ))}
 
-          {/* 折叠区用原生 details，不需要任何 JavaScript */}
-          {roster.others.length > 0 && (
-            <details className="mt-6 border-t border-white/10 pt-4">
-              <summary className="cursor-pointer list-none text-[13px] text-[var(--color-ghost)] hover:text-[var(--color-parchment)]">
-                ▸ {dict.plaza.moreVendors(roster.others.length)}
-              </summary>
-              <div className="mt-4 flex flex-wrap justify-center gap-x-2 gap-y-5 sm:justify-start sm:gap-x-3 sm:gap-y-6">
-                {roster.others.map((e) => renderRoom(continent, e))}
-              </div>
-            </details>
+          {/* 长尾与社区微调厂商按需拉取，既不占首页 HTML 体积，展开后与主力屋完全同款 */}
+          {view.othersCount > 0 && (
+            <MoreVendors
+              continent={continent}
+              count={view.othersCount}
+              lang={lang}
+              dataUrl={moreDataUrl}
+              spritesBase={spritesBase}
+            />
           )}
         </SectionFrame>
       </div>

@@ -1,5 +1,5 @@
 import type { CharacterVisual } from '@/lib/derive';
-import { FRAME_SIZE, type SpriteAnchors } from '@/lib/sprite-manifest';
+import { FRAME_SIZE, type SpriteAnchors } from '@/lib/sprite-anchors';
 
 /**
  * 角色的状态叠加层。
@@ -13,11 +13,11 @@ import { FRAME_SIZE, type SpriteAnchors } from '@/lib/sprite-manifest';
  *
  * 位置全部来自合成管线实测的 `anchors`，不是拍脑袋的百分比——
  * 头顶高度会随体型、发型体积、有没有戴耳机而变，实测 Qwen3.8 Max 的颅骨顶
- * 比 Claude Fable 5 低 3 像素，硬编码一定会有角色把皇冠戴歪。
+ * 比 Claude Fable 5 低 3 像素，硬编码一定会有角色戴歪。
  */
 
-/** 把 64 像素画布内的坐标换算成相对显示盒的百分比 */
-const pct = (v: number) => `${(v / FRAME_SIZE) * 100}%`;
+/** 把 64 像素画布内的坐标换算成相对显示盒的百分比，保留两位小数避免长浮点尾数 */
+const pct = (v: number) => `${Math.round(((v / FRAME_SIZE) * 100) * 100) / 100}%`;
 
 function Crown({
   kind,
@@ -37,6 +37,12 @@ function Crown({
   // 略宽于颅骨，像真的扣在头上而不是悬着
   const width = skull.width * 1.18;
   const height = width * 0.6;
+  const basePath = tall
+    ? 'M1 3h3v5h-3zM8 0h4v8h-4zM16 3h3v5h-3zM1 8h18v3h-18z'
+    : 'M1 5h3v3h-3zM8 3h4v5h-4zM16 5h3v3h-3zM1 8h18v3h-18z';
+  const litPath = tall
+    ? 'M1 3h3v1h-3zM8 0h4v1h-4zM16 3h3v1h-3zM1 8h18v1h-18z'
+    : 'M1 5h3v1h-3zM8 3h4v1h-4zM16 5h3v1h-3zM1 8h18v1h-18z';
 
   return (
     <svg
@@ -51,29 +57,38 @@ function Crown({
       }}
       aria-hidden
     >
-      <rect x="1" y={tall ? 3 : 5} width="3" height={tall ? 5 : 3} fill={palette.base} />
-      <rect x="8" y={tall ? 0 : 3} width="4" height={tall ? 8 : 5} fill={palette.base} />
-      <rect x="16" y={tall ? 3 : 5} width="3" height={tall ? 5 : 3} fill={palette.base} />
-      <rect x="1" y={tall ? 3 : 5} width="3" height="1" fill={palette.lit} />
-      <rect x="8" y={tall ? 0 : 3} width="4" height="1" fill={palette.lit} />
-      <rect x="16" y={tall ? 3 : 5} width="3" height="1" fill={palette.lit} />
-      <rect x="1" y="8" width="18" height="3" fill={palette.base} />
-      <rect x="1" y="8" width="18" height="1" fill={palette.lit} />
-      <rect x="1" y="11" width="18" height="1" fill={palette.dark} />
-      <rect x="9" y="9" width="2" height="2" fill={palette.gem} />
-      {tall && (
-        <>
-          <rect x="4" y="9" width="2" height="2" fill={palette.gem} opacity="0.7" />
-          <rect x="14" y="9" width="2" height="2" fill={palette.gem} opacity="0.7" />
-        </>
-      )}
+      <path d={basePath} fill={palette.base} />
+      <path d={litPath} fill={palette.lit} />
+      <path d="M1 11h18v1h-18z" fill={palette.dark} />
+      <path d="M9 9h2v2h-2z" fill={palette.gem} />
+      {tall && <path d="M4 9h2v2h-2zM14 9h2v2h-2z" fill={palette.gem} opacity={0.7} />}
     </svg>
   );
 }
 
+const HALO_PATHS: Record<1 | 2 | 3, Array<{ op: number; d: string }>> = {
+  1: [
+    { op: 0.9, d: 'M4 8h20v1h-20z' },
+    { op: 0.45, d: 'M2 8h2v1h-2zM24 8h2v1h-2z' },
+  ],
+  2: [
+    { op: 0.9, d: 'M4 8h20v1h-20z' },
+    { op: 0.7, d: 'M8 5.4h12v1h-12z' },
+    { op: 0.45, d: 'M2 8h2v1h-2zM24 8h2v1h-2z' },
+    { op: 0.35, d: 'M6 5.4h2v1h-2zM20 5.4h2v1h-2z' },
+  ],
+  3: [
+    { op: 0.9, d: 'M4 8h20v1h-20z' },
+    { op: 0.7, d: 'M8 5.4h12v1h-12z' },
+    { op: 0.5, d: 'M12 2.8h4v1h-4z' },
+    { op: 0.45, d: 'M2 8h2v1h-2zM24 8h2v1h-2z' },
+    { op: 0.35, d: 'M6 5.4h2v1h-2zM20 5.4h2v1h-2z' },
+    { op: 0.25, d: 'M10 2.8h2v1h-2zM16 2.8h2v1h-2z' },
+  ],
+};
+
 /** 思考光环，层数就是推理档位。悬在头发顶端之上，同心环向外扩散。 */
 function Halo({ layers, head }: { layers: 1 | 2 | 3; head: SpriteAnchors['head'] }) {
-  const rings = Array.from({ length: layers }, (_, i) => i);
   const width = head.width * 1.25;
   const height = 3 + layers * 2.6;
 
@@ -88,17 +103,9 @@ function Halo({ layers, head }: { layers: 1 | 2 | 3; head: SpriteAnchors['head']
       aria-hidden
     >
       <svg viewBox="0 0 28 10" shapeRendering="crispEdges" className="anim-halo w-full">
-        {rings.map((i) => {
-          const inset = i * 4;
-          const y = 8 - i * 2.6;
-          return (
-            <g key={i} opacity={0.9 - i * 0.2}>
-              <rect x={4 + inset} y={y} width={20 - inset * 2} height="1" fill="#9fd8f5" />
-              <rect x={2 + inset} y={y} width="2" height="1" fill="#9fd8f5" opacity="0.5" />
-              <rect x={24 - inset} y={y} width="2" height="1" fill="#9fd8f5" opacity="0.5" />
-            </g>
-          );
-        })}
+        {HALO_PATHS[layers].map((p, i) => (
+          <path key={i} d={p.d} fill="#9fd8f5" opacity={p.op} />
+        ))}
       </svg>
     </div>
   );
@@ -107,18 +114,16 @@ function Halo({ layers, head }: { layers: 1 | 2 | 3; head: SpriteAnchors['head']
 /** 新生闪光：竖臂长的四芒星，绕着人身错开相位地眨 */
 function Sparkles({ body }: { body: SpriteAnchors['body'] }) {
   const stars = [
-    { x: body.x - 5, y: body.y + body.height * 0.18, size: 7, delay: '0s' },
+    { x: body.x - 5, y: body.y + body.height * 0.18, size: 7, delay: undefined },
     { x: body.x + body.width + 1, y: body.y + body.height * 0.34, size: 6, delay: '0.9s' },
     { x: body.x + body.width - 3, y: body.y - 2, size: 5, delay: '1.7s' },
   ];
   return (
     <>
       {stars.map((s, i) => (
-        <svg
+        <span
           key={i}
-          viewBox="0 0 7 9"
-          shapeRendering="crispEdges"
-          className="anim-twinkle pointer-events-none absolute"
+          className="sparkle-star anim-twinkle"
           style={{
             left: pct(s.x),
             top: pct(s.y),
@@ -126,11 +131,7 @@ function Sparkles({ body }: { body: SpriteAnchors['body'] }) {
             animationDelay: s.delay,
           }}
           aria-hidden
-        >
-          <rect x="3" y="0" width="1" height="9" fill="#b9f6c6" />
-          <rect x="1" y="4" width="5" height="1" fill="#b9f6c6" />
-          <rect x="2" y="3" width="3" height="3" fill="#ffffff" />
-        </svg>
+        />
       ))}
     </>
   );
@@ -142,16 +143,12 @@ function Fog({ body }: { body: SpriteAnchors['body'] }) {
   const height = body.height * 0.55;
   return (
     <div
-      className="pointer-events-none absolute"
+      className="overlay-fog"
       style={{
         left: pct(body.x - 3),
         width: pct(body.width + 6),
         top: pct(bottom - height),
         height: pct(height),
-        background:
-          'linear-gradient(to top, rgb(196 206 230 / 0.5), rgb(196 206 230 / 0.16) 45%, transparent 85%)',
-        maskImage: 'linear-gradient(to top, #000 30%, rgb(0 0 0 / 0.5) 70%, transparent)',
-        WebkitMaskImage: 'linear-gradient(to top, #000 30%, rgb(0 0 0 / 0.5) 70%, transparent)',
       }}
       aria-hidden
     />

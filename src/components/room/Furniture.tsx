@@ -5,10 +5,49 @@
  * 书架的层数、电脑的屏数、黑板上的公式密度本身就是数据档位，
  * 用循环生成既省掉几十张手绘，也保证「档位变了图必然跟着变」，不会出现图与数据脱节。
  *
+ * 同色同透明度的矩形按颜色合并成单条 <path>，画面逐像素不变，
+ * 同时把单只书架的 HTML 体积从 ~2.6 KB 压到 ~0.4 KB。
  * 所有图形都对齐整数像素网格并用 shapeRendering="crispEdges"，缩放到任意尺寸都锐利。
  */
 
 import type { ComputerTier, Tier } from '@/lib/derive';
+
+interface RectSpec {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  fill: string;
+  opacity?: number;
+}
+
+function round2(n: number): number {
+  return Math.round(n * 100) / 100;
+}
+
+/** 按 (fill, opacity) 合并矩形为最少条数的 <path>，保序以维持绘制遮挡关系 */
+function mergePaths(rects: RectSpec[]): Array<{ fill: string; opacity?: number; d: string }> {
+  const groups = new Map<string, { fill: string; opacity?: number; d: string }>();
+  for (const r of rects) {
+    const op = r.opacity != null && r.opacity !== 1 ? round2(r.opacity) : undefined;
+    const key = `${r.fill}|${op ?? 1}`;
+    const seg = `M${round2(r.x)} ${round2(r.y)}h${round2(r.w)}v${round2(r.h)}h${round2(-r.w)}z`;
+    const g = groups.get(key);
+    if (g) g.d += seg;
+    else groups.set(key, { fill: r.fill, opacity: op, d: seg });
+  }
+  return Array.from(groups.values());
+}
+
+function Paths({ rects }: { rects: RectSpec[] }) {
+  return (
+    <>
+      {mergePaths(rects).map((p, i) => (
+        <path key={i} d={p.d} fill={p.fill} opacity={p.opacity} />
+      ))}
+    </>
+  );
+}
 
 interface PixelSvgProps {
   width: number;
@@ -22,8 +61,8 @@ function PixelSvg({ width, height, size, children, title }: PixelSvgProps) {
   return (
     <svg
       viewBox={`0 0 ${width} ${height}`}
-      width={width * size}
-      height={height * size}
+      width={round2(width * size)}
+      height={round2(height * size)}
       shapeRendering="crispEdges"
       role="img"
       aria-label={title}
@@ -76,74 +115,78 @@ export function Computer({
   // 早先两者都画成一张空桌，那根横线在页面上什么也没传达，
   // 而且容易被读成「这个模型不会编程」。改成盖着防尘布、上面立一个问号牌。
   if (tier === 'none') {
+    const rects: RectSpec[] = [
+      { x: 2, y: deskY, w: W - 4, h: 2, fill: WOOD },
+      { x: 3, y: deskY + 2, w: 2, h: 3, fill: WOOD_DARK },
+      { x: W - 5, y: deskY + 2, w: 2, h: 3, fill: WOOD_DARK },
+      { x: 6, y: deskY - 7, w: 20, h: 7, fill: '#4b4260' },
+      { x: 7, y: deskY - 9, w: 18, h: 2, fill: '#5a5170' },
+      { x: 9, y: deskY - 10, w: 14, h: 1, fill: '#5a5170' },
+      { x: 6, y: deskY - 1, w: 4, h: 1, fill: '#3c3550' },
+      { x: 13, y: deskY - 1, w: 5, h: 1, fill: '#3c3550' },
+      { x: 21, y: deskY - 1, w: 5, h: 1, fill: '#3c3550' },
+      { x: 14, y: deskY - 6, w: 3, h: 1, fill: '#8b95b5' },
+      { x: 17, y: deskY - 5, w: 1, h: 1, fill: '#8b95b5' },
+      { x: 15, y: deskY - 4, w: 2, h: 1, fill: '#8b95b5' },
+      { x: 15, y: deskY - 2, w: 1, h: 1, fill: '#8b95b5' },
+    ];
     return (
       <PixelSvg width={W} height={H} size={size} title={title}>
-        <rect x={2} y={deskY} width={W - 4} height={2} fill={WOOD} />
-        <rect x={3} y={deskY + 2} width={2} height={3} fill={WOOD_DARK} />
-        <rect x={W - 5} y={deskY + 2} width={2} height={3} fill={WOOD_DARK} />
-        {/* 防尘布：一块起伏的灰布罩住桌面上的东西 */}
-        <rect x={6} y={deskY - 7} width={20} height={7} fill="#4b4260" />
-        <rect x={7} y={deskY - 9} width={18} height={2} fill="#5a5170" />
-        <rect x={9} y={deskY - 10} width={14} height={1} fill="#5a5170" />
-        <rect x={6} y={deskY - 1} width={4} height={1} fill="#3c3550" />
-        <rect x={13} y={deskY - 1} width={5} height={1} fill="#3c3550" />
-        <rect x={21} y={deskY - 1} width={5} height={1} fill="#3c3550" />
-        {/* 问号：明确表示未知而非没有 */}
-        <rect x={14} y={deskY - 6} width={3} height={1} fill="#8b95b5" />
-        <rect x={17} y={deskY - 5} width={1} height={1} fill="#8b95b5" />
-        <rect x={15} y={deskY - 4} width={2} height={1} fill="#8b95b5" />
-        <rect x={15} y={deskY - 2} width={1} height={1} fill="#8b95b5" />
+        <Paths rects={rects} />
       </PixelSvg>
     );
   }
 
-  const screens = [];
+  const deskRects: RectSpec[] = [
+    { x: 2, y: deskY, w: W - 4, h: 2, fill: WOOD },
+    { x: 3, y: deskY + 2, w: 2, h: 3, fill: WOOD_DARK },
+    { x: W - 5, y: deskY + 2, w: 2, h: 3, fill: WOOD_DARK },
+  ];
+  if (m.count > 0) deskRects.push({ x: 11, y: deskY - 1, w: 10, h: 1, fill: METAL });
+  if (tier === 'battlestation') {
+    deskRects.push({ x: 11, y: deskY - 1, w: 10, h: 1, fill: '#f5d76e', opacity: 0.8 });
+  }
+
+  const screenRects: RectSpec[] = [];
   const totalW = m.count * m.w + (m.count - 1);
   const startX = Math.round((W - totalW) / 2);
   for (let i = 0; i < m.count; i++) {
     const x = startX + i * (m.w + 1);
     const y = deskY - m.h - 1;
-    screens.push(
-      <g key={i} className={flicker && m.glow ? 'anim-screen' : undefined}>
-        <rect x={x} y={y} width={m.w} height={m.h} fill={METAL_DARK} />
-        <rect
-          x={x + 1}
-          y={y + 1}
-          width={m.w - 2}
-          height={m.h - 3}
-          fill={m.glow && !dim ? SCREEN_ON : SCREEN_OFF}
-          opacity={m.glow && !dim ? 0.85 : 1}
-        />
-        {/* 屏幕上的代码行，密度随档次提高 */}
-        {m.glow &&
-          !dim &&
-          Array.from({ length: Math.min(4, m.h - 4) }, (_, r) => (
-            <rect
-              key={r}
-              x={x + 2}
-              y={y + 2 + r * 2}
-              width={m.w - 4 - ((r * 3) % 4)}
-              height={1}
-              fill="#0b1622"
-              opacity={0.5}
-            />
-          ))}
-        <rect x={x + Math.floor(m.w / 2) - 1} y={y + m.h} width={2} height={1} fill={METAL} />
-      </g>,
-    );
+    screenRects.push({ x, y, w: m.w, h: m.h, fill: METAL_DARK });
+    screenRects.push({
+      x: x + 1,
+      y: y + 1,
+      w: m.w - 2,
+      h: m.h - 3,
+      fill: m.glow && !dim ? SCREEN_ON : SCREEN_OFF,
+      opacity: m.glow && !dim ? 0.85 : 1,
+    });
+    if (m.glow && !dim) {
+      const codeLines = Math.min(4, m.h - 4);
+      for (let r = 0; r < codeLines; r++) {
+        screenRects.push({
+          x: x + 2,
+          y: y + 2 + r * 2,
+          w: m.w - 4 - ((r * 3) % 4),
+          h: 1,
+          fill: '#0b1622',
+          opacity: 0.5,
+        });
+      }
+    }
+    screenRects.push({ x: x + Math.floor(m.w / 2) - 1, y: y + m.h, w: 2, h: 1, fill: METAL });
   }
 
   return (
     <PixelSvg width={W} height={H} size={size} title={title}>
-      {/* 桌面与桌腿 */}
-      <rect x={2} y={deskY} width={W - 4} height={2} fill={WOOD} />
-      <rect x={3} y={deskY + 2} width={2} height={3} fill={WOOD_DARK} />
-      <rect x={W - 5} y={deskY + 2} width={2} height={3} fill={WOOD_DARK} />
-      {screens}
-      {/* 键盘。空桌就什么都不放。 */}
-      {m.count > 0 && <rect x={11} y={deskY - 1} width={10} height={1} fill={METAL} />}
-      {tier === 'battlestation' && (
-        <rect x={11} y={deskY - 1} width={10} height={1} fill="#f5d76e" opacity={0.8} />
+      <Paths rects={deskRects} />
+      {flicker && m.glow ? (
+        <g className="anim-screen">
+          <Paths rects={screenRects} />
+        </g>
+      ) : (
+        <Paths rects={screenRects} />
       )}
     </PixelSvg>
   );
@@ -182,46 +225,39 @@ export function Bookshelf({
     ? ['#6b5a52', '#55665c', '#4a5570', '#7a6a56', '#5e5470', '#4c5f6e']
     : ['#c8553d', '#4a7c59', '#3859ff', '#f2a65a', '#8b5cf6', '#0ea5e9'];
 
-  const shelves = [];
+  const rects: RectSpec[] = [
+    { x: 0, y: 0, w: W, h: H, fill: WOOD },
+    { x: 1, y: 1, w: W - 2, h: H - 2, fill: 'var(--color-floor)' },
+  ];
+
   for (let s = 0; s < tier; s++) {
     const y = H - (s + 1) * SHELF_H;
     // 越上层落灰越重
     const dustHere = dust == null ? 0 : Math.max(0, dust * ((s + 1) / tier));
-    const books = [];
     let x = 2;
     let i = 0;
     while (x < W - 3) {
       const w = 2 + ((s * 7 + i * 3) % 3);
-      books.push(
-        <rect
-          key={i}
-          x={x}
-          y={y + 1}
-          width={w}
-          height={SHELF_H - 2}
-          fill={bookColors[(s * 3 + i) % bookColors.length]}
-          opacity={1 - dustHere * 0.65}
-        />,
-      );
+      rects.push({
+        x,
+        y: y + 1,
+        w,
+        h: SHELF_H - 2,
+        fill: bookColors[(s * 3 + i) % bookColors.length],
+        opacity: 1 - dustHere * 0.65,
+      });
       x += w + 1;
       i++;
     }
-    shelves.push(
-      <g key={s}>
-        {books}
-        <rect x={0} y={y + SHELF_H - 1} width={W} height={1} fill={WOOD_DARK} />
-        {dustHere > 0.15 && (
-          <rect x={1} y={y} width={W - 2} height={1} fill="#8b95b5" opacity={dustHere * 0.8} />
-        )}
-      </g>,
-    );
+    rects.push({ x: 0, y: y + SHELF_H - 1, w: W, h: 1, fill: WOOD_DARK });
+    if (dustHere > 0.15) {
+      rects.push({ x: 1, y, w: W - 2, h: 1, fill: '#8b95b5', opacity: dustHere * 0.8 });
+    }
   }
 
   return (
     <PixelSvg width={W} height={H} size={size} title={title}>
-      <rect x={0} y={0} width={W} height={H} fill={WOOD} />
-      <rect x={1} y={1} width={W - 2} height={H - 2} fill="var(--color-floor)" />
-      {shelves}
+      <Paths rects={rects} />
     </PixelSvg>
   );
 }
@@ -230,27 +266,29 @@ export function Bookshelf({
 export function Calendar({ label, size = 3, title }: { label: string; size?: number; title: string }) {
   const W = 20;
   const H = 18;
+  const rects: RectSpec[] = [
+    { x: 0, y: 2, w: W, h: H - 2, fill: '#f3e9d2' },
+    { x: 0, y: 2, w: W, h: 4, fill: '#c8553d' },
+    { x: 4, y: 0, w: 2, h: 4, fill: METAL },
+    { x: W - 6, y: 0, w: 2, h: 4, fill: METAL },
+  ];
+  // 日期格。缺数据时留空格，不编造。
+  if (label) {
+    for (let r = 0; r < 3; r++) {
+      for (let c = 0; c < 5; c++) {
+        rects.push({
+          x: 2 + c * 3.4,
+          y: 8 + r * 3.4,
+          w: 2,
+          h: 2,
+          fill: r === 1 && c === 2 ? '#c8553d' : '#c3b394',
+        });
+      }
+    }
+  }
   return (
     <PixelSvg width={W} height={H} size={size} title={title}>
-      <rect x={0} y={2} width={W} height={H - 2} fill="#f3e9d2" />
-      <rect x={0} y={2} width={W} height={4} fill="#c8553d" />
-      <rect x={4} y={0} width={2} height={4} fill={METAL} />
-      <rect x={W - 6} y={0} width={2} height={4} fill={METAL} />
-      {/* 日期格。缺数据时留空格，不编造。 */}
-      {label
-        ? Array.from({ length: 3 }, (_, r) =>
-            Array.from({ length: 5 }, (_, c) => (
-              <rect
-                key={`${r}-${c}`}
-                x={2 + c * 3.4}
-                y={8 + r * 3.4}
-                width={2}
-                height={2}
-                fill={r === 1 && c === 2 ? '#c8553d' : '#c3b394'}
-              />
-            )),
-          )
-        : null}
+      <Paths rects={rects} />
     </PixelSvg>
   );
 }
@@ -268,30 +306,29 @@ export function Blackboard({
   const W = 30;
   const H = 20;
   const lines = Math.round(density * 5);
+  const rects: RectSpec[] = [
+    { x: 0, y: 0, w: W, h: H, fill: WOOD_DARK },
+    { x: 1, y: 1, w: W - 2, h: H - 4, fill: '#1f3328' },
+  ];
+  for (let r = 0; r < lines; r++) {
+    const y = 3 + r * 3;
+    const segs = 2 + ((r * 5) % 3);
+    for (let s = 0; s < segs; s++) {
+      rects.push({
+        x: 3 + s * 8 + ((r * 3) % 3),
+        y,
+        w: 4 + ((r + s) % 3),
+        h: 1,
+        fill: '#e8e4d8',
+        opacity: 0.8,
+      });
+    }
+  }
+  rects.push({ x: 1, y: H - 3, w: W - 2, h: 2, fill: WOOD });
+
   return (
     <PixelSvg width={W} height={H} size={size} title={title}>
-      <rect x={0} y={0} width={W} height={H} fill={WOOD_DARK} />
-      <rect x={1} y={1} width={W - 2} height={H - 4} fill="#1f3328" />
-      {Array.from({ length: lines }, (_, r) => {
-        const y = 3 + r * 3;
-        const segs = 2 + ((r * 5) % 3);
-        return (
-          <g key={r}>
-            {Array.from({ length: segs }, (_, s) => (
-              <rect
-                key={s}
-                x={3 + s * 8 + ((r * 3) % 3)}
-                y={y}
-                width={4 + ((r + s) % 3)}
-                height={1}
-                fill="#e8e4d8"
-                opacity={0.8}
-              />
-            ))}
-          </g>
-        );
-      })}
-      <rect x={1} y={H - 3} width={W - 2} height={2} fill={WOOD} />
+      <Paths rects={rects} />
     </PixelSvg>
   );
 }
@@ -300,16 +337,18 @@ export function Blackboard({
 export function Fridge({ size = 3, title }: { size?: number; title: string }) {
   const W = 14;
   const H = 22;
+  const rects: RectSpec[] = [
+    { x: 0, y: 0, w: W, h: H, fill: '#cbd5e1' },
+    { x: 1, y: 1, w: W - 2, h: 7, fill: '#e2e8f0' },
+    { x: 1, y: 9, w: W - 2, h: H - 10, fill: '#e2e8f0' },
+    { x: W - 4, y: 4, w: 1, h: 3, fill: METAL },
+    { x: W - 4, y: 12, w: 1, h: 4, fill: METAL },
+    { x: 3, y: 12, w: 3, h: 3, fill: '#f5d76e' },
+    { x: 3, y: 17, w: 4, h: 2, fill: '#4cc9f0' },
+  ];
   return (
     <PixelSvg width={W} height={H} size={size} title={title}>
-      <rect x={0} y={0} width={W} height={H} fill="#cbd5e1" />
-      <rect x={1} y={1} width={W - 2} height={7} fill="#e2e8f0" />
-      <rect x={1} y={9} width={W - 2} height={H - 10} fill="#e2e8f0" />
-      <rect x={W - 4} y={4} width={1} height={3} fill={METAL} />
-      <rect x={W - 4} y={12} width={1} height={4} fill={METAL} />
-      {/* 冰箱贴 */}
-      <rect x={3} y={12} width={3} height={3} fill="#f5d76e" />
-      <rect x={3} y={17} width={4} height={2} fill="#4cc9f0" />
+      <Paths rects={rects} />
     </PixelSvg>
   );
 }
@@ -318,28 +357,24 @@ export function Fridge({ size = 3, title }: { size?: number; title: string }) {
 export function Gate({ open, size = 3, title }: { open: boolean; size?: number; title: string }) {
   const W = 24;
   const H = 20;
+  const rects: RectSpec[] = open
+    ? [
+        { x: 1, y: 2, w: 3, h: H - 2, fill: WOOD },
+        { x: W - 4, y: 2, w: 3, h: H - 2, fill: WOOD },
+        { x: 1, y: 0, w: W - 2, h: 2, fill: WOOD_DARK },
+        { x: 4, y: 4, w: 1, h: H - 4, fill: WOOD_DARK },
+        { x: W - 5, y: 4, w: 1, h: H - 4, fill: WOOD_DARK },
+      ]
+    : [
+        { x: 0, y: 0, w: W, h: H, fill: METAL_DARK },
+        { x: 1, y: 1, w: W - 2, h: H - 2, fill: METAL },
+        { x: W / 2 - 1, y: 1, w: 2, h: H - 2, fill: METAL_DARK },
+        { x: W / 2 - 3, y: H / 2 - 2, w: 6, h: 4, fill: '#f5d76e' },
+        { x: W / 2 - 1, y: H / 2 - 1, w: 2, h: 2, fill: METAL_DARK },
+      ];
   return (
     <PixelSvg width={W} height={H} size={size} title={title}>
-      {open ? (
-        <>
-          {/* 两根门柱，中间空着 */}
-          <rect x={1} y={2} width={3} height={H - 2} fill={WOOD} />
-          <rect x={W - 4} y={2} width={3} height={H - 2} fill={WOOD} />
-          <rect x={1} y={0} width={W - 2} height={2} fill={WOOD_DARK} />
-          {/* 敞开的门扇向内折 */}
-          <rect x={4} y={4} width={1} height={H - 4} fill={WOOD_DARK} />
-          <rect x={W - 5} y={4} width={1} height={H - 4} fill={WOOD_DARK} />
-        </>
-      ) : (
-        <>
-          <rect x={0} y={0} width={W} height={H} fill={METAL_DARK} />
-          <rect x={1} y={1} width={W - 2} height={H - 2} fill={METAL} />
-          {/* 门缝与锁 */}
-          <rect x={W / 2 - 1} y={1} width={2} height={H - 2} fill={METAL_DARK} />
-          <rect x={W / 2 - 3} y={H / 2 - 2} width={6} height={4} fill="#f5d76e" />
-          <rect x={W / 2 - 1} y={H / 2 - 1} width={2} height={2} fill={METAL_DARK} />
-        </>
-      )}
+      <Paths rects={rects} />
     </PixelSvg>
   );
 }

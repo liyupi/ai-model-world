@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { VendorCrest } from '@/components/character/VendorCrest';
 import { DEFAULT_LANG, getDict } from '@/lib/i18n';
 import { KINDS, type ModelKind } from '@/lib/kind';
@@ -128,6 +128,8 @@ export function ModelFilters({ value, onChange, vendors, models, matched }: Mode
     ];
   }, [vendors, models]);
 
+  const [vendorOpen, setVendorOpen] = useState(false);
+
   const set = <K extends keyof FilterState>(k: K, v: FilterState[K]) => onChange({ ...value, [k]: v });
   const toggleVendor = (id: string) =>
     set(
@@ -197,8 +199,8 @@ export function ModelFilters({ value, onChange, vendors, models, matched }: Mode
         </select>
       </label>
 
-      {/* 厂商多选：原生 details 做下拉，不需要额外状态，点外面收起靠浏览器自己 */}
-      <details className="relative">
+      {/* 厂商多选：原生 details 做下拉，展开后才渲染全部厂商列表，免得上百家厂商塞进首屏 HTML */}
+      <details className="relative" onToggle={(e) => setVendorOpen(e.currentTarget.open)}>
         <summary
           className="flex cursor-pointer list-none items-center gap-1.5 border-2 border-[var(--color-ink)] px-2 py-0.5 text-[13px] leading-5 select-none"
           style={{
@@ -211,43 +213,45 @@ export function ModelFilters({ value, onChange, vendors, models, matched }: Mode
             ▼
           </span>
         </summary>
-        <div className="pixel-panel-dark absolute left-0 top-full z-20 mt-1 max-h-72 w-64 overflow-y-auto p-2">
-          {vendorGroups.map((g) => (
-            <div key={g.label} className="mb-2 last:mb-0">
-              <div className="mb-1 text-[13px] text-[var(--color-ghost)]">{g.label}</div>
-              <ul className="grid grid-cols-2 gap-x-2">
-                {g.items.map((v) => {
-                  const on = value.vendors.includes(v.id);
-                  return (
-                    <li key={v.id}>
-                      <label className="flex cursor-pointer items-center gap-1.5 py-0.5 text-[13px] leading-5 hover:text-[var(--color-gold)]">
-                        <input
-                          type="checkbox"
-                          checked={on}
-                          onChange={() => toggleVendor(v.id)}
-                          className="accent-[var(--color-gold)]"
-                        />
-                        <VendorCrest motif={v.motif} accentColor={v.accent} size={12} />
-                        <span className="truncate" style={{ color: on ? 'var(--color-gold)' : undefined }}>
-                          {v.nameZh}
-                        </span>
-                      </label>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          ))}
-          {value.vendors.length > 0 && (
-            <button
-              type="button"
-              onClick={() => set('vendors', [])}
-              className="mt-1 text-[13px] text-[var(--color-ghost)] hover:text-[var(--color-gold)]"
-            >
-              清空厂商
-            </button>
-          )}
-        </div>
+        {vendorOpen && (
+          <div className="pixel-panel-dark absolute left-0 top-full z-20 mt-1 max-h-72 w-64 overflow-y-auto p-2">
+            {vendorGroups.map((g) => (
+              <div key={g.label} className="mb-2 last:mb-0">
+                <div className="mb-1 text-[13px] text-[var(--color-ghost)]">{g.label}</div>
+                <ul className="grid grid-cols-2 gap-x-2">
+                  {g.items.map((v) => {
+                    const on = value.vendors.includes(v.id);
+                    return (
+                      <li key={v.id}>
+                        <label className="flex cursor-pointer items-center gap-1.5 py-0.5 text-[13px] leading-5 hover:text-[var(--color-gold)]">
+                          <input
+                            type="checkbox"
+                            checked={on}
+                            onChange={() => toggleVendor(v.id)}
+                            className="accent-[var(--color-gold)]"
+                          />
+                          <VendorCrest motif={v.motif} accentColor={v.accent} size={12} />
+                          <span className="truncate" style={{ color: on ? 'var(--color-gold)' : undefined }}>
+                            {v.nameZh}
+                          </span>
+                        </label>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))}
+            {value.vendors.length > 0 && (
+              <button
+                type="button"
+                onClick={() => set('vendors', [])}
+                className="mt-1 text-[13px] text-[var(--color-ghost)] hover:text-[var(--color-gold)]"
+              >
+                清空厂商
+              </button>
+            )}
+          </div>
+        )}
       </details>
 
       <label className="flex cursor-pointer items-center gap-1.5 text-[13px] text-[var(--color-parchment)]">

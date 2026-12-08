@@ -96,8 +96,7 @@ Epoch 会回溯修正历史 ECI（Astra 从 169.2 调到 166.3），**分数小�
    角色只画了正面，精灵表的四个方向行都是同一段九帧浮动 + 眨眼循环（目前只在悬停时播放）。
 3. **英文版**。i18n 架子已搭好（`src/lib/i18n.ts` 的 `Dict` 接口 + 视图全部按 `lang` 参数化），
    第二期只需新增 `en` 字典与 `src/app/en/` 薄路由层。
-4. **首页体积优化**。首页 gzip 约 105 KB，主要是每间屋子的书架、电脑、家徽 SVG 各自展开。
-   用 SVG `<symbol>` + `<use>` 复用可以压掉一大截。
+4. ~~**首页体积优化**~~（2026-12-08 已完成，见第十二节；注意因 Toy 注入了 `<base href>`，走的是外部 CSS mask + 按需 JSON 外置，**不要**改成文档内 `<svg><use href="#..."/>`）。
 
 ---
 
@@ -152,9 +151,11 @@ CLI 认这个环境变量）。过期的表现是「判断要不要送审」那�
 手动触发：`gh workflow run toy.yml`，加 `-f force=true` 表示内容没变也送审。
 
 **平台限制 HTML 解压后不超过 1 MB**（2026-10-14 起，超了在「提交审核」一步直接拒收）。
-首页原本 2.9 MB、时间线 6.7 MB，现在靠两件事压下来：像素 SVG（家徽、能力格条）按颜色合成 path，
-不要再写成逐格 `<rect>`；`pack.ts` 把大页面的水合内联数据挪进 `*.flight.js`。
-打包时仍有 HTML 超限会直接报错。首页目前约 0.8 MB，往首页加内容时留意。
+2026-12-08 因上游长尾厂商涨到 97 家再次撞线，已做根治改造：
+1. **SVG 与样式全面瘦身**：22 枚厂商家徽由 `scripts/crests/gen-css.ts` 编译进外部 CSS（`src/app/crests.css`），能力条 / 屋顶 / 能力小图标 / 闪光改纯 CSS，家具与天际线按颜色合并 `<path>`，重复内联样式抽到 `globals.css`；
+2. **切断无限增长源**：首页折叠区「还有 N 家资料不全的厂商」外置到静态 `plaza-more.json` 按需展开，时间线 SSR 封顶前 400 个模型、更早历史外置到 `chronicle-archive.json` 滚底自动加载，排行榜/总表厂商下拉面板展开后才渲染；
+3. **`pack.ts` 保留大页 `*.flight.js` 外置与 1 MB 闸门**，并打印全站最大 5 个 HTML 占上限比例。
+改造后首页从 1093 KB 压至 ~319 KB、时间线纯 DOM 封顶 ~146 KB，厂商或模型继续翻倍也不会再撞上限。
 
 ### 用户说「更新数据」时怎么做
 
@@ -566,6 +567,15 @@ OpenRouter 的 ToS 措辞极宽，公开展示 LLM 元数据的站点有被解�
     自检必须是端到端的「点一下看状态变没变」，这就是 `npm run toy:verify` 存在的理由，
     它会把每个赛道按钮、每个筛选控件、每条站内跳转、搜索都真点一遍。发版前必跑。
 
+16. **Toy 的 `<base href="../">` 会让内页的 `<svg><use href="#id"/>` 全部失效（2026-12-08 优化时避开）。**
+    `<base>` 不仅影响外链与图片，也影响 SVG fragment 引用：内页里的 `#crest-whale` 会被浏览器
+    解析到包根而非当前文档，整站内页的图标直接消失。所以 22 枚家徽与 6 枚能力小图标没有用
+    `<symbol>/<use>`，而是编进外部 CSS（`src/app/crests.css` 与 `globals.css`）用 CSS `mask`
+    染色——`data:image/svg+xml` 不受 `<base>` 影响，且 0 字节进 HTML。
+    顺带两个 CSS 细节：没有高光像素的家徽必须 `display: none` 关掉 `::after`（`mask-image: none`
+    表示不遮罩，会画出一整块实心方块）；Tailwind v4 下 `crests.css` 要在 `src/app/layout.tsx`
+    里 `import`，不要写在 `globals.css` 的 `@import` 里，否则 Turbopack 生产构建会报路径解析日志。
+
 ### 视觉侧
 
 11. **加权平均会向中位数回归、压缩值域。** 体型档位第一版用「价格档 × 命名档」的加权平均，
@@ -683,6 +693,9 @@ OpenRouter 的 ToS 措辞极宽，公开展示 LLM 元数据的站点有被解�
 | `src/components/leaderboard/ScoreLedger.tsx` | 详情页「全部成绩」表，每条榜名链到对应赛道 |
 | `src/components/leaderboard/serialize.ts` | 服务端给客户端下发的瘦身数据，**新增字段先加这里**，别把整个 `ModelRecord` 塞进客户端 |
 | `src/lib/compare.ts` | 对比页数据的构建：成绩按池（榜单 + 测量方）组织、池内名次、能力条分位、人设、体型档全部在构建期算好 |
+| `src/app/plaza-more.json/route.ts` | 首页折叠区（长尾厂商）静态数据文件，点开折叠区按需加载，由 `MoreVendors.tsx` 复用 `ModelRoom` 渲染 |
+| `src/app/chronicle-archive.json/route.ts` | 时间线较早历史月份的静态数据文件（SSR 封顶前 400 个模型），滚底由 `ChronicleArchive.tsx` 无感接续 |
+| `scripts/crests/gen-css.ts` | 由 `src/data/crests.ts` 生成 `src/app/crests.css`，挂在 `npm run assets` 里，保证家徽定义与样式零漂移 |
 | `src/app/compare-data.json/route.ts` | 静态 Route Handler，导出时落成站点根的 `compare-data.json`（约 520 KB，gzip 76 KB），只有对比页会拉 |
 | `src/components/compare/insights.ts` | 对比页的全部判断：逐项胜负、条形长度、各自长处、推荐对阵。纯函数 |
 | `src/components/compare/CompareView.tsx` | 对比页客户端：`?m=a,b` 记选中的模型，最多 4 个 |
@@ -904,7 +917,7 @@ SWE-bench Verified 的最高分。那张榜只有 25 个模型，Fable 5 / Opus 
 4. **`BenchmarkMeta` 补 `name` 与 `higherIsBetter`**。前者能让 `benchmark-registry.ts`
    少维护一份中文名兜底，后者是接入 Brier 类（越低越好）榜单的前提。
 5. **编排动画**。精灵图有 4 方向 9 帧行走循环，目前只在悬停时用到。
-6. **首页体积**。首页 gzip 约 144 KB，用 SVG `symbol`/`use` 复用重复图形。
+6. ~~**首页体积**~~（2026-12-08 已完成，首页从 1093 KB 压至 319 KB，且长尾与时间线归档均已封顶）。
 7. **英文版**。架子已搭好，是纯增量改动。注意 `coding-leagues.ts`、`benchmark-registry.ts`、
    `persona.ts`、`aptitude.ts`、`champions.ts`、排行榜组件里都有中文硬编码文案，
    做英文版时要一并抽进字典。
@@ -971,6 +984,31 @@ SWE-bench Verified 的最高分。那张榜只有 25 个模型，Fable 5 / Opus 
 ## 十二、最近一轮改动速览
 
 接手时最可能被问到的「为什么现在长这样」。**新的在上。**
+
+### 2026-12-08：根治 B 站 Toy 入口 HTML 1 MB 上限
+
+起因是 11 月 30 日起上游厂商涨到 92 家（至 12 月 8 日已 97 家 / 819 模型），`index.html` 外置
+`index.flight.js` 之后仍达 1092.6 KB，触发 `pack.ts` 的 1 MB 闸门，导致 B 站 Toy 自动发布连续 9 天失败
+（同步管线本身正常，线上因此停在 11-29 版）。同期时间线页纯 DOM 也已涨到 735.2 KB，即将撞线。
+
+为根治而不是再拖两个月，做了两层改造（视觉与交互逐像素不变）：
+
+1. **切断所有随厂商 / 模型数无限膨胀的 HTML 源头**：
+   - **首页折叠区外置**：默认收起的「还有 N 家资料不全的厂商」（54 家占 537 KB）挪到静态 `plaza-more.json`，
+     由 `MoreVendors.tsx` 在点开时按需加载并复用同一套 `ModelRoom` 渲染；主力厂商仍完整 SSR。
+   - **时间线按月分段归档**：SSR 固定封顶最新约 400 个模型（按整月切分），更早月份外置到
+     `chronicle-archive.json`，由 `ChronicleArchive.tsx` 通过 `IntersectionObserver` 滚近底部自动无感展开（带按钮兜底）。
+   - **排行榜 / 总表厂商下拉按需渲染**：`ModelFilters.tsx` 仅在 `<details>` 展开后渲染 97+ 家厂商复选框，消除首屏 65 KB 隐藏 DOM。
+2. **全站重复 SVG 与内联样式瘦身**：
+   - 22 枚厂商家徽由 `scripts/crests/gen-css.ts`（挂在 `npm run assets`）编译进 `src/app/crests.css`（在 `layout.tsx` 引入），
+     单枚从 ~450 B 缩至 ~100 B；避开 `<base href>` 对 `<svg><use>` 的坑（见踩坑第 16 条）。
+   - `Skyline` 与 `Furniture`（书架、电脑等）按颜色合并 `<path>` 并截断 16 位浮点尾数：天际线 27.9 KB → ~3.5 KB（全站 927 页每页立省 24 KB），单只书架 2.67 KB → ~0.45 KB。
+   - `AbilityBars`、`StatRow` 图标、`Roof`、`TraitTags`、`Sparkles`、`ModelRoom` 重复内联样式全部迁入 `globals.css`。
+   - `pack.ts` 打印全站最大 5 个 HTML 占上限比例；`verify.ts` 补上首页折叠区展开跳转、时间线归档加载、厂商下拉筛选三组端到端断言。
+
+实测效果：`index.html` 1092.6 KB → **319.3 KB**（`<svg>` 524.6 KB → 53.3 KB），`chronicle/index.html`
+纯 DOM 735.2 KB → **145.6 KB**（总 417.5 KB，超 512 KB 自动外置 flight），`leaderboard/all` 374.3 KB → **243.5 KB**，
+`leaderboard` 216.9 KB → **113.2 KB**，全站最大单 HTML 456 KB（45%）。
 
 ### 2026-09-26：角色换成各家固定的像素娘化形象
 

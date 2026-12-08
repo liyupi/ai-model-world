@@ -10,7 +10,7 @@
     "start": "next start",
     "lint": "eslint",
     "sync": "tsx scripts/sync/index.ts",
-    "assets": "tsx scripts/sprites/index.ts && tsx scripts/search-index/index.ts",
+    "assets": "tsx scripts/sprites/index.ts && tsx scripts/search-index/index.ts && tsx scripts/crests/gen-css.ts",
     "_comment_sprites": "保留 sprites 这个名字：文档与肌肉记忆都是 `npm run sync && npm run sprites`。它现在把搜索索引也一起重做，免得索引悄悄过期。",
     "sprites": "npm run assets",
     "sprites:review": "tsx scripts/sprites/chibi/review.ts",

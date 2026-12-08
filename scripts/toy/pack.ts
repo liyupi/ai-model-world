@@ -222,12 +222,24 @@ function main(): void {
 
   const kept = walk(OUT);
   const total = kept.reduce((n, f) => n + statSync(f).size, 0);
+  const htmlSizes = kept
+    .filter((f) => f.endsWith('.html'))
+    .map((f) => ({ rel: f.slice(OUT.length + 1), size: statSync(f).size }))
+    .sort((a, b) => b.size - a.size);
   console.log(`删除预取负载 ${dropped} 个（${(droppedBytes / 1048576).toFixed(0)} MB）`);
   console.log(`剥前缀：${html} 个 HTML（补 ${links} 条目录链接）、${js} 个 JS、${css} 个 CSS`);
   console.log(`内嵌数据外置：${flights} 个页面`);
-  const over = kept.filter((f) => f.endsWith('.html') && statSync(f).size > HTML_LIMIT);
+  console.log(
+    `最大 HTML：${htmlSizes
+      .slice(0, 5)
+      .map((x) => `${x.rel} ${(x.size / 1024).toFixed(0)} KB (${Math.round((x.size * 100) / HTML_LIMIT)}%)`)
+      .join(' · ')}`,
+  );
+  const over = htmlSizes.filter((x) => x.size > HTML_LIMIT);
   if (over.length > 0) {
-    throw new Error(`这些 HTML 仍超过平台 1 MB 上限：${over.map((f) => f.slice(OUT.length + 1)).join('、')}`);
+    throw new Error(
+      `这些 HTML 仍超过平台 1 MB 上限：${over.map((x) => `${x.rel} (${(x.size / 1024).toFixed(0)} KB)`).join('、')}`,
+    );
   }
   console.log(`产出 ${OUT}：${kept.length} 个文件，${(total / 1048576).toFixed(0)} MB，内容指纹 ${fingerprint}`);
 }
