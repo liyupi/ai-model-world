@@ -184,8 +184,8 @@
       "total": 821
     },
     "capabilities.promptCaching": {
-      "filled": 674,
-      "pct": 82.1,
+      "filled": 675,
+      "pct": 82.2,
       "total": 821
     },
     "capabilities.reasoning": {
@@ -274,13 +274,13 @@
       "total": 821
     },
     "params.confidence!=unknown": {
-      "filled": 767,
-      "pct": 93.4,
+      "filled": 768,
+      "pct": 93.5,
       "total": 821
     },
     "params.sizeTier": {
-      "filled": 384,
-      "pct": 46.8,
+      "filled": 385,
+      "pct": 46.9,
       "total": 821
     },
     "params.totalB": {
@@ -294,13 +294,13 @@
       "total": 821
     },
     "pricing.inputPerMTok": {
-      "filled": 673,
-      "pct": 82,
+      "filled": 674,
+      "pct": 82.1,
       "total": 821
     },
     "pricing.outputPerMTok": {
-      "filled": 663,
-      "pct": 80.8,
+      "filled": 664,
+      "pct": 80.9,
       "total": 821
     },
     "releaseDate": {
@@ -319,8 +319,8 @@
       "total": 821
     },
     "scores.任一成绩": {
-      "filled": 407,
-      "pct": 49.6,
+      "filled": 408,
+      "pct": 49.7,
       "total": 821
     },
     "trainingComputeFlop": {
@@ -868,12 +868,12 @@
         "curated": false,
         "file": "frontiermath_erdos.csv",
         "inEci": false,
-        "landed": 20,
+        "landed": 21,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 20,
+        "rows": 21,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 20,
+        "scored": 21,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1587,10 +1587,10 @@
     },
     "nonEpochLeagues": {
       "arena_document": 51,
-      "arena_image_edit": 16,
+      "arena_image_edit": 17,
       "arena_image_to_video": 7,
       "arena_search": 58,
-      "arena_text_to_image": 16,
+      "arena_text_to_image": 17,
       "arena_text_to_video": 7,
       "arena_video_edit": 3,
       "claw_eval": 6,
@@ -1914,15 +1914,15 @@
       "contextWindow": 752,
       "maxOutput": 723,
       "modalities": 764,
-      "pricing.inputPerMTok": 631,
-      "pricing.outputPerMTok": 622
+      "pricing.inputPerMTok": 632,
+      "pricing.outputPerMTok": 623
     },
     "before": {
       "contextWindow": 673,
       "maxOutput": 643,
       "modalities": 688,
-      "pricing.inputPerMTok": 510,
-      "pricing.outputPerMTok": 503
+      "pricing.inputPerMTok": 511,
+      "pricing.outputPerMTok": 504
     },
     "bySource": {
       "contextWindow": {
@@ -1941,7 +1941,7 @@
       },
       "pricing.cachedInputPerMTok": {
         "litellm": 57,
-        "openrouter": 29,
+        "openrouter": 28,
         "vercel-gateway": 12
       },
       "pricing.inputPerMTok": {
@@ -1957,7 +1957,7 @@
     },
     "liveModels": 764
   },
-  "generatedAt": "2026-12-09T01:42:25.668Z",
+  "generatedAt": "2026-12-09T13:43:37.102Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2055,7 +2055,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7439 条（对话类 5091 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7455 条（对话类 5105 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2063,15 +2063,15 @@
       "ok": true
     },
     "lmarena": {
-      "note": "7/7 个分榜，共 360 条 Arena 分",
+      "note": "7/7 个分榜，共 362 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 688 条；api.json 329 provider / 10031 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "note": "models.json 688 条；api.json 329 provider / 10038 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "note": "476 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "475 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
