@@ -184,8 +184,8 @@
       "total": 821
     },
     "capabilities.promptCaching": {
-      "filled": 675,
-      "pct": 82.2,
+      "filled": 674,
+      "pct": 82.1,
       "total": 821
     },
     "capabilities.reasoning": {
@@ -274,13 +274,13 @@
       "total": 821
     },
     "params.confidence!=unknown": {
-      "filled": 768,
-      "pct": 93.5,
+      "filled": 767,
+      "pct": 93.4,
       "total": 821
     },
     "params.sizeTier": {
-      "filled": 385,
-      "pct": 46.9,
+      "filled": 384,
+      "pct": 46.8,
       "total": 821
     },
     "params.totalB": {
@@ -289,18 +289,18 @@
       "total": 821
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 502,
-      "pct": 61.1,
+      "filled": 500,
+      "pct": 60.9,
       "total": 821
     },
     "pricing.inputPerMTok": {
-      "filled": 674,
-      "pct": 82.1,
+      "filled": 673,
+      "pct": 82,
       "total": 821
     },
     "pricing.outputPerMTok": {
-      "filled": 664,
-      "pct": 80.9,
+      "filled": 663,
+      "pct": 80.8,
       "total": 821
     },
     "releaseDate": {
@@ -1914,15 +1914,15 @@
       "contextWindow": 752,
       "maxOutput": 723,
       "modalities": 764,
-      "pricing.inputPerMTok": 632,
-      "pricing.outputPerMTok": 623
+      "pricing.inputPerMTok": 631,
+      "pricing.outputPerMTok": 622
     },
     "before": {
       "contextWindow": 673,
       "maxOutput": 643,
       "modalities": 688,
-      "pricing.inputPerMTok": 511,
-      "pricing.outputPerMTok": 504
+      "pricing.inputPerMTok": 510,
+      "pricing.outputPerMTok": 503
     },
     "bySource": {
       "contextWindow": {
@@ -1941,7 +1941,7 @@
       },
       "pricing.cachedInputPerMTok": {
         "litellm": 57,
-        "openrouter": 29,
+        "openrouter": 28,
         "vercel-gateway": 12
       },
       "pricing.inputPerMTok": {
@@ -1957,7 +1957,7 @@
     },
     "liveModels": 764
   },
-  "generatedAt": "2026-12-10T01:49:14.903Z",
+  "generatedAt": "2026-12-10T13:43:52.115Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2055,7 +2055,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7472 条（对话类 5110 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7487 条（对话类 5125 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2067,11 +2067,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 688 条；api.json 329 provider / 10043 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "note": "models.json 688 条；api.json 329 provider / 10051 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "note": "475 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "474 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
