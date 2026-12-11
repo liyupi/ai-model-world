@@ -1261,7 +1261,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-10T13:43:52.115Z",
+  "generatedAt": "2026-12-11T01:47:57.296Z",
   "models": [
     {
       "benchmarks": {
@@ -9277,7 +9277,7 @@
         "totalB": 403.4
       },
       "pricing": {
-        "cachedInputPerMTok": 0.3,
+        "cachedInputPerMTok": 0.22,
         "inputPerMTok": 0.6,
         "outputPerMTok": 3.6
       },
@@ -9555,7 +9555,7 @@
         "totalB": 9.65
       },
       "pricing": {
-        "cachedInputPerMTok": 0.05,
+        "cachedInputPerMTok": 0.0375,
         "inputPerMTok": 0.1,
         "outputPerMTok": 0.15
       },
@@ -38290,7 +38290,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.028,
         "inputPerMTok": 0.1596,
-        "outputPerMTok": 0.399625
+        "outputPerMTok": 0.399
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -52598,9 +52598,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.045,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.27
+        "cachedInputPerMTok": 0.009225,
+        "inputPerMTok": 0.032878,
+        "outputPerMTok": 0.120553
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -54520,6 +54520,73 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": null,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 131072,
+      "firstSeenAt": "2026-12-11T01:47:57.296Z",
+      "id": "inclusionai/ling-2.6-flash",
+      "knowledgeCutoff": null,
+      "license": "MIT",
+      "maxOutput": 32768,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ling 2.6 Flash",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 107.49
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-04-28",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "inclusionai-ling-2-6-flash",
+      "trainingComputeFlop": null,
+      "vendorId": "inclusionai"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
@@ -55217,34 +55284,33 @@
       },
       "capabilities": {
         "promptCaching": true,
-        "reasoning": null,
+        "reasoning": true,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": true
       },
       "coding": [],
       "contextWindow": 262144,
       "firstSeenAt": "2026-12-01T01:51:59.832Z",
       "id": "inclusionai/ling-3.2-air",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "MIT",
       "maxOutput": 32768,
       "modalities": {
         "input": [
           "image",
-          "text"
+          "text",
+          "video"
         ],
         "output": [
           "text"
         ]
       },
-      "name": "Ling 3.2 AIR",
-      "openWeights": null,
+      "name": "Ling 3.2 Air",
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 1,
-        "sizeTierBasis": "price+naming",
-        "totalB": null
+        "confidence": "exact",
+        "totalB": 126.61
       },
       "pricing": {
         "cachedInputPerMTok": 0.05,
@@ -55253,19 +55319,23 @@
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
-        "contextWindow": "openrouter",
-        "maxOutput": "openrouter",
-        "modalities": "openrouter",
-        "name": "derived",
-        "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "openrouter",
-        "pricing.inputPerMTok": "openrouter",
-        "pricing.outputPerMTok": "openrouter",
-        "releaseDate": "openrouter",
-        "releaseDatePrecision": "openrouter",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
       },
-      "releaseDate": "2026-11-25",
+      "releaseDate": "2026-11-24",
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [],
@@ -55416,6 +55486,73 @@
       "retiredAt": null,
       "scores": [],
       "slug": "inclusionai-lingsante-3-1-air-vl",
+      "trainingComputeFlop": null,
+      "vendorId": "inclusionai"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 131072,
+      "firstSeenAt": "2026-12-11T01:47:57.296Z",
+      "id": "inclusionai/ring-2.6-1t",
+      "knowledgeCutoff": null,
+      "license": "MIT",
+      "maxOutput": 65536,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ring 2.6 1T",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 1009.49
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-05-14",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "inclusionai-ring-2-6-1t",
       "trainingComputeFlop": null,
       "vendorId": "inclusionai"
     },
@@ -66215,8 +66352,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.3264,
-        "outputPerMTok": 0.4352
+        "inputPerMTok": 0.32565,
+        "outputPerMTok": 0.4342
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -74332,7 +74469,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "moonshotai/kimi-k3",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-Kimi",
       "maxOutput": 1048576,
       "modalities": {
         "input": [
@@ -74367,6 +74504,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -74773,7 +74911,7 @@
       "firstSeenAt": "2026-10-24T01:52:45.328Z",
       "id": "moonshotai/kimi-k3.1-pro",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-Kimi",
       "maxOutput": 1048576,
       "modalities": {
         "input": [
@@ -74804,6 +74942,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -74914,7 +75053,7 @@
       "firstSeenAt": "2026-10-24T01:52:45.328Z",
       "id": "moonshotai/kimi-k3.1-pro-highspeed",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-Kimi",
       "maxOutput": 1048576,
       "modalities": {
         "input": [
@@ -74943,6 +75082,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -100133,6 +100273,74 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 262144,
+      "firstSeenAt": "2026-12-11T01:47:57.296Z",
+      "id": "recursive/flint-v1.1",
+      "knowledgeCutoff": "2026-06",
+      "license": "Apache-2.0",
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Flint 1.1",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 39.79
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-02",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "recursive-flint-v1-1",
+      "trainingComputeFlop": null,
+      "vendorId": "recursive"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": true,
         "reasoning": null,
         "structuredOutput": null,
@@ -102440,7 +102648,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "stepfun/step-3.5-flash-2603",
       "knowledgeCutoff": "2025-01",
-      "license": "Apache-2.0",
+      "license": null,
       "maxOutput": 256000,
       "modalities": {
         "input": [
@@ -102451,11 +102659,13 @@
         ]
       },
       "name": "Step 3.5 Flash 2603",
-      "openWeights": true,
+      "openWeights": false,
       "params": {
         "activeB": null,
-        "confidence": "exact",
-        "totalB": 199.38
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "price+naming",
+        "totalB": null
       },
       "pricing": {
         "cachedInputPerMTok": 0.02092,
@@ -102468,12 +102678,11 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
-        "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
-        "params.totalB": "huggingface",
+        "params.sizeTier": "derived",
         "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
@@ -104927,7 +105136,7 @@
       "contextWindow": 1048576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "thinkingmachines/inkling",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-04",
       "license": "Apache-2.0",
       "maxOutput": 1048576,
       "modalities": {
@@ -104963,6 +105172,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -105193,7 +105403,7 @@
       "contextWindow": 1048576,
       "firstSeenAt": "2026-11-21T13:41:34.960Z",
       "id": "thinkingmachines/inkling-2-mini",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-09",
       "license": "Apache-2.0",
       "maxOutput": 65536,
       "modalities": {
@@ -105226,6 +105436,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -105359,7 +105570,7 @@
       "contextWindow": 1048576,
       "firstSeenAt": "2026-11-07T01:41:56.070Z",
       "id": "thinkingmachines/inkling-2-small",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-09",
       "license": "Apache-2.0",
       "maxOutput": 262144,
       "modalities": {
@@ -105389,6 +105600,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -105476,7 +105688,7 @@
       "contextWindow": 1048576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "thinkingmachines/inkling-small",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-04",
       "license": "Apache-2.0",
       "maxOutput": 1048576,
       "modalities": {
@@ -105512,6 +105724,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -114803,8 +115016,8 @@
         "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
-        "releaseDate": "vercel-gateway",
-        "releaseDatePrecision": "vercel-gateway",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
       },
       "releaseDate": "2026-03-15",
@@ -115288,7 +115501,7 @@
         "scores": "derived",
         "vendorId": "derived"
       },
-      "releaseDate": "2026-06-13",
+      "releaseDate": "2026-06-16",
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [
@@ -116925,8 +117138,8 @@
         "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
-        "releaseDate": "models.dev",
-        "releaseDatePrecision": "models.dev",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
         "scores": "derived",
         "vendorId": "derived"
       },
@@ -117025,42 +117238,42 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-10T13:43:52.115Z",
+      "fetchedAt": "2026-12-11T01:47:57.296Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-10T13:43:52.115Z",
+      "fetchedAt": "2026-12-11T01:47:57.296Z",
       "note": "ZIP 92 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 80 个；训练算力 351 行；去重后 436 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-10T13:43:52.115Z",
-      "note": "请求 363 个开源模型，成功 362，失败 1",
+      "fetchedAt": "2026-12-11T01:47:57.296Z",
+      "note": "请求 366 个开源模型，成功 365，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-10T13:43:52.115Z",
-      "note": "7487 条（对话类 5125 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-11T01:47:57.296Z",
+      "note": "7491 条（对话类 5125 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-10T13:43:52.115Z",
+      "fetchedAt": "2026-12-11T01:47:57.296Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-10T13:43:52.115Z",
+      "fetchedAt": "2026-12-11T01:47:57.296Z",
       "note": "7/7 个分榜，共 362 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-10T13:43:52.115Z",
-      "note": "models.json 688 条；api.json 329 provider / 10051 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-11T01:47:57.296Z",
+      "note": "models.json 692 条；api.json 329 provider / 10059 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-10T13:43:52.115Z",
+      "fetchedAt": "2026-12-11T01:47:57.296Z",
       "note": "474 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -117070,8 +117283,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-10T13:43:52.115Z",
-      "note": "535 条（language 329 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-11T01:47:57.296Z",
+      "note": "537 条（language 329 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
