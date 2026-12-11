@@ -354,7 +354,7 @@
     "frontier_code": 42,
     "gso": 36,
     "mirrorcode": 53,
-    "terminal_bench_2_0": 198
+    "terminal_bench_2_0": 197
   },
   "epochFilesSkipped": {
     "_note": "泛化路径看过但没接入的 zip 内 CSV 及理由。与 epochFilesBlocked（合规拦截）分开：这里是「接不了」（表头认不出分数列 / 量纲判不准 / 方向相反），不是「不能接」。",
@@ -1321,9 +1321,9 @@
         "landed": 121,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 115,
+        "rows": 114,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 113,
+        "scored": 112,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1443,7 +1443,7 @@
         "outOfRange": 0,
         "rows": 204,
         "scoreColumn": "Accuracy mean",
-        "scored": 198,
+        "scored": 197,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -1957,7 +1957,7 @@
     },
     "liveModels": 767
   },
-  "generatedAt": "2026-12-11T01:47:57.296Z",
+  "generatedAt": "2026-12-11T13:43:55.325Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2039,18 +2039,7 @@
       "zhipuai/glm-5.3-prime"
     ]
   },
-  "releaseDateConflicts": [
-    {
-      "from": "2026-11-25",
-      "id": "inclusionai/ling-3.2-air",
-      "to": "2026-11-24"
-    },
-    {
-      "from": "2026-06-13",
-      "id": "zhipuai/glm-5.2",
-      "to": "2026-06-16"
-    }
-  ],
+  "releaseDateConflicts": [],
   "sources": {
     "derived": {
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
@@ -2065,7 +2054,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7491 条（对话类 5125 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7495 条（对话类 5126 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2077,11 +2066,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 692 条；api.json 329 provider / 10059 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "note": "models.json 692 条；api.json 330 provider / 10091 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "note": "474 条；已剔除 artificial_analysis 231 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "464 条；已剔除 artificial_analysis 225 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -2204,7 +2193,5 @@
     "withFlop": 94
   },
   "vendorRegistrySource": "src/data/vendor-registry.ts",
-  "warnings": [
-    "2 个已存在模型的发布日期发生变化，已记入 data/sync-report.json 待审"
-  ]
+  "warnings": []
 }
