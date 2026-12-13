@@ -2287,6 +2287,18 @@
         "sourceUrl": "https://mistral.ai/news/devstral-2507"
       }
     },
+    "mistral/magistral-medium-latest": {
+      "swe_bench_verified": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_bench_verified",
+        "league": "swe_bench_vendor",
+        "metric": "resolved",
+        "rawName": "SWE-Bench Verified",
+        "score": 77.6,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B"
+      }
+    },
     "mistral/mistral-medium-2604": {
       "swe_bench_verified": {
         "attributionType": "vendor-self-reported",
@@ -3834,5 +3846,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-12T13:41:46.589Z"
+  "generatedAt": "2026-12-13T01:48:03.432Z"
 }

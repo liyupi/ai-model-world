@@ -1095,7 +1095,7 @@
     {
       "id": "swe_bench_vendor",
       "inEci": false,
-      "models": 44,
+      "models": 45,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1273,7 +1273,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-12T13:41:46.589Z",
+  "generatedAt": "2026-12-13T01:48:03.432Z",
   "models": [
     {
       "benchmarks": {
@@ -5180,8 +5180,8 @@
         "totalB": 235.09
       },
       "pricing": {
-        "cachedInputPerMTok": 0.15,
-        "inputPerMTok": 0.28985507,
+        "cachedInputPerMTok": 0.2,
+        "inputPerMTok": 0.23,
         "outputPerMTok": 2.3
       },
       "provenance": {
@@ -9567,7 +9567,7 @@
         "totalB": 9.65
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03825,
+        "cachedInputPerMTok": 0.0375,
         "inputPerMTok": 0.1,
         "outputPerMTok": 0.15
       },
@@ -11205,7 +11205,7 @@
         "totalB": 35.95
       },
       "pricing": {
-        "cachedInputPerMTok": 0.108,
+        "cachedInputPerMTok": 0.105,
         "inputPerMTok": 0.375,
         "outputPerMTok": 2.25
       },
@@ -55719,7 +55719,7 @@
       "firstSeenAt": "2026-11-15T01:42:09.583Z",
       "id": "inclusionai/ling-3.2-flash",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "MIT",
       "maxOutput": 32768,
       "modalities": {
         "input": [
@@ -55732,13 +55732,11 @@
         ]
       },
       "name": "Ling 3.2 Flash",
-      "openWeights": false,
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 1,
-        "sizeTierBasis": "price+naming",
-        "totalB": null
+        "confidence": "exact",
+        "totalB": 570.63
       },
       "pricing": {
         "cachedInputPerMTok": 0.06,
@@ -55750,11 +55748,12 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "huggingface",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
-        "params.sizeTier": "derived",
+        "params.totalB": "huggingface",
         "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
@@ -58762,7 +58761,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.13,
-        "inputPerMTok": 0.59,
+        "inputPerMTok": 0.5466,
         "outputPerMTok": 0.71
       },
       "provenance": {
@@ -66327,7 +66326,7 @@
         "fiction_live": null,
         "gpqa_diamond": null,
         "swe_bench_pro": null,
-        "swe_bench_vendor": null,
+        "swe_bench_vendor": 77.6,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
       },
@@ -66337,15 +66336,26 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
-      "contextWindow": 128000,
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_vendor",
+          "score": 77.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
+          "unit": "pct"
+        }
+      ],
+      "contextWindow": 262144,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "mistral/magistral-medium-latest",
-      "knowledgeCutoff": "2025-06",
-      "license": null,
-      "maxOutput": 16384,
+      "knowledgeCutoff": null,
+      "license": "LicenseRef-Modified-MIT",
+      "maxOutput": 262144,
       "modalities": {
         "input": [
+          "image",
+          "pdf",
           "text"
         ],
         "output": [
@@ -66353,13 +66363,11 @@
         ]
       },
       "name": "Magistral Medium (latest)",
-      "openWeights": false,
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 3,
-        "sizeTierBasis": "price",
-        "totalB": null
+        "confidence": "exact",
+        "totalB": 121.8
       },
       "pricing": {
         "cachedInputPerMTok": 0.15,
@@ -66368,16 +66376,18 @@
       },
       "provenance": {
         "benchmarks.arc_agi_2": "epoch.ai",
+        "benchmarks.swe_bench_vendor": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
-        "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
-        "params.sizeTier": "derived",
+        "params.totalB": "huggingface",
         "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
@@ -66386,7 +66396,7 @@
         "scores": "derived",
         "vendorId": "derived"
       },
-      "releaseDate": "2025-03-17",
+      "releaseDate": "2026-04-28",
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [
@@ -66412,6 +66422,14 @@
           "score": 0.29,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_vendor",
+          "score": 77.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
           "unit": "pct"
         }
       ],
@@ -67848,9 +67866,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.2,
-        "inputPerMTok": 2.006,
-        "outputPerMTok": 6.001
+        "cachedInputPerMTok": 0.2116,
+        "inputPerMTok": 2.116,
+        "outputPerMTok": 6.348
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -69157,7 +69175,7 @@
       },
       "capabilities": {
         "promptCaching": true,
-        "reasoning": false,
+        "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
       },
@@ -69179,11 +69197,11 @@
           "unit": "elo"
         }
       ],
-      "contextWindow": 262144,
+      "contextWindow": 1048576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "mistral/mistral-large-latest",
-      "knowledgeCutoff": "2024-11",
-      "license": "Apache-2.0",
+      "knowledgeCutoff": null,
+      "license": "LicenseRef-Mistral",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -69216,8 +69234,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
-        "knowledgeCutoff": "models.dev",
-        "license": "huggingface",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -69230,7 +69247,7 @@
         "scores": "derived",
         "vendorId": "derived"
       },
-      "releaseDate": "2024-11-01",
+      "releaseDate": "2026-10-05",
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [
@@ -70117,9 +70134,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.044,
-        "inputPerMTok": 0.44,
-        "outputPerMTok": 2.2
+        "cachedInputPerMTok": 0.15,
+        "inputPerMTok": 0.4,
+        "outputPerMTok": 2
       },
       "provenance": {
         "benchmarks.eci": "epoch.ai",
@@ -70789,7 +70806,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": null,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -70814,18 +70831,15 @@
       "openWeights": false,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 1,
-        "sizeTierBasis": "price",
+        "confidence": "unknown",
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.09945,
-        "inputPerMTok": 0.1989,
-        "outputPerMTok": 0.595
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -70834,10 +70848,6 @@
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
-        "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -72667,7 +72677,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": null,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": false
@@ -72696,12 +72706,11 @@
         "totalB": 8.05
       },
       "pricing": {
-        "cachedInputPerMTok": 0.15,
-        "inputPerMTok": 0.3,
-        "outputPerMTok": 2.5
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -72710,9 +72719,6 @@
         "openWeights": "models.dev",
         "params.activeB": "derived",
         "params.totalB": "huggingface",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -84753,7 +84759,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -84809,7 +84815,7 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
+        "cachedInputPerMTok": 0.005,
         "inputPerMTok": 15,
         "outputPerMTok": 120
       },
@@ -84827,6 +84833,7 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -93731,6 +93738,81 @@
       },
       "capabilities": {
         "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1050000,
+      "firstSeenAt": "2026-12-13T01:48:03.432Z",
+      "id": "openai/gpt-6-luna-healthcare",
+      "knowledgeCutoff": "2026-05-18",
+      "license": null,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6 Luna Healthcare",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.01,
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.5
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-11",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "openai-gpt-6-luna-healthcare",
+      "trainingComputeFlop": null,
+      "vendorId": "openai"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
         "reasoning": null,
         "structuredOutput": null,
         "toolCall": null
@@ -95093,6 +95175,81 @@
       },
       "capabilities": {
         "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1050000,
+      "firstSeenAt": "2026-12-13T01:48:03.432Z",
+      "id": "openai/gpt-6.1-terra-healthcare",
+      "knowledgeCutoff": "2026-06-01",
+      "license": null,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.1 Terra Healthcare",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 2,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.05,
+        "inputPerMTok": 1,
+        "outputPerMTok": 5
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-11",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "openai-gpt-6-1-terra-healthcare",
+      "trainingComputeFlop": null,
+      "vendorId": "openai"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
         "reasoning": null,
         "structuredOutput": null,
         "toolCall": null
@@ -96121,6 +96278,82 @@
       "retiredAt": null,
       "scores": [],
       "slug": "openai-gpt-6-3-astra",
+      "trainingComputeFlop": null,
+      "vendorId": "openai"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1050000,
+      "firstSeenAt": "2026-12-13T01:48:03.432Z",
+      "id": "openai/gpt-6.3-astra-healthcare",
+      "knowledgeCutoff": "2026-05-18",
+      "license": null,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "audio",
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra Healthcare",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 4,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.4,
+        "inputPerMTok": 8,
+        "outputPerMTok": 40
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-11",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "openai-gpt-6-3-astra-healthcare",
       "trainingComputeFlop": null,
       "vendorId": "openai"
     },
@@ -105338,7 +105571,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "tencent/hy3-preview",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-Tencent-Hunyuan",
       "maxOutput": 64000,
       "modalities": {
         "input": [
@@ -105367,6 +105600,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -105420,7 +105654,7 @@
       "firstSeenAt": "2026-11-04T13:42:23.083Z",
       "id": "tencent/hy4",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-Tencent-Hunyuan",
       "maxOutput": 65536,
       "modalities": {
         "input": [
@@ -105448,6 +105682,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -105501,7 +105736,7 @@
       "firstSeenAt": "2026-11-16T13:56:50.490Z",
       "id": "tencent/hy4-flash",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-Tencent-Hunyuan",
       "maxOutput": 65536,
       "modalities": {
         "input": [
@@ -105529,6 +105764,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -118169,42 +118405,42 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-12T13:41:46.589Z",
+      "fetchedAt": "2026-12-13T01:48:03.432Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-12T13:41:46.589Z",
+      "fetchedAt": "2026-12-13T01:48:03.432Z",
       "note": "ZIP 93 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 81 个；训练算力 351 行；去重后 441 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-12T13:41:46.589Z",
-      "note": "请求 367 个开源模型，成功 366，失败 1",
+      "fetchedAt": "2026-12-13T01:48:03.432Z",
+      "note": "请求 369 个开源模型，成功 368，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-12T13:41:46.589Z",
-      "note": "7500 条（对话类 5131 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-13T01:48:03.432Z",
+      "note": "7501 条（对话类 5132 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-12T13:41:46.589Z",
+      "fetchedAt": "2026-12-13T01:48:03.432Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-12T13:41:46.589Z",
+      "fetchedAt": "2026-12-13T01:48:03.432Z",
       "note": "7/7 个分榜，共 362 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-12T13:41:46.589Z",
-      "note": "models.json 694 条；api.json 330 provider / 10092 条；benchmarks[] 1215 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-13T01:48:03.432Z",
+      "note": "models.json 697 条；api.json 330 provider / 10098 条；benchmarks[] 1216 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-12T13:41:46.589Z",
+      "fetchedAt": "2026-12-13T01:48:03.432Z",
       "note": "466 条；已剔除 artificial_analysis 227 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -118214,8 +118450,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-12T13:41:46.589Z",
-      "note": "530 条（language 322 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-13T01:48:03.432Z",
+      "note": "534 条（language 322 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
