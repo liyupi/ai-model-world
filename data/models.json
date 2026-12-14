@@ -27,7 +27,7 @@
     {
       "id": "aime",
       "inEci": true,
-      "models": 229,
+      "models": 230,
       "randomBaseline": 0.1,
       "releaseDate": "2024-12-19",
       "scoreCeiling": 100,
@@ -39,7 +39,7 @@
     {
       "id": "ale_bench",
       "inEci": false,
-      "models": 171,
+      "models": 172,
       "randomBaseline": null,
       "releaseDate": "2025-06-10",
       "scoreCeiling": null,
@@ -63,7 +63,7 @@
     {
       "id": "apex_agents",
       "inEci": true,
-      "models": 80,
+      "models": 81,
       "randomBaseline": 0,
       "releaseDate": "2026-01-21",
       "scoreCeiling": 100,
@@ -75,7 +75,7 @@
     {
       "id": "arc_agi",
       "inEci": true,
-      "models": 129,
+      "models": 130,
       "randomBaseline": 0,
       "releaseDate": "2019-11-05",
       "scoreCeiling": 100,
@@ -87,7 +87,7 @@
     {
       "id": "arc_agi_2",
       "inEci": true,
-      "models": 130,
+      "models": 131,
       "randomBaseline": 0,
       "releaseDate": "2025-03-24",
       "scoreCeiling": 100,
@@ -255,7 +255,7 @@
     {
       "id": "chess_puzzles",
       "inEci": true,
-      "models": 123,
+      "models": 124,
       "randomBaseline": 4.96,
       "releaseDate": "2025-12-10",
       "scoreCeiling": 100,
@@ -315,7 +315,7 @@
     {
       "id": "critpt",
       "inEci": false,
-      "models": 197,
+      "models": 198,
       "randomBaseline": 0,
       "releaseDate": "2025-09-30",
       "scoreCeiling": 100,
@@ -327,7 +327,7 @@
     {
       "id": "critpt_v2",
       "inEci": true,
-      "models": 74,
+      "models": 75,
       "randomBaseline": 0,
       "releaseDate": "2026-10-22",
       "scoreCeiling": 100,
@@ -387,7 +387,7 @@
     {
       "id": "dtbench",
       "inEci": true,
-      "models": 230,
+      "models": 231,
       "randomBaseline": 40,
       "releaseDate": "2026-08-12",
       "scoreCeiling": 100,
@@ -411,7 +411,7 @@
     {
       "id": "eci",
       "inEci": false,
-      "models": 231,
+      "models": 232,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -459,7 +459,7 @@
     {
       "id": "frontier_code",
       "inEci": true,
-      "models": 52,
+      "models": 53,
       "randomBaseline": 0,
       "releaseDate": "2026-06-08",
       "scoreCeiling": 100,
@@ -519,7 +519,7 @@
     {
       "id": "frontiermath_tier_4_v2",
       "inEci": true,
-      "models": 97,
+      "models": 98,
       "randomBaseline": 0,
       "releaseDate": "2026-06-12",
       "scoreCeiling": 100,
@@ -531,7 +531,7 @@
     {
       "id": "frontiermath_tiers_1_3_v2",
       "inEci": true,
-      "models": 125,
+      "models": 126,
       "randomBaseline": 0,
       "releaseDate": "2026-06-12",
       "scoreCeiling": 95,
@@ -543,7 +543,7 @@
     {
       "id": "furniture_assembly",
       "inEci": true,
-      "models": 54,
+      "models": 55,
       "randomBaseline": 30,
       "releaseDate": "2026-09-23",
       "scoreCeiling": 100,
@@ -591,7 +591,7 @@
     {
       "id": "gpqa_diamond",
       "inEci": true,
-      "models": 231,
+      "models": 232,
       "randomBaseline": 25,
       "releaseDate": "2023-11-20",
       "scoreCeiling": 97,
@@ -723,7 +723,7 @@
     {
       "id": "lmca",
       "inEci": true,
-      "models": 214,
+      "models": 215,
       "randomBaseline": 0,
       "releaseDate": "2026-08-12",
       "scoreCeiling": 85,
@@ -771,7 +771,7 @@
     {
       "id": "mirrorcode",
       "inEci": true,
-      "models": 52,
+      "models": 53,
       "randomBaseline": 0,
       "releaseDate": "2026-06-26",
       "scoreCeiling": 100,
@@ -807,7 +807,7 @@
     {
       "id": "mystery_game_puzzles",
       "inEci": true,
-      "models": 117,
+      "models": 118,
       "randomBaseline": 9.22,
       "releaseDate": "2026-07-30",
       "scoreCeiling": 100,
@@ -903,7 +903,7 @@
     {
       "id": "proofbench",
       "inEci": true,
-      "models": 100,
+      "models": 101,
       "randomBaseline": 0,
       "releaseDate": "2026-01-30",
       "scoreCeiling": 100,
@@ -915,7 +915,7 @@
     {
       "id": "rli",
       "inEci": true,
-      "models": 27,
+      "models": 28,
       "randomBaseline": 0,
       "releaseDate": "2025-10-29",
       "scoreCeiling": 100,
@@ -939,7 +939,7 @@
     {
       "id": "simplebench",
       "inEci": true,
-      "models": 130,
+      "models": 131,
       "randomBaseline": 16.67,
       "releaseDate": "2024-10-31",
       "scoreCeiling": 100,
@@ -951,7 +951,7 @@
     {
       "id": "simpleqa_verified",
       "inEci": true,
-      "models": 123,
+      "models": 124,
       "randomBaseline": 0,
       "releaseDate": "2025-09-09",
       "scoreCeiling": 100,
@@ -1011,7 +1011,7 @@
     {
       "id": "surface_evolver_bench",
       "inEci": true,
-      "models": 34,
+      "models": 35,
       "randomBaseline": 0,
       "releaseDate": "2026-06-19",
       "scoreCeiling": 100,
@@ -1131,7 +1131,7 @@
     {
       "id": "terminal_bench",
       "inEci": false,
-      "models": 64,
+      "models": 65,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1227,7 +1227,7 @@
     {
       "id": "webdev_arena_elo",
       "inEci": false,
-      "models": 137,
+      "models": 138,
       "randomBaseline": null,
       "releaseDate": "2024-12-10",
       "scoreCeiling": null,
@@ -1251,7 +1251,7 @@
     {
       "id": "weirdml_v3",
       "inEci": true,
-      "models": 32,
+      "models": 33,
       "randomBaseline": 0,
       "releaseDate": "2026-09-18",
       "scoreCeiling": 90,
@@ -1273,7 +1273,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-14T01:49:14.669Z",
+  "generatedAt": "2026-12-14T13:44:19.457Z",
   "models": [
     {
       "benchmarks": {
@@ -40938,6 +40938,337 @@
     },
     {
       "benchmarks": {
+        "aime": 98.33,
+        "arc_agi_2": 72.92,
+        "eci": 156.84,
+        "fiction_live": null,
+        "gpqa_diamond": 89.84,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": 1613.95
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 61.1,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontier_code",
+          "score": 43.87,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cognition.com/frontiercode",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 1092.35,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 64.44,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "webdev_arena_elo",
+          "score": 1613.95,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "elo"
+        }
+      ],
+      "contextWindow": 1000000,
+      "firstSeenAt": "2026-12-14T13:44:19.457Z",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "knowledgeCutoff": "2025-05",
+      "license": "MIT",
+      "maxOutput": 384000,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 557.17
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.003,
+        "inputPerMTok": 0.15,
+        "outputPerMTok": 0.6
+      },
+      "provenance": {
+        "benchmarks.aime": "epoch.ai",
+        "benchmarks.arc_agi_2": "epoch.ai",
+        "benchmarks.eci": "epoch.ai",
+        "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.webdev_arena_elo": "epoch.ai",
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "coding": "derived",
+        "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "scores": "derived",
+        "trainingComputeFlop": "epoch.ai",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-14",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [
+        {
+          "attribution": "third-party",
+          "league": "aime",
+          "score": 98.33,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 1092.35,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "apex_agents",
+          "score": 39.5,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi",
+          "score": 94.5,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi_2",
+          "score": 72.92,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "chess_puzzles",
+          "score": 48,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "critpt",
+          "score": 14.29,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 52.29,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "dtbench",
+          "score": 89.87,
+          "source": "epoch.ai",
+          "sourceUrl": "https://conceptualreasoning.ai/dtbench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "eci",
+          "score": 156.84,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontier_code",
+          "score": 43.87,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cognition.com/frontiercode",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_tier_4_v2",
+          "score": 26.83,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_tiers_1_3_v2",
+          "score": 67.37,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "furniture_assembly",
+          "score": 34.17,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "gpqa_diamond",
+          "score": 89.84,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "lmca",
+          "score": 46.97,
+          "source": "epoch.ai",
+          "sourceUrl": "https://conceptualreasoning.ai/lmca",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 64.44,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mystery_game_puzzles",
+          "score": 43,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "proofbench",
+          "score": 54,
+          "source": "epoch.ai",
+          "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "rli",
+          "score": 9.58,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simplebench",
+          "score": 66.7,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simpleqa_verified",
+          "score": 42.9,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "surface_evolver_bench",
+          "score": 46.25,
+          "source": "epoch.ai",
+          "sourceUrl": "https://yhenon.github.io/surface-evolver-llm-eval/",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 61.1,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "webdev_arena_elo",
+          "score": 1613.95,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "elo"
+        },
+        {
+          "attribution": "third-party",
+          "league": "weirdml_v3",
+          "score": 11.58,
+          "source": "epoch.ai",
+          "sourceUrl": "https://htihle.github.io/weirdml.html",
+          "unit": "pct"
+        }
+      ],
+      "slug": "deepseek-deepseek-v4-1-flash-1214",
+      "trainingComputeFlop": 4.32e+24,
+      "vendorId": "deepseek"
+    },
+    {
+      "benchmarks": {
         "aime": null,
         "arc_agi_2": null,
         "eci": null,
@@ -52934,9 +53265,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03375,
-        "inputPerMTok": 0.0675,
-        "outputPerMTok": 0.2025
+        "cachedInputPerMTok": 0.045,
+        "inputPerMTok": 0.09,
+        "outputPerMTok": 0.27
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -118404,43 +118735,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-14T01:49:14.669Z",
+      "fetchedAt": "2026-12-14T13:44:19.457Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-14T01:49:14.669Z",
+      "fetchedAt": "2026-12-14T13:44:19.457Z",
       "note": "ZIP 93 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 81 个；训练算力 351 行；去重后 441 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-14T01:49:14.669Z",
-      "note": "请求 369 个开源模型，成功 368，失败 1",
+      "fetchedAt": "2026-12-14T13:44:19.457Z",
+      "note": "请求 370 个开源模型，成功 369，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-14T01:49:14.669Z",
+      "fetchedAt": "2026-12-14T13:44:19.457Z",
       "note": "7501 条（对话类 5132 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-14T01:49:14.669Z",
+      "fetchedAt": "2026-12-14T13:44:19.457Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-14T01:49:14.669Z",
+      "fetchedAt": "2026-12-14T13:44:19.457Z",
       "note": "7/7 个分榜，共 362 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-14T01:49:14.669Z",
-      "note": "models.json 697 条；api.json 330 provider / 10101 条；benchmarks[] 1216 条，已拦截 AA 血缘 190 条，非编程口径跳过 635 条",
+      "fetchedAt": "2026-12-14T13:44:19.457Z",
+      "note": "models.json 698 条；api.json 330 provider / 10102 条；benchmarks[] 1221 条，已拦截 AA 血缘 190 条，非编程口径跳过 639 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-14T01:49:14.669Z",
-      "note": "466 条；已剔除 artificial_analysis 227 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-14T13:44:19.457Z",
+      "note": "469 条；已剔除 artificial_analysis 228 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -118449,7 +118780,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-14T01:49:14.669Z",
+      "fetchedAt": "2026-12-14T13:44:19.457Z",
       "note": "534 条（language 322 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }

@@ -1443,6 +1443,18 @@
         "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
       }
     },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": null,
+        "rawName": "Terminal-Bench",
+        "score": 61.1,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      }
+    },
     "google/gemini-2.5-flash": {
       "aider_polyglot": {
         "attributionType": "third-party",
@@ -3846,5 +3858,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-14T01:49:14.669Z"
+  "generatedAt": "2026-12-14T13:44:19.457Z"
 }
