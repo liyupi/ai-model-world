@@ -27,7 +27,7 @@
     {
       "id": "aime",
       "inEci": true,
-      "models": 230,
+      "models": 231,
       "randomBaseline": 0.1,
       "releaseDate": "2024-12-19",
       "scoreCeiling": 100,
@@ -255,7 +255,7 @@
     {
       "id": "chess_puzzles",
       "inEci": true,
-      "models": 124,
+      "models": 126,
       "randomBaseline": 4.96,
       "releaseDate": "2025-12-10",
       "scoreCeiling": 100,
@@ -399,7 +399,7 @@
     {
       "id": "ebr_bench",
       "inEci": true,
-      "models": 42,
+      "models": 43,
       "randomBaseline": 0,
       "releaseDate": "2026-07-01",
       "scoreCeiling": 100,
@@ -495,7 +495,7 @@
     {
       "id": "frontiermath_erdos",
       "inEci": false,
-      "models": 21,
+      "models": 22,
       "randomBaseline": 0,
       "releaseDate": "2026-09-03",
       "scoreCeiling": 100,
@@ -519,7 +519,7 @@
     {
       "id": "frontiermath_tier_4_v2",
       "inEci": true,
-      "models": 98,
+      "models": 99,
       "randomBaseline": 0,
       "releaseDate": "2026-06-12",
       "scoreCeiling": 100,
@@ -531,7 +531,7 @@
     {
       "id": "frontiermath_tiers_1_3_v2",
       "inEci": true,
-      "models": 126,
+      "models": 127,
       "randomBaseline": 0,
       "releaseDate": "2026-06-12",
       "scoreCeiling": 95,
@@ -543,7 +543,7 @@
     {
       "id": "furniture_assembly",
       "inEci": true,
-      "models": 55,
+      "models": 56,
       "randomBaseline": 30,
       "releaseDate": "2026-09-23",
       "scoreCeiling": 100,
@@ -591,7 +591,7 @@
     {
       "id": "gpqa_diamond",
       "inEci": true,
-      "models": 232,
+      "models": 233,
       "randomBaseline": 25,
       "releaseDate": "2023-11-20",
       "scoreCeiling": 97,
@@ -807,7 +807,7 @@
     {
       "id": "mystery_game_puzzles",
       "inEci": true,
-      "models": 118,
+      "models": 119,
       "randomBaseline": 9.22,
       "releaseDate": "2026-07-30",
       "scoreCeiling": 100,
@@ -951,7 +951,7 @@
     {
       "id": "simpleqa_verified",
       "inEci": true,
-      "models": 124,
+      "models": 125,
       "randomBaseline": 0,
       "releaseDate": "2025-09-09",
       "scoreCeiling": 100,
@@ -1273,7 +1273,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-14T13:44:19.457Z",
+  "generatedAt": "2026-12-15T01:47:29.354Z",
   "models": [
     {
       "benchmarks": {
@@ -12913,7 +12913,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.05,
         "inputPerMTok": 0.35,
-        "outputPerMTok": 2.42
+        "outputPerMTok": 2.4
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41019,9 +41019,9 @@
         "totalB": 557.17
       },
       "pricing": {
-        "cachedInputPerMTok": 0.003,
-        "inputPerMTok": 0.15,
-        "outputPerMTok": 0.6
+        "cachedInputPerMTok": 0.002,
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.4
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -53265,9 +53265,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.045,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.27
+        "cachedInputPerMTok": 0.03825,
+        "inputPerMTok": 0.0765,
+        "outputPerMTok": 0.2295
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -62133,6 +62133,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "chess_puzzles",
+          "score": 52,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "critpt",
           "score": 28.29,
           "source": "epoch.ai",
@@ -65601,7 +65609,8 @@
       "modalities": {
         "input": [
           "image",
-          "text"
+          "text",
+          "video"
         ],
         "output": [
           "text"
@@ -65643,6 +65652,80 @@
       "retiredAt": null,
       "scores": [],
       "slug": "minimax-minimax-m4",
+      "trainingComputeFlop": null,
+      "vendorId": "minimax"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1000000,
+      "firstSeenAt": "2026-12-15T01:47:29.354Z",
+      "id": "minimax/minimax-m4-highspeed",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax-M4-Highspeed",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 3,
+        "sizeTierBasis": "price",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.1,
+        "inputPerMTok": 1.6,
+        "outputPerMTok": 6.2
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-14",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "minimax-minimax-m4-highspeed",
       "trainingComputeFlop": null,
       "vendorId": "minimax"
     },
@@ -72821,8 +72904,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.01,
-        "inputPerMTok": 0.1,
-        "outputPerMTok": 0.3
+        "inputPerMTok": 0.1058,
+        "outputPerMTok": 0.3174
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -78202,9 +78285,9 @@
         "totalB": 32.91
       },
       "pricing": {
-        "cachedInputPerMTok": 0.005,
-        "inputPerMTok": 0.02,
-        "outputPerMTok": 0.09
+        "cachedInputPerMTok": 0.01,
+        "inputPerMTok": 0.03,
+        "outputPerMTok": 0.15
       },
       "provenance": {
         "benchmarks.swe_bench_vendor": "models.dev",
@@ -91964,7 +92047,7 @@
         {
           "attribution": "third-party",
           "league": "mirrorcode",
-          "score": 20,
+          "score": 55.56,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
@@ -92273,7 +92356,7 @@
         {
           "attribution": "third-party",
           "league": "mirrorcode",
-          "score": 20,
+          "score": 55.56,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
@@ -96537,11 +96620,11 @@
     },
     {
       "benchmarks": {
-        "aime": null,
+        "aime": 100,
         "arc_agi_2": null,
         "eci": null,
         "fiction_live": null,
-        "gpqa_diamond": null,
+        "gpqa_diamond": 96.53,
         "swe_bench_pro": null,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
@@ -96586,6 +96669,8 @@
         "outputPerMTok": 40
       },
       "provenance": {
+        "benchmarks.aime": "epoch.ai",
+        "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -96601,12 +96686,94 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-11",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "third-party",
+          "league": "aime",
+          "score": 100,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "chess_puzzles",
+          "score": 85,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "ebr_bench",
+          "score": 100,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_erdos",
+          "score": 30.88,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_tier_4_v2",
+          "score": 100,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "frontiermath_tiers_1_3_v2",
+          "score": 94.39,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "furniture_assembly",
+          "score": 89.17,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "gpqa_diamond",
+          "score": 96.53,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mystery_game_puzzles",
+          "score": 97,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simpleqa_verified",
+          "score": 76.4,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        }
+      ],
       "slug": "openai-gpt-6-3-astra",
       "trainingComputeFlop": null,
       "vendorId": "openai"
@@ -101812,7 +101979,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.04,
-        "inputPerMTok": 0.25,
+        "inputPerMTok": 0.3,
         "outputPerMTok": 1
       },
       "provenance": {
@@ -113989,9 +114156,9 @@
         "totalB": 1013.57
       },
       "pricing": {
-        "cachedInputPerMTok": 0.003625,
-        "inputPerMTok": 0.435,
-        "outputPerMTok": 0.87
+        "cachedInputPerMTok": 0.0071,
+        "inputPerMTok": 0.8,
+        "outputPerMTok": 1.7143
       },
       "provenance": {
         "benchmarks.swe_bench_pro": "models.dev",
@@ -118735,42 +118902,42 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-14T13:44:19.457Z",
+      "fetchedAt": "2026-12-15T01:47:29.354Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-14T13:44:19.457Z",
-      "note": "ZIP 93 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 81 个；训练算力 351 行；去重后 441 个模型实体；合规拦截 1 个文件",
+      "fetchedAt": "2026-12-15T01:47:29.354Z",
+      "note": "ZIP 93 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 81 个；训练算力 351 行；去重后 442 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-14T13:44:19.457Z",
+      "fetchedAt": "2026-12-15T01:47:29.354Z",
       "note": "请求 370 个开源模型，成功 369，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-14T13:44:19.457Z",
-      "note": "7501 条（对话类 5132 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-15T01:47:29.354Z",
+      "note": "7503 条（对话类 5132 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-14T13:44:19.457Z",
+      "fetchedAt": "2026-12-15T01:47:29.354Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-14T13:44:19.457Z",
+      "fetchedAt": "2026-12-15T01:47:29.354Z",
       "note": "7/7 个分榜，共 362 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-14T13:44:19.457Z",
-      "note": "models.json 698 条；api.json 330 provider / 10102 条；benchmarks[] 1221 条，已拦截 AA 血缘 190 条，非编程口径跳过 639 条",
+      "fetchedAt": "2026-12-15T01:47:29.354Z",
+      "note": "models.json 699 条；api.json 330 provider / 10129 条；benchmarks[] 1221 条，已拦截 AA 血缘 190 条，非编程口径跳过 639 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-14T13:44:19.457Z",
+      "fetchedAt": "2026-12-15T01:47:29.354Z",
       "note": "469 条；已剔除 artificial_analysis 228 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -118780,8 +118947,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-14T13:44:19.457Z",
-      "note": "534 条（language 322 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-15T01:47:29.354Z",
+      "note": "539 条（language 323 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
