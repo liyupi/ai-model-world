@@ -3,16 +3,16 @@
   "coding": {
     "_note": "ModelRecord.coding[] 的落地情况。一个赛制一条成绩，跨赛制永不混算。byLeague 是「该赛制覆盖了几个模型」，各赛制之间会重叠（一个模型可以有多条成绩）。flagship 是广场首屏当家门面的命中率——全站覆盖率会被长尾微调模型稀释，首屏才是用户真正看到的东西；without 如实列出仍然没有任何编程成绩的门面。modelsOnlyElo 是只有 WebDev Arena Elo、没有任何百分数成绩的模型：它们能排名，但读不出「解决了几成任务」，前端别把 Elo 塞进百分数的分位池。",
     "byAttribution": {
-      "third-party": 992,
-      "vendor-self-reported": 243
+      "third-party": 993,
+      "vendor-self-reported": 244
     },
     "byLeague": {
       "aider_polyglot": 60,
       "ale_bench": 168,
       "algotune": 27,
       "claw_eval": 6,
-      "cursorbench": 12,
-      "deepswe": 47,
+      "cursorbench": 13,
+      "deepswe": 48,
       "frontier_code": 52,
       "frontier_swe": 6,
       "gso": 44,
@@ -42,12 +42,12 @@
     "byUnit": {
       "elo": 136,
       "index": 195,
-      "pct": 904
+      "pct": 906
     },
     "flagship": {
       "total": 41,
-      "withAnyCoding": 9,
-      "withPercentCoding": 6,
+      "withAnyCoding": 11,
+      "withPercentCoding": 8,
       "without": [
         "ai21/jamba-mini",
         "aisingapore/gemma-sea-lion-v4-27b-it",
@@ -68,10 +68,8 @@
         "minimax/minimax-m4-highspeed",
         "morph/morph-v3-large",
         "nousresearch/hermes-2-pro-llama-3-8b",
-        "openai/gpt-6.3-astra",
         "perplexity/sonar-pro-search",
         "poolside/laguna-s-2.1",
-        "sakana/fugu-ultra-v2",
         "sarvam/sarvam-105b",
         "sdaia/allam-2-7b",
         "swiss-ai/apertus-v1.5-8b",
@@ -83,14 +81,14 @@
         "zhipuai/glm-5.3-prime"
       ]
     },
-    "liveModels": 774,
+    "liveModels": 778,
     "modelsOnlyElo": 35,
-    "modelsWithAny": 278
+    "modelsWithAny": 280
   },
   "codingLeaguesBlocked": {
     "_note": "通过了合规过滤、但因为口径不是「写代码 / 软件工程」而没有进入 coding[] 的榜单，以及因为血缘指向 Artificial Analysis / LMArena 而被拦掉的条数。逐条理由写在 scripts/sync/sources/models-dev.ts 的 CODING_LEAGUES 与 sources/epoch.ts 的 CODING_BENCHMARKS 上方。",
     "entriesBlockedByCompliance": 190,
-    "entriesSkippedOffTopic": 639,
+    "entriesSkippedOffTopic": 650,
     "epochFilesBlocked": [
       {
         "file": "scicode_external.csv",
@@ -116,10 +114,10 @@
   },
   "counts": {
     "epochParamStrippedMatches": 4,
-    "fromModelsDev": 699,
-    "models": 831,
-    "pendingDiscoveries": 80,
-    "promotedDiscoveries": 75,
+    "fromModelsDev": 702,
+    "models": 835,
+    "pendingDiscoveries": 83,
+    "promotedDiscoveries": 76,
     "quickPromotedDiscoveries": 19,
     "releaseDateOutliersDropped": 24,
     "resurrected": 0,
@@ -130,215 +128,215 @@
   "coverage": {
     "benchmarks.aime": {
       "filled": 231,
-      "pct": 27.8,
-      "total": 831
+      "pct": 27.7,
+      "total": 835
     },
     "benchmarks.arc_agi_2": {
       "filled": 131,
-      "pct": 15.8,
-      "total": 831
+      "pct": 15.7,
+      "total": 835
     },
     "benchmarks.eci": {
-      "filled": 232,
+      "filled": 233,
       "pct": 27.9,
-      "total": 831
+      "total": 835
     },
     "benchmarks.fiction_live": {
       "filled": 46,
       "pct": 5.5,
-      "total": 831
+      "total": 835
     },
     "benchmarks.gpqa_diamond": {
       "filled": 233,
-      "pct": 28,
-      "total": 831
+      "pct": 27.9,
+      "total": 835
     },
     "benchmarks.swe_bench_pro": {
       "filled": 58,
-      "pct": 7,
-      "total": 831
+      "pct": 6.9,
+      "total": 835
     },
     "benchmarks.swe_bench_vendor": {
       "filled": 45,
       "pct": 5.4,
-      "total": 831
+      "total": 835
     },
     "benchmarks.swe_bench_verified": {
       "filled": 48,
-      "pct": 5.8,
-      "total": 831
+      "pct": 5.7,
+      "total": 835
     },
     "benchmarks.webdev_arena_elo": {
       "filled": 138,
-      "pct": 16.6,
-      "total": 831
+      "pct": 16.5,
+      "total": 835
     },
     "benchmarks.任一编程信号": {
       "filled": 113,
-      "pct": 13.6,
-      "total": 831
+      "pct": 13.5,
+      "total": 835
     },
     "benchmarks.任一编程信号(含 WebDev Arena)": {
       "filled": 182,
-      "pct": 21.9,
-      "total": 831
+      "pct": 21.8,
+      "total": 835
     },
     "capabilities.promptCaching": {
       "filled": 679,
-      "pct": 81.7,
-      "total": 831
+      "pct": 81.3,
+      "total": 835
     },
     "capabilities.reasoning": {
-      "filled": 709,
+      "filled": 712,
       "pct": 85.3,
-      "total": 831
+      "total": 835
     },
     "capabilities.structuredOutput": {
       "filled": 1,
       "pct": 0.1,
-      "total": 831
+      "total": 835
     },
     "capabilities.toolCall": {
-      "filled": 709,
+      "filled": 712,
       "pct": 85.3,
-      "total": 831
+      "total": 835
     },
     "coding.两条以上赛制": {
       "filled": 235,
-      "pct": 28.3,
-      "total": 831
+      "pct": 28.1,
+      "total": 835
     },
     "coding.任一百分数成绩": {
-      "filled": 249,
-      "pct": 30,
-      "total": 831
+      "filled": 251,
+      "pct": 30.1,
+      "total": 835
     },
     "coding.任一编程成绩": {
-      "filled": 285,
-      "pct": 34.3,
-      "total": 831
+      "filled": 287,
+      "pct": 34.4,
+      "total": 835
     },
     "coding.有第三方复核成绩": {
-      "filled": 257,
+      "filled": 258,
       "pct": 30.9,
-      "total": 831
+      "total": 835
     },
     "contextWindow": {
-      "filled": 819,
+      "filled": 823,
       "pct": 98.6,
-      "total": 831
+      "total": 835
     },
     "id": {
-      "filled": 831,
+      "filled": 835,
       "pct": 100,
-      "total": 831
+      "total": 835
     },
     "knowledgeCutoff": {
       "filled": 312,
-      "pct": 37.5,
-      "total": 831
+      "pct": 37.4,
+      "total": 835
     },
     "license": {
       "filled": 305,
-      "pct": 36.7,
-      "total": 831
+      "pct": 36.5,
+      "total": 835
     },
     "maxOutput": {
-      "filled": 789,
-      "pct": 94.9,
-      "total": 831
+      "filled": 793,
+      "pct": 95,
+      "total": 835
     },
     "modalities.input": {
-      "filled": 831,
+      "filled": 835,
       "pct": 100,
-      "total": 831
+      "total": 835
     },
     "modalities.output": {
-      "filled": 831,
+      "filled": 835,
       "pct": 100,
-      "total": 831
+      "total": 835
     },
     "name": {
-      "filled": 831,
+      "filled": 835,
       "pct": 100,
-      "total": 831
+      "total": 835
     },
     "openWeights": {
-      "filled": 709,
+      "filled": 712,
       "pct": 85.3,
-      "total": 831
+      "total": 835
     },
     "params.activeB": {
       "filled": 46,
       "pct": 5.5,
-      "total": 831
+      "total": 835
     },
     "params.confidence!=unknown": {
-      "filled": 776,
-      "pct": 93.4,
-      "total": 831
+      "filled": 779,
+      "pct": 93.3,
+      "total": 835
     },
     "params.sizeTier": {
-      "filled": 386,
-      "pct": 46.5,
-      "total": 831
+      "filled": 389,
+      "pct": 46.6,
+      "total": 835
     },
     "params.totalB": {
       "filled": 390,
-      "pct": 46.9,
-      "total": 831
+      "pct": 46.7,
+      "total": 835
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 504,
-      "pct": 60.6,
-      "total": 831
+      "filled": 503,
+      "pct": 60.2,
+      "total": 835
     },
     "pricing.inputPerMTok": {
       "filled": 678,
-      "pct": 81.6,
-      "total": 831
+      "pct": 81.2,
+      "total": 835
     },
     "pricing.outputPerMTok": {
       "filled": 668,
-      "pct": 80.4,
-      "total": 831
+      "pct": 80,
+      "total": 835
     },
     "releaseDate": {
-      "filled": 831,
+      "filled": 835,
       "pct": 100,
-      "total": 831
+      "total": 835
     },
     "releaseDatePrecision.day": {
-      "filled": 828,
+      "filled": 832,
       "pct": 99.6,
-      "total": 831
+      "total": 835
     },
     "scores.三条以上榜单": {
       "filled": 322,
-      "pct": 38.7,
-      "total": 831
+      "pct": 38.6,
+      "total": 835
     },
     "scores.任一成绩": {
-      "filled": 412,
-      "pct": 49.6,
-      "total": 831
+      "filled": 413,
+      "pct": 49.5,
+      "total": 835
     },
     "trainingComputeFlop": {
       "filled": 100,
       "pct": 12,
-      "total": 831
+      "total": 835
     },
     "vendorId": {
-      "filled": 831,
+      "filled": 835,
       "pct": 100,
-      "total": 831
+      "total": 835
     }
   },
   "epochBenchmarkRows": {
     "_note": "有分数的 CSV 行数，仅用于确认解析器读到了东西。**不是模型数，不要当覆盖率分母用**，见 epochMatch。",
     "aime": 324,
     "arc_agi_2": 311,
-    "eci": 244,
+    "eci": 246,
     "fiction_live": 40,
     "gpqa_diamond": 344,
     "swe_bench_verified": 35,
@@ -349,7 +347,7 @@
     "aider_polyglot": 71,
     "ale_bench": 136,
     "algotune": 18,
-    "cursorbench": 53,
+    "cursorbench": 58,
     "deepswe": 69,
     "frontier_code": 42,
     "gso": 36,
@@ -463,12 +461,12 @@
         "curated": false,
         "file": "apex_agents_external.csv",
         "inEci": true,
-        "landed": 81,
+        "landed": 82,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 72,
+        "rows": 73,
         "scoreColumn": "Pass@1 score",
-        "scored": 70,
+        "scored": 71,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -553,12 +551,12 @@
         "curated": false,
         "file": "blueprint_bench_2_external.csv",
         "inEci": false,
-        "landed": 46,
+        "landed": 47,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 40,
+        "rows": 41,
         "scoreColumn": "Score",
-        "scored": 40,
+        "scored": 41,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -673,12 +671,12 @@
         "curated": false,
         "file": "critpt_v2_external.csv",
         "inEci": true,
-        "landed": 75,
+        "landed": 76,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 139,
+        "rows": 144,
         "scoreColumn": "Accuracy",
-        "scored": 136,
+        "scored": 141,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -688,12 +686,12 @@
         "curated": true,
         "file": "cursorbench_external.csv",
         "inEci": false,
-        "landed": 12,
+        "landed": 13,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 53,
+        "rows": 58,
         "scoreColumn": "Score",
-        "scored": 53,
+        "scored": 58,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -733,7 +731,7 @@
         "curated": true,
         "file": "deepswe_external.csv",
         "inEci": false,
-        "landed": 47,
+        "landed": 48,
         "multiplier": 100,
         "outOfRange": 0,
         "rows": 69,
@@ -778,12 +776,12 @@
         "curated": true,
         "file": "epoch_capabilities_index/eci_scores.csv",
         "inEci": false,
-        "landed": 232,
+        "landed": 233,
         "multiplier": 1,
         "outOfRange": 0,
-        "rows": 269,
+        "rows": 271,
         "scoreColumn": "eci",
-        "scored": 244,
+        "scored": 246,
         "selfRun": true,
         "supersededBy": null,
         "unit": "index",
@@ -946,9 +944,9 @@
         "landed": 56,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 52,
+        "rows": 53,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 52,
+        "scored": 53,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1378,12 +1376,12 @@
         "curated": false,
         "file": "spireclimb_sts1_a20_heart.csv",
         "inEci": false,
-        "landed": 17,
+        "landed": 18,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 18,
+        "rows": 19,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 18,
+        "scored": 19,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1646,10 +1644,10 @@
         "upstreamRows": 311
       },
       "eci": {
-        "landedModels": 232,
-        "matchedModels": 160,
-        "upstreamModels": 226,
-        "upstreamRows": 244
+        "landedModels": 233,
+        "matchedModels": 161,
+        "upstreamModels": 228,
+        "upstreamRows": 246
       },
       "fiction_live": {
         "landedModels": 46,
@@ -1920,38 +1918,38 @@
         "organization": "DeepSeek"
       }
     ],
-    "upstreamEntities": 442
+    "upstreamEntities": 443
   },
   "failures": [],
   "fallbackCoverage": {
     "_note": "models.dev 缺项时的兜底源贡献（存活模型口径）。before 是只认 models.dev 时的覆盖数，after 是兜底之后。仲裁顺序：定价 models.dev → LiteLLM → OpenRouter → Vercel；上下文 / 最大输出 / 模态 models.dev → OpenRouter → Vercel → LiteLLM。LiteLLM 只在第一方 provider 有条目、或所有托管商条目一致时才采信；图像/语音按张按分钟的价一律不折算。OpenRouter 的 benchmarks.* 已整段剔除，兜底只读 pricing / context_length / architecture。",
     "after": {
-      "contextWindow": 762,
-      "maxOutput": 733,
-      "modalities": 774,
+      "contextWindow": 766,
+      "maxOutput": 737,
+      "modalities": 778,
       "pricing.inputPerMTok": 636,
       "pricing.outputPerMTok": 627
     },
     "before": {
-      "contextWindow": 684,
-      "maxOutput": 654,
-      "modalities": 699,
-      "pricing.inputPerMTok": 515,
-      "pricing.outputPerMTok": 508
+      "contextWindow": 687,
+      "maxOutput": 656,
+      "modalities": 702,
+      "pricing.inputPerMTok": 513,
+      "pricing.outputPerMTok": 506
     },
     "bySource": {
       "contextWindow": {
         "litellm": 3,
-        "openrouter": 43,
+        "openrouter": 44,
         "vercel-gateway": 32
       },
       "maxOutput": {
-        "litellm": 4,
-        "openrouter": 43,
+        "litellm": 5,
+        "openrouter": 44,
         "vercel-gateway": 32
       },
       "modalities": {
-        "openrouter": 43,
+        "openrouter": 44,
         "vercel-gateway": 32
       },
       "pricing.cachedInputPerMTok": {
@@ -1960,19 +1958,19 @@
         "vercel-gateway": 12
       },
       "pricing.inputPerMTok": {
-        "litellm": 81,
+        "litellm": 83,
         "openrouter": 29,
         "vercel-gateway": 11
       },
       "pricing.outputPerMTok": {
-        "litellm": 79,
+        "litellm": 81,
         "openrouter": 29,
         "vercel-gateway": 11
       }
     },
-    "liveModels": 774
+    "liveModels": 778
   },
-  "generatedAt": "2026-12-15T13:43:30.779Z",
+  "generatedAt": "2026-12-16T01:42:10.024Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2061,7 +2059,7 @@
       "ok": true
     },
     "epoch.ai": {
-      "note": "ZIP 93 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 81 个；训练算力 351 行；去重后 442 个模型实体；合规拦截 1 个文件",
+      "note": "ZIP 93 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 81 个；训练算力 351 行；去重后 443 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
@@ -2069,7 +2067,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7503 条（对话类 5132 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7543 条（对话类 5159 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2081,11 +2079,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 699 条；api.json 330 provider / 10124 条；benchmarks[] 1221 条，已拦截 AA 血缘 190 条，非编程口径跳过 639 条",
+      "note": "models.json 702 条；api.json 330 provider / 10168 条；benchmarks[] 1233 条，已拦截 AA 血缘 190 条，非编程口径跳过 650 条",
       "ok": true
     },
     "openrouter": {
-      "note": "469 条；已剔除 artificial_analysis 227 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "473 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -2093,14 +2091,14 @@
       "ok": true
     },
     "vercel-gateway": {
-      "note": "539 条（language 323 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "542 条（language 325 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
   "trainingCompute": {
     "_note": "ModelRecord.trainingComputeFlop 的落地情况，来源 Epoch model_metadata.csv。闭源模型从不公布参数量，训练算力是唯一有第三方估算的「体型」代理，closedFlagships 数的是 openai / anthropic / google / xai 里有 ECI 的模型。without 如实列出没拿到的闭源旗舰——多数是 Epoch 也没估算，不是匹配问题。",
     "closedFlagships": {
-      "total": 108,
+      "total": 109,
       "withFlop": 10,
       "without": [
         "anthropic/claude-3-5-haiku-20241022",
@@ -2187,6 +2185,7 @@
         "openai/gpt-6.1-terra",
         "openai/gpt-6.2-astra",
         "openai/gpt-6.2-sol",
+        "openai/gpt-6.3-astra",
         "openai/o1",
         "openai/o3",
         "openai/o3-mini",
@@ -2203,7 +2202,7 @@
         "xai/grok-4.7"
       ]
     },
-    "liveModels": 774,
+    "liveModels": 778,
     "upstreamRows": 351,
     "withFlop": 95
   },

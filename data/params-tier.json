@@ -1,6 +1,6 @@
 {
   "_note": "闭源模型的「体型」代理指标：输出价格档位 × 厂商命名档位合成的 1–5 档规模。这份档位已经并进 data/models.json 的 params.sizeTier / params.sizeTierBasis，本文件只作为独立索引保留，方便离线核对。",
-  "generatedAt": "2026-12-15T13:43:30.779Z",
+  "generatedAt": "2026-12-16T01:42:10.024Z",
   "tiers": {
     "aion-labs/aion-2.0": {
       "basis": "price",
@@ -378,6 +378,10 @@
       "basis": "price+naming",
       "tier": 2
     },
+    "bytedance-seed/seed-2.2-turbo": {
+      "basis": "naming",
+      "tier": 1
+    },
     "cohere/command-a-plus": {
       "basis": "price+naming",
       "tier": 4
@@ -717,6 +721,10 @@
     "microsoft/mai-code-2-flash": {
       "basis": "price+naming",
       "tier": 1
+    },
+    "microsoft/mai-thinking-1": {
+      "basis": "price",
+      "tier": 3
     },
     "minimax/minimax-m3.1-flash-preview": {
       "basis": "price+naming",
@@ -1195,6 +1203,10 @@
       "tier": 2
     },
     "sakana/fugu-max": {
+      "basis": "price+naming",
+      "tier": 4
+    },
+    "sakana/fugu-max-v2": {
       "basis": "price+naming",
       "tier": 4
     },
