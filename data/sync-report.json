@@ -182,8 +182,8 @@
       "total": 835
     },
     "capabilities.promptCaching": {
-      "filled": 679,
-      "pct": 81.3,
+      "filled": 677,
+      "pct": 81.1,
       "total": 835
     },
     "capabilities.reasoning": {
@@ -272,13 +272,13 @@
       "total": 835
     },
     "params.confidence!=unknown": {
-      "filled": 779,
-      "pct": 93.3,
+      "filled": 778,
+      "pct": 93.2,
       "total": 835
     },
     "params.sizeTier": {
-      "filled": 389,
-      "pct": 46.6,
+      "filled": 388,
+      "pct": 46.5,
       "total": 835
     },
     "params.totalB": {
@@ -287,18 +287,18 @@
       "total": 835
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 503,
-      "pct": 60.2,
+      "filled": 502,
+      "pct": 60.1,
       "total": 835
     },
     "pricing.inputPerMTok": {
-      "filled": 678,
-      "pct": 81.2,
+      "filled": 676,
+      "pct": 81,
       "total": 835
     },
     "pricing.outputPerMTok": {
-      "filled": 668,
-      "pct": 80,
+      "filled": 666,
+      "pct": 79.8,
       "total": 835
     },
     "releaseDate": {
@@ -1927,15 +1927,15 @@
       "contextWindow": 766,
       "maxOutput": 737,
       "modalities": 778,
-      "pricing.inputPerMTok": 636,
-      "pricing.outputPerMTok": 627
+      "pricing.inputPerMTok": 634,
+      "pricing.outputPerMTok": 625
     },
     "before": {
       "contextWindow": 687,
       "maxOutput": 656,
       "modalities": 702,
-      "pricing.inputPerMTok": 513,
-      "pricing.outputPerMTok": 506
+      "pricing.inputPerMTok": 511,
+      "pricing.outputPerMTok": 504
     },
     "bySource": {
       "contextWindow": {
@@ -1970,7 +1970,7 @@
     },
     "liveModels": 778
   },
-  "generatedAt": "2026-12-16T01:42:10.024Z",
+  "generatedAt": "2026-12-16T13:41:47.370Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 132,
@@ -2067,7 +2067,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7543 条（对话类 5159 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7547 条（对话类 5163 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2079,7 +2079,7 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 702 条；api.json 330 provider / 10168 条；benchmarks[] 1233 条，已拦截 AA 血缘 190 条，非编程口径跳过 650 条",
+      "note": "models.json 702 条；api.json 330 provider / 10171 条；benchmarks[] 1233 条，已拦截 AA 血缘 190 条，非编程口径跳过 650 条",
       "ok": true
     },
     "openrouter": {

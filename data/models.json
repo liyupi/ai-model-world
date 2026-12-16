@@ -1273,7 +1273,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-16T01:42:10.024Z",
+  "generatedAt": "2026-12-16T13:41:47.370Z",
   "models": [
     {
       "benchmarks": {
@@ -9562,7 +9562,7 @@
         "totalB": 9.65
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03825,
+        "cachedInputPerMTok": 0.0375,
         "inputPerMTok": 0.1,
         "outputPerMTok": 0.15
       },
@@ -11195,7 +11195,7 @@
         "totalB": 35.95
       },
       "pricing": {
-        "cachedInputPerMTok": 0.105,
+        "cachedInputPerMTok": 0.108,
         "inputPerMTok": 0.375,
         "outputPerMTok": 2.25
       },
@@ -33645,7 +33645,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.007,
         "inputPerMTok": 0.2574,
-        "outputPerMTok": 0.89
+        "outputPerMTok": 1.0287
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -38582,7 +38582,7 @@
         "totalB": 296.35
       },
       "pricing": {
-        "cachedInputPerMTok": 0.028,
+        "cachedInputPerMTok": 0.0223,
         "inputPerMTok": 0.2,
         "outputPerMTok": 0.399
       },
@@ -39852,7 +39852,7 @@
         "totalB": 1623.5
       },
       "pricing": {
-        "cachedInputPerMTok": 0.044906,
+        "cachedInputPerMTok": 0.044,
         "inputPerMTok": 1.32,
         "outputPerMTok": 3.96
       },
@@ -41083,7 +41083,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.15,
-        "outputPerMTok": 0.6
+        "outputPerMTok": 0.67706
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -53327,9 +53327,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03825,
-        "inputPerMTok": 0.0765,
-        "outputPerMTok": 0.2295
+        "cachedInputPerMTok": 0.045,
+        "inputPerMTok": 0.09,
+        "outputPerMTok": 0.27
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -57356,7 +57356,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": null,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": false
@@ -57380,18 +57380,15 @@
       "openWeights": false,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 2,
-        "sizeTierBasis": "price",
+        "confidence": "unknown",
         "totalB": null
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.7935,
-        "outputPerMTok": 1.058
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -57400,9 +57397,6 @@
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
-        "params.sizeTier": "derived",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -67482,8 +67476,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.32262,
-        "outputPerMTok": 0.43016
+        "inputPerMTok": 0.32199,
+        "outputPerMTok": 0.42932
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -68429,7 +68423,7 @@
         "webdev_arena_elo": 1229.52
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": null,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -68472,21 +68466,20 @@
       "params": {
         "activeB": null,
         "confidence": "estimated",
-        "sizeTier": 4,
-        "sizeTierBasis": "price+naming",
+        "sizeTier": 5,
+        "sizeTierBasis": "naming",
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.2116,
-        "inputPerMTok": 2.116,
-        "outputPerMTok": 6.348
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
         "benchmarks.webdev_arena_elo": "epoch.ai",
-        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
@@ -68497,9 +68490,6 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -99330,8 +99320,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 20,
-        "outputPerMTok": 80
+        "inputPerMTok": 18.1818,
+        "outputPerMTok": 72.7273
       },
       "provenance": {
         "benchmarks.arc_agi_2": "epoch.ai",
@@ -105129,7 +105119,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.027,
         "inputPerMTok": 0.107,
-        "outputPerMTok": 0.634
+        "outputPerMTok": 0.635
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -105202,7 +105192,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.038,
         "inputPerMTok": 0.153,
-        "outputPerMTok": 1.585
+        "outputPerMTok": 1.589
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -107010,9 +107000,9 @@
         "totalB": 952.38
       },
       "pricing": {
-        "cachedInputPerMTok": 0.27,
-        "inputPerMTok": 1.2,
-        "outputPerMTok": 4.68
+        "cachedInputPerMTok": 0.17986,
+        "inputPerMTok": 1.058,
+        "outputPerMTok": 4.2849
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -114374,9 +114364,9 @@
         "totalB": 306.66
       },
       "pricing": {
-        "cachedInputPerMTok": 0.002962,
-        "inputPerMTok": 0.14812,
-        "outputPerMTok": 0.29624
+        "cachedInputPerMTok": 0.0028,
+        "inputPerMTok": 0.14,
+        "outputPerMTok": 0.28
       },
       "provenance": {
         "benchmarks.swe_bench_pro": "models.dev",
@@ -119253,42 +119243,42 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-16T01:42:10.024Z",
+      "fetchedAt": "2026-12-16T13:41:47.370Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-16T01:42:10.024Z",
+      "fetchedAt": "2026-12-16T13:41:47.370Z",
       "note": "ZIP 93 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 81 个；训练算力 351 行；去重后 443 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-16T01:42:10.024Z",
+      "fetchedAt": "2026-12-16T13:41:47.370Z",
       "note": "请求 370 个开源模型，成功 369，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-16T01:42:10.024Z",
-      "note": "7543 条（对话类 5159 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-16T13:41:47.370Z",
+      "note": "7547 条（对话类 5163 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-16T01:42:10.024Z",
+      "fetchedAt": "2026-12-16T13:41:47.370Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-16T01:42:10.024Z",
+      "fetchedAt": "2026-12-16T13:41:47.370Z",
       "note": "7/7 个分榜，共 362 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-16T01:42:10.024Z",
-      "note": "models.json 702 条；api.json 330 provider / 10168 条；benchmarks[] 1233 条，已拦截 AA 血缘 190 条，非编程口径跳过 650 条",
+      "fetchedAt": "2026-12-16T13:41:47.370Z",
+      "note": "models.json 702 条；api.json 330 provider / 10171 条；benchmarks[] 1233 条，已拦截 AA 血缘 190 条，非编程口径跳过 650 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-16T01:42:10.024Z",
+      "fetchedAt": "2026-12-16T13:41:47.370Z",
       "note": "473 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -119298,7 +119288,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-16T01:42:10.024Z",
+      "fetchedAt": "2026-12-16T13:41:47.370Z",
       "note": "542 条（language 325 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }

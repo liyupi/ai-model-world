@@ -1,6 +1,6 @@
 {
   "_note": "闭源模型的「体型」代理指标：输出价格档位 × 厂商命名档位合成的 1–5 档规模。这份档位已经并进 data/models.json 的 params.sizeTier / params.sizeTierBasis，本文件只作为独立索引保留，方便离线核对。",
-  "generatedAt": "2026-12-16T01:42:10.024Z",
+  "generatedAt": "2026-12-16T13:41:47.370Z",
   "tiers": {
     "aion-labs/aion-2.0": {
       "basis": "price",
@@ -646,10 +646,6 @@
       "basis": "price+naming",
       "tier": 1
     },
-    "mancer/weaver": {
-      "basis": "price",
-      "tier": 2
-    },
     "meituan/longcat-2.5-preview": {
       "basis": "price",
       "tier": 2
@@ -747,8 +743,8 @@
       "tier": 1
     },
     "mistral/mistral-large": {
-      "basis": "price+naming",
-      "tier": 4
+      "basis": "naming",
+      "tier": 5
     },
     "mistral/mistral-large-3": {
       "basis": "price+naming",
