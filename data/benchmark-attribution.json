@@ -84,6 +84,16 @@
       }
     },
     "alibaba/qwen3.5-397b-a17b": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 0,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
       "swe_bench_verified": {
         "attributionType": "vendor-self-reported",
         "key": "swe_bench_verified",
@@ -96,6 +106,26 @@
       }
     },
     "alibaba/qwen3.6-27b": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 13.3,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B"
+      },
+      "swe_bench_pro": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 53.5,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B"
+      },
       "swe_bench_verified": {
         "attributionType": "vendor-self-reported",
         "key": "swe_bench_verified",
@@ -105,6 +135,16 @@
         "score": 77.2,
         "sourceHost": "huggingface.co",
         "sourceUrl": "https://huggingface.co/Qwen/Qwen3.6-27B"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "success rate",
+        "rawName": "Terminal-Bench",
+        "score": 63.4,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B"
       }
     },
     "alibaba/qwen3.6-35b-a3b": {
@@ -120,6 +160,16 @@
       }
     },
     "alibaba/qwen3.7-max": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 21.6,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+      },
       "nl2repo": {
         "attributionType": "vendor-self-reported",
         "key": "nl2repo",
@@ -166,9 +216,41 @@
         "league": "terminal_bench",
         "metric": "success rate",
         "rawName": "Terminal-Bench",
-        "score": 69.7,
-        "sourceHost": "qwen.ai",
-        "sourceUrl": "https://qwen.ai/blog?id=qwen3.7"
+        "score": 74.5,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+      }
+    },
+    "alibaba/qwen3.7-plus": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 16.5,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+      },
+      "swe_bench_pro": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 57.6,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "success rate",
+        "rawName": "Terminal-Bench",
+        "score": 64,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B"
       }
     },
     "alibaba/qwen3.8-27b": {
@@ -327,6 +409,18 @@
         "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
       }
     },
+    "alibaba/qwen3.8-max-0902": {
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 26.97,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
+      }
+    },
     "alibaba/qwen3.8-max-preview": {
       "deepswe": {
         "attributionType": "vendor-self-reported",
@@ -379,6 +473,62 @@
         "sourceUrl": "https://www.alibabacloud.com/blog/qwen3-8-max-a-new-bar-for-coding-and-cowork_603421"
       }
     },
+    "alibaba/qwen4-35b-a3b": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": null,
+        "rawName": "DeepSWE",
+        "score": 61.8,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": null,
+        "rawName": "Terminal-Bench",
+        "score": 21.2,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      }
+    },
+    "alibaba/qwen4-max": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": null,
+        "rawName": "DeepSWE",
+        "score": 75.7,
+        "sourceHost": "qwen.ai",
+        "sourceUrl": "https://qwen.ai/blog?id=qwen4-max"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 45.15,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "amazon/ergo-1.0": {
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 33.94,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
     "anthropic/claude-3-5-haiku-20241022": {
       "aider_polyglot": {
         "attributionType": "third-party",
@@ -416,6 +566,16 @@
       }
     },
     "anthropic/claude-fable-5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 69.9,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "frontier_code": {
         "attributionType": "vendor-self-reported",
         "key": "frontier_code",
@@ -447,29 +607,59 @@
         "sourceUrl": "https://benchlm.ai/benchmarks/sweVerified"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 88,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+        "score": 44.85,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "anthropic/claude-fable-5-1": {
-      "terminal_bench": {
+      "deepswe": {
         "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 67.4,
+        "sourceHost": "anthropic.com",
+        "sourceUrl": "https://www.anthropic.com/claude-fable-5-1-mythos-5-1-system-card"
+      },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 99.1,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "score",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 55.8,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+        "score": 57.58,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "anthropic/claude-fable-5-2": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 74.3,
+        "sourceHost": "anthropic.com",
+        "sourceUrl": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      },
       "frontier_code": {
         "attributionType": "vendor-self-reported",
         "key": "frontier_code",
@@ -489,6 +679,26 @@
         "score": 69.9,
         "sourceHost": "anthropic.com",
         "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      },
+      "swe_bench_pro": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 93,
+        "sourceHost": "anthropic.com",
+        "sourceUrl": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 65.76,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "anthropic/claude-haiku-4-5": {
@@ -504,6 +714,16 @@
       }
     },
     "anthropic/claude-haiku-5-5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 59.9,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
       "frontier_code": {
         "attributionType": "vendor-self-reported",
         "key": "frontier_code",
@@ -514,15 +734,25 @@
         "sourceHost": "anthropic.com",
         "sourceUrl": "https://www.anthropic.com/claude-haiku-5-5"
       },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 87.23,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "score",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 39.2,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/claude-haiku-5-5"
+        "score": 40,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "anthropic/claude-opus-4-0": {
@@ -537,6 +767,18 @@
         "sourceUrl": "https://aider.chat/docs/leaderboards/"
       }
     },
+    "anthropic/claude-opus-4-1": {
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 17.75,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro"
+      }
+    },
     "anthropic/claude-opus-4-20250514": {
       "aider_polyglot": {
         "attributionType": "third-party",
@@ -547,6 +789,18 @@
         "score": 72,
         "sourceHost": "aider.chat",
         "sourceUrl": "https://aider.chat/docs/leaderboards/"
+      }
+    },
+    "anthropic/claude-opus-4-5": {
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 23.44,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro"
       }
     },
     "anthropic/claude-opus-4-5-20251101": {
@@ -562,6 +816,16 @@
       }
     },
     "anthropic/claude-opus-4-6": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 31.9,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
       "swe_atlas_codebase_qna": {
         "attributionType": "third-party",
         "key": "swe_atlas_codebase_qna",
@@ -604,6 +868,16 @@
       }
     },
     "anthropic/claude-opus-4-7": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 49.3,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
       "swe_atlas_refactoring": {
         "attributionType": "third-party",
         "key": "swe_atlas_refactoring",
@@ -636,6 +910,16 @@
       }
     },
     "anthropic/claude-opus-4-8": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 59,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "frontier_code": {
         "attributionType": "vendor-self-reported",
         "key": "frontier_code",
@@ -667,14 +951,14 @@
         "sourceUrl": "https://benchlm.ai/benchmarks/sweVerified"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 74.6,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/news/claude-opus-4-8"
+        "score": 23.64,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "anthropic/claude-opus-5": {
@@ -719,14 +1003,14 @@
         "sourceUrl": "https://www.anthropic.com/claude-opus-5-system-card"
       },
       "swe_bench_pro": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "swe_bench_pro",
         "league": "swe_bench_pro",
-        "metric": "resolve rate",
+        "metric": "pass@1",
         "rawName": "SWE-Bench Pro",
-        "score": 79.2,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/claude-opus-5-system-card"
+        "score": 99.4,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
       },
       "swe_bench_verified": {
         "attributionType": "vendor-self-reported",
@@ -737,9 +1021,29 @@
         "score": 96,
         "sourceHost": "anthropic.com",
         "sourceUrl": "https://www.anthropic.com/claude-opus-5-system-card"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 53.94,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "anthropic/claude-opus-5-5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 74.2,
+        "sourceHost": "anthropic.com",
+        "sourceUrl": "https://www.anthropic.com/claude-opus-5-5-system-card"
+      },
       "frontier_code": {
         "attributionType": "vendor-self-reported",
         "key": "frontier_code",
@@ -750,15 +1054,25 @@
         "sourceHost": "anthropic.com",
         "sourceUrl": "https://www.anthropic.com/claude-opus-5-5"
       },
-      "terminal_bench": {
+      "swe_bench_pro": {
         "attributionType": "vendor-self-reported",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 89.9,
+        "sourceHost": "anthropic.com",
+        "sourceUrl": "https://www.anthropic.com/claude-opus-5-5-system-card"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "score",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 66.4,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/claude-opus-5-5"
+        "score": 65.76,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "anthropic/claude-sonnet-4-0": {
@@ -808,6 +1122,16 @@
       }
     },
     "anthropic/claude-sonnet-4-6": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 29.9,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "swe_atlas_codebase_qna": {
         "attributionType": "third-party",
         "key": "swe_atlas_codebase_qna",
@@ -850,6 +1174,16 @@
       }
     },
     "anthropic/claude-sonnet-5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 53.8,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "frontier_code": {
         "attributionType": "vendor-self-reported",
         "key": "frontier_code",
@@ -871,14 +1205,14 @@
         "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-5"
       },
       "swe_bench_pro": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "swe_bench_pro",
         "league": "swe_bench_pro",
-        "metric": "resolve rate",
+        "metric": "pass@1",
         "rawName": "SWE-Bench Pro",
-        "score": 63.2,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-5"
+        "score": 93.15,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
       },
       "swe_bench_verified": {
         "attributionType": "vendor-self-reported",
@@ -891,17 +1225,27 @@
         "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-5"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 80.4,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-5"
+        "score": 14.59,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0"
       }
     },
     "anthropic/claude-sonnet-5-5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 71,
+        "sourceHost": "anthropic.com",
+        "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5-system-card"
+      },
       "frontier_code": {
         "attributionType": "vendor-self-reported",
         "key": "frontier_code",
@@ -912,15 +1256,25 @@
         "sourceHost": "anthropic.com",
         "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5"
       },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 95.79,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "score",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 70.6,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5"
+        "score": 63.94,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "cohere/command-a-03-2025": {
@@ -1179,7 +1533,39 @@
         "sourceUrl": "https://aider.chat/docs/leaderboards/"
       }
     },
+    "deepseek/deepseek-v3.2": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 0.6,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 15.56,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro"
+      }
+    },
     "deepseek/deepseek-v4-flash": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 53.3,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "livecodebench": {
         "attributionType": "vendor-self-reported",
         "key": "livecodebench",
@@ -1296,6 +1682,16 @@
       }
     },
     "deepseek/deepseek-v4-pro": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 62.8,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "livecodebench": {
         "attributionType": "vendor-self-reported",
         "key": "livecodebench",
@@ -1369,14 +1765,14 @@
         "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "score",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 87.9,
-        "sourceHost": "huggingface.co",
-        "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
+        "score": 6.67,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "deepseek/deepseek-v4.1-flash": {
@@ -1433,14 +1829,14 @@
         "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": null,
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 42.3,
-        "sourceHost": "huggingface.co",
-        "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        "score": 38.48,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "deepseek/deepseek-v4.1-flash-1214": {
@@ -1453,6 +1849,28 @@
         "score": 61.1,
         "sourceHost": "huggingface.co",
         "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      }
+    },
+    "fireworks/ember-1": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 75.2,
+        "sourceHost": "fireworks.ai",
+        "sourceUrl": "https://fireworks.ai/blog/ember-1"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 21.82,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "google/gemini-2.5-flash": {
@@ -1531,9 +1949,29 @@
         "score": 43.3,
         "sourceHost": "labs.scale.com",
         "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 73.93,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=2.1"
       }
     },
     "google/gemini-3.1-pro-preview": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 11.7,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "swe_atlas_codebase_qna": {
         "attributionType": "third-party",
         "key": "swe_atlas_codebase_qna",
@@ -1575,17 +2013,27 @@
         "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 70.3,
-        "sourceHost": "anthropic.com",
-        "sourceUrl": "https://www.anthropic.com/news/claude-opus-4-8"
+        "score": 2.73,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "google/gemini-3.5-flash": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 36.1,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "swe_bench_pro": {
         "attributionType": "vendor-self-reported",
         "key": "swe_bench_pro",
@@ -1703,14 +2151,14 @@
         "sourceUrl": "https://deepmind.google/models/model-cards/gemini-3-7-flash/"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "accuracy",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 85.8,
-        "sourceHost": "deepmind.google",
-        "sourceUrl": "https://deepmind.google/models/model-cards/gemini-3-7-flash/"
+        "score": 12.42,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "google/gemini-3.8-flash": {
@@ -1725,14 +2173,58 @@
         "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "pass@1",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 89.4,
-        "sourceHost": "blog.google",
-        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/"
+        "score": 18.18,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "google/gemini-4-argon": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 77.9,
+        "sourceHost": "deepmind.google",
+        "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-argon/"
+      },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 99.22,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 55.45,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "google/gemini-4-carbon": {
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 64.55,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "google/gemini-4-hydrogen": {
@@ -1745,6 +2237,18 @@
         "score": 57,
         "sourceHost": "blog.google",
         "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+      }
+    },
+    "google/gemini-4-neon": {
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "cheating-adjusted accuracy",
+        "rawName": "Terminal-Bench",
+        "score": 65.2,
+        "sourceHost": "deepmind.google",
+        "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-neon/"
       }
     },
     "huawei/openpangu-2.0-flash": {
@@ -1791,6 +2295,60 @@
         "sourceUrl": "https://huggingface.co/openpangu/openPangu-2.0-Pro"
       }
     },
+    "inclusionai/ling-3.2-air": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 42.48,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+      },
+      "swe_bench_pro": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 58.28,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "pass rate",
+        "rawName": "Terminal-Bench",
+        "score": 27,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+      }
+    },
+    "inclusionai/ling-3.2-flash": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 72.1,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "success rate",
+        "rawName": "Terminal-Bench",
+        "score": 40.5,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+      }
+    },
     "meituan/longcat-2.0": {
       "swe_bench_multilingual": {
         "attributionType": "vendor-self-reported",
@@ -1821,6 +2379,28 @@
         "score": 70.8,
         "sourceHost": "github.com",
         "sourceUrl": "https://github.com/meituan-longcat/longcat-2.0"
+      }
+    },
+    "meituan/longcat-2.5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 64.6,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/meituan-longcat/LongCat-2.5"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "success rate",
+        "rawName": "Terminal-Bench",
+        "score": 88.4,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/meituan-longcat/LongCat-2.5"
       }
     },
     "meta/llama-4-maverick-17b-instruct": {
@@ -1857,14 +2437,26 @@
         "sourceUrl": "https://research.meta.ai/blog/muse-ember"
       },
       "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 30.61,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "meta/muse-ember-1.1": {
+      "terminal_bench": {
         "attributionType": "vendor-self-reported",
         "key": "terminal_bench",
         "league": "terminal_bench",
         "metric": "accuracy",
         "rawName": "Terminal-Bench",
-        "score": 40.9,
-        "sourceHost": "research.meta.ai",
-        "sourceUrl": "https://research.meta.ai/blog/muse-ember"
+        "score": 54,
+        "sourceHost": "dev.meta.ai",
+        "sourceUrl": "https://dev.meta.ai/models/muse-ember"
       }
     },
     "meta/muse-glimmer-30b": {
@@ -1911,14 +2503,14 @@
         "sourceUrl": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
       },
       "swe_bench_pro": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "swe_bench_pro",
         "league": "swe_bench_pro",
         "metric": "resolve rate",
         "rawName": "SWE-Bench Pro",
-        "score": 61.5,
-        "sourceHost": "ai.meta.com",
-        "sourceUrl": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/"
+        "score": 51.5,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro"
       },
       "terminal_bench": {
         "attributionType": "vendor-self-reported",
@@ -1985,14 +2577,14 @@
         "sourceUrl": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "pass@1",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 88.8,
-        "sourceHost": "research.meta.ai",
-        "sourceUrl": "https://research.meta.ai/blog/introducing-muse-spark-1-3"
+        "score": 14.85,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "meta/muse-spark-open": {
@@ -2016,6 +2608,16 @@
         "sourceHost": "huggingface.co",
         "sourceUrl": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
       },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 95.02,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
       "terminal_bench": {
         "attributionType": "vendor-self-reported",
         "key": "terminal_bench",
@@ -2038,6 +2640,16 @@
         "sourceHost": "research.meta.ai",
         "sourceUrl": "https://research.meta.ai/static/muse-wonder-model-card"
       },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 96.73,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
       "swe_marathon": {
         "attributionType": "vendor-self-reported",
         "key": "swe_marathon",
@@ -2049,14 +2661,14 @@
         "sourceUrl": "https://research.meta.ai/static/muse-wonder-model-card"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "accuracy",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 52,
-        "sourceHost": "research.meta.ai",
-        "sourceUrl": "https://research.meta.ai/static/muse-wonder-model-card"
+        "score": 46.97,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "meta/muse-wonder-full": {
@@ -2121,6 +2733,50 @@
         "score": 54.8,
         "sourceHost": "llm-stats.com",
         "sourceUrl": "https://llm-stats.com/benchmarks/terminal-bench-2"
+      }
+    },
+    "microsoft/mai-code-2": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "mean single-attempt pass rate",
+        "rawName": "DeepSWE",
+        "score": 73.2,
+        "sourceHost": "microsoft.ai",
+        "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "mean single-attempt pass rate",
+        "rawName": "Terminal-Bench",
+        "score": 84.6,
+        "sourceHost": "microsoft.ai",
+        "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf"
+      }
+    },
+    "microsoft/mai-code-2-flash": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "mean single-attempt pass rate",
+        "rawName": "DeepSWE",
+        "score": 59.9,
+        "sourceHost": "microsoft.ai",
+        "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "mean single-attempt pass rate",
+        "rawName": "Terminal-Bench",
+        "score": 78.3,
+        "sourceHost": "microsoft.ai",
+        "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf"
       }
     },
     "minimax/minimax-m2": {
@@ -2200,6 +2856,16 @@
       }
     },
     "minimax/minimax-m2.7": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 0,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
       "swe_bench_pro": {
         "attributionType": "vendor-self-reported",
         "key": "swe_bench_pro",
@@ -2232,6 +2898,16 @@
       }
     },
     "minimax/minimax-m3": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 9.1,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
       "swe_bench_pro": {
         "attributionType": "vendor-self-reported",
         "key": "swe_bench_pro",
@@ -2253,14 +2929,70 @@
         "sourceUrl": "https://www.minimax.io/blog/minimax-m3"
       },
       "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 7.58,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "minimax/minimax-m3.1-flash": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 73.7,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+      },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 96.57,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
+      "terminal_bench": {
         "attributionType": "vendor-self-reported",
         "key": "terminal_bench",
         "league": "terminal_bench",
         "metric": "success rate",
         "rawName": "Terminal-Bench",
-        "score": 66,
+        "score": 38.1,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+      }
+    },
+    "minimax/minimax-m4": {
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "success rate",
+        "rawName": "Terminal-Bench",
+        "score": 56.6,
         "sourceHost": "minimax.io",
-        "sourceUrl": "https://www.minimax.io/blog/minimax-m3"
+        "sourceUrl": "https://www.minimax.io/blog/m4"
+      }
+    },
+    "mistral/codestral-22b-v0.1": {
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 1.51,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro"
       }
     },
     "mistral/codestral-latest": {
@@ -2311,6 +3043,28 @@
         "sourceUrl": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B"
       }
     },
+    "mistral/mistral-large-4": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 61.7,
+        "sourceHost": "mistral.ai",
+        "sourceUrl": "https://mistral.ai/news/mistral-large-4/"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 27.88,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
+      }
+    },
     "mistral/mistral-medium-2604": {
       "swe_bench_verified": {
         "attributionType": "vendor-self-reported",
@@ -2335,7 +3089,29 @@
         "sourceUrl": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B"
       }
     },
+    "moonshotai/kimi-k2-instruct": {
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 27.67,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro"
+      }
+    },
     "moonshotai/kimi-k2-thinking": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 0,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
       "swe_bench_verified": {
         "attributionType": "vendor-self-reported",
         "key": "swe_bench_verified",
@@ -2402,6 +3178,16 @@
       }
     },
     "moonshotai/kimi-k2.7-code": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 30.5,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "program_bench": {
         "attributionType": "vendor-self-reported",
         "key": "program_bench",
@@ -2444,6 +3230,16 @@
         "sourceHost": "kimi.com",
         "sourceUrl": "https://www.kimi.com/blog/kimi-k3"
       },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 97.7,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
       "swe_marathon": {
         "attributionType": "vendor-self-reported",
         "key": "swe_marathon",
@@ -2455,14 +3251,36 @@
         "sourceUrl": "https://www.kimi.com/blog/kimi-k3"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "accuracy",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 88.3,
-        "sourceHost": "kimi.com",
-        "sourceUrl": "https://www.kimi.com/blog/kimi-k3"
+        "score": 23.03,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 75.5,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 59.7,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
@@ -2534,9 +3352,41 @@
         "league": "terminal_bench",
         "metric": "accuracy",
         "rawName": "Terminal-Bench",
-        "score": 24.58,
+        "score": 29.7,
         "sourceHost": "huggingface.co",
         "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
+      }
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": null,
+        "rawName": "DeepSWE",
+        "score": 24.65,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+      },
+      "swe_bench_pro": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolved",
+        "rawName": "SWE-Bench Pro",
+        "score": 51.78,
+        "sourceHost": "research.nvidia.com",
+        "sourceUrl": "https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Super-and-Lightning-Technical-Report.pdf"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 0.3,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "openai/gpt-4.1": {
@@ -2702,6 +3552,16 @@
       }
     },
     "openai/gpt-5.4": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 51.8,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "swe_atlas_codebase_qna": {
         "attributionType": "third-party",
         "key": "swe_atlas_codebase_qna",
@@ -2765,14 +3625,14 @@
         "sourceUrl": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "accuracy",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 60,
-        "sourceHost": "openai.com",
-        "sourceUrl": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/"
+        "score": 1.82,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "openai/gpt-5.4-nano": {
@@ -2798,6 +3658,16 @@
       }
     },
     "openai/gpt-5.5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 67,
+        "sourceHost": "deepswe.datacurve.ai",
+        "sourceUrl": "https://deepswe.datacurve.ai/"
+      },
       "swe_atlas_codebase_qna": {
         "attributionType": "third-party",
         "key": "swe_atlas_codebase_qna",
@@ -2871,14 +3741,14 @@
         "sourceUrl": "https://openai.com/index/gpt-5-6/"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 84.7,
-        "sourceHost": "openai.com",
-        "sourceUrl": "https://openai.com/index/gpt-5-6/"
+        "score": 17.58,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "openai/gpt-5.6-sol": {
@@ -2903,14 +3773,14 @@
         "sourceUrl": "https://openai.com/index/gpt-5-6/"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 88.8,
-        "sourceHost": "openai.com",
-        "sourceUrl": "https://openai.com/index/gpt-5-6/"
+        "score": 38.48,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "openai/gpt-5.6-terra": {
@@ -2935,14 +3805,14 @@
         "sourceUrl": "https://openai.com/index/gpt-5-6/"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 87.4,
-        "sourceHost": "openai.com",
-        "sourceUrl": "https://openai.com/index/gpt-5-6/"
+        "score": 21.52,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "openai/gpt-6-astra": {
@@ -2966,15 +3836,25 @@
         "sourceHost": "openai.com",
         "sourceUrl": "https://openai.com/index/gpt-6-astra/"
       },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 96.9,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 57.9,
-        "sourceHost": "openai.com",
-        "sourceUrl": "https://openai.com/index/gpt-6-astra/"
+        "score": 87.42,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=2.1"
       }
     },
     "openai/gpt-6-luna": {
@@ -2987,6 +3867,16 @@
         "score": 66.6,
         "sourceHost": "openai.com",
         "sourceUrl": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 16.36,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "openai/gpt-6-sol": {
@@ -2999,6 +3889,108 @@
         "score": 68.8,
         "sourceHost": "openai.com",
         "sourceUrl": "https://openai.com/index/introducing-gpt-6-sol-and-luna/"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 50.3,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "openai/gpt-6.1-sol": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 71.9,
+        "sourceHost": "openai.com",
+        "sourceUrl": "https://openai.com/index/introducing-gpt-6-1-sol/"
+      },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 96.11,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 60.91,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "openai/gpt-6.1-terra": {
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 53.33,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "openai/gpt-6.2-astra": {
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "success rate",
+        "rawName": "Terminal-Bench",
+        "score": 62.4,
+        "sourceHost": "openai.com",
+        "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+    },
+    "openai/gpt-6.2-sol": {
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "cheating-adjusted accuracy",
+        "rawName": "Terminal-Bench",
+        "score": 61.5,
+        "sourceHost": "deepmind.google",
+        "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+      }
+    },
+    "openai/gpt-6.3-astra": {
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "success rate",
+        "rawName": "Terminal-Bench",
+        "score": 67.3,
+        "sourceHost": "openai.com",
+        "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 0,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
       }
     },
     "openai/o1": {
@@ -3059,6 +4051,18 @@
         "score": 72,
         "sourceHost": "aider.chat",
         "sourceUrl": "https://aider.chat/docs/leaderboards/"
+      }
+    },
+    "poolside/laguna-s-2.1": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 40.4,
+        "sourceHost": "poolside.ai",
+        "sourceUrl": "https://poolside.ai/blog/introducing-laguna-s-2-1"
       }
     },
     "poolside/laguna-xs-2.1": {
@@ -3165,14 +4169,14 @@
         "sourceUrl": "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": null,
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 80.1,
-        "sourceHost": "huggingface.co",
-        "sourceUrl": "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+        "score": 6.36,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "sakana/fugu": {
@@ -3337,6 +4341,62 @@
         "sourceUrl": "https://static.stepfun.com/blog/step-3.7-flash/"
       }
     },
+    "stepfun/step-5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 74.8,
+        "sourceHost": "stepfun.com",
+        "sourceUrl": "https://www.stepfun.com/step-5"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": null,
+        "rawName": "Terminal-Bench",
+        "score": 63.9,
+        "sourceHost": "stepfun.com",
+        "sourceUrl": "https://www.stepfun.com/step-5"
+      }
+    },
+    "stepfun/step-5-preview": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 67.7,
+        "sourceHost": "stepfun.com",
+        "sourceUrl": "https://www.stepfun.com/step-5-preview"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "success rate",
+        "rawName": "Terminal-Bench",
+        "score": 85,
+        "sourceHost": "stepfun.com",
+        "sourceUrl": "https://www.stepfun.com/step-5-preview"
+      }
+    },
+    "subquadratic/subq-savant-1.4": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "avg@4",
+        "rawName": "DeepSWE",
+        "score": 66.4,
+        "sourceHost": "subq.ai",
+        "sourceUrl": "https://subq.ai/introducing-subq-savant"
+      }
+    },
     "tencent/hy3": {
       "claw_eval": {
         "attributionType": "vendor-self-reported",
@@ -3421,6 +4481,148 @@
         "sourceUrl": "https://huggingface.co/tencent/Hy3-preview"
       }
     },
+    "tencent/hy4": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 74.9,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/tencent/Hy4"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 37.88,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "tencent/hy4-flash": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 64.6,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/tencent/Hy4-flash"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 11.82,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "tencent/hy4-preview": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 64.3,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/tencent/Hy4"
+      },
+      "swe_bench_pro": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "resolve rate",
+        "rawName": "SWE-Bench Pro",
+        "score": 65.7,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/tencent/Hy4-preview"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 19.09,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "thinkingmachines/inkling": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 5,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 89.88,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 0,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
+      }
+    },
+    "thinkingmachines/inkling-2-small": {
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 97.66,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 13.03,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "thinkingmachines/inkling-small": {
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 0.91,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
+      }
+    },
     "xai/grok-4.5": {
       "deepswe": {
         "attributionType": "vendor-self-reported",
@@ -3463,14 +4665,14 @@
         "sourceUrl": "https://x.ai/news/grok-4-5"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 83.3,
-        "sourceHost": "x.ai",
-        "sourceUrl": "https://x.ai/news/grok-4-5"
+        "score": 15.68,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0"
       }
     },
     "xai/grok-4.6": {
@@ -3485,14 +4687,14 @@
         "sourceUrl": "https://x.ai/news/grok-4-7"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "score",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 20.3,
-        "sourceHost": "x.ai",
-        "sourceUrl": "https://x.ai/news/grok-4-7"
+        "score": 26.49,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0"
       }
     },
     "xai/grok-4.7": {
@@ -3507,14 +4709,14 @@
         "sourceUrl": "https://x.ai/news/grok-4-7"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "score",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 37.6,
-        "sourceHost": "x.ai",
-        "sourceUrl": "https://x.ai/news/grok-4-7"
+        "score": 38.79,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "xiaomi/mimo-v2.5": {
@@ -3603,14 +4805,14 @@
         "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "score",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 87.6,
-        "sourceHost": "huggingface.co",
-        "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
+        "score": 16.06,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "xiaomi/mimo-v2.6-pro": {
@@ -3625,14 +4827,14 @@
         "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "score",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 89.9,
-        "sourceHost": "huggingface.co",
-        "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
+        "score": 26.97,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
     "zhipuai/glm-4.6": {
@@ -3682,6 +4884,16 @@
       }
     },
     "zhipuai/glm-5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 2.1,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
+      },
       "swe_atlas_codebase_qna": {
         "attributionType": "third-party",
         "key": "swe_atlas_codebase_qna",
@@ -3721,6 +4933,18 @@
         "score": 72.8,
         "sourceHost": "swebench.com",
         "sourceUrl": "https://www.swebench.com/"
+      }
+    },
+    "zhipuai/glm-5.1": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "pass@1",
+        "rawName": "DeepSWE",
+        "score": 18.9,
+        "sourceHost": "mercor.com",
+        "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/"
       }
     },
     "zhipuai/glm-5.2": {
@@ -3785,14 +5009,14 @@
         "sourceUrl": "https://z.ai/blog/glm-5.2"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "success rate",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 82.7,
-        "sourceHost": "z.ai",
-        "sourceUrl": "https://z.ai/blog/glm-5.2"
+        "score": 4.59,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0"
       }
     },
     "zhipuai/glm-5.3": {
@@ -3826,6 +5050,16 @@
         "sourceHost": "huggingface.co",
         "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3"
       },
+      "swe_bench_pro": {
+        "attributionType": "third-party",
+        "key": "swe_bench_pro",
+        "league": "swe_bench_pro",
+        "metric": "pass@1",
+        "rawName": "SWE-Bench Pro",
+        "score": 95.6,
+        "sourceHost": "labs.scale.com",
+        "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
+      },
       "swe_marathon": {
         "attributionType": "vendor-self-reported",
         "key": "swe_marathon",
@@ -3837,14 +5071,14 @@
         "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "pass@1",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 88.2,
-        "sourceHost": "huggingface.co",
-        "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3"
+        "score": 41.82,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0"
       }
     },
     "zhipuai/glm-5.3-flash": {
@@ -3859,16 +5093,28 @@
         "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash"
       },
       "terminal_bench": {
-        "attributionType": "vendor-self-reported",
+        "attributionType": "third-party",
         "key": "terminal_bench",
         "league": "terminal_bench",
-        "metric": "pass@1",
+        "metric": "resolution rate",
         "rawName": "Terminal-Bench",
-        "score": 84.3,
-        "sourceHost": "huggingface.co",
-        "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+        "score": 36.97,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "terminal_bench": {
+        "attributionType": "third-party",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "resolution rate",
+        "rawName": "Terminal-Bench",
+        "score": 44.24,
+        "sourceHost": "tbench.ai",
+        "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     }
   },
-  "generatedAt": "2026-12-17T01:42:01.707Z"
+  "generatedAt": "2026-12-17T13:41:46.728Z"
 }
