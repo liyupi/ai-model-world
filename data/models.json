@@ -1285,7 +1285,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-18T01:41:59.886Z",
+  "generatedAt": "2026-12-18T13:41:46.246Z",
   "models": [
     {
       "benchmarks": {
@@ -5906,8 +5906,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.08,
-        "inputPerMTok": 0.14944748,
-        "outputPerMTok": 0.59
+        "inputPerMTok": 0.15,
+        "outputPerMTok": 0.59778991
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -6712,8 +6712,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.07,
-        "inputPerMTok": 0.15,
-        "outputPerMTok": 0.8
+        "inputPerMTok": 0.160665,
+        "outputPerMTok": 0.85688
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -7521,7 +7521,7 @@
         "totalB": 81.32
       },
       "pricing": {
-        "cachedInputPerMTok": 0.059375,
+        "cachedInputPerMTok": 0.07,
         "inputPerMTok": 0.1,
         "outputPerMTok": 1.1
       },
@@ -7825,8 +7825,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.11,
-        "inputPerMTok": 0.2,
-        "outputPerMTok": 0.88
+        "inputPerMTok": 0.21,
+        "outputPerMTok": 1.5
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -9590,7 +9590,7 @@
         "totalB": 9.65
       },
       "pricing": {
-        "cachedInputPerMTok": 0.038,
+        "cachedInputPerMTok": 0.05,
         "inputPerMTok": 0.1,
         "outputPerMTok": 0.15
       },
@@ -10976,7 +10976,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -11055,7 +11055,7 @@
         "totalB": 27.78
       },
       "pricing": {
-        "cachedInputPerMTok": null,
+        "cachedInputPerMTok": 0.1,
         "inputPerMTok": 0.6,
         "outputPerMTok": 3.6
       },
@@ -11076,6 +11076,7 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "openrouter",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -37431,8 +37432,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.13,
-        "inputPerMTok": 0.273,
-        "outputPerMTok": 0.41
+        "inputPerMTok": 0.28,
+        "outputPerMTok": 0.42
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -39195,8 +39196,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.028,
-        "inputPerMTok": 0.2,
-        "outputPerMTok": 0.399
+        "inputPerMTok": 0.22,
+        "outputPerMTok": 0.399625
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41231,8 +41232,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.006,
-        "inputPerMTok": 0.28,
-        "outputPerMTok": 1.08
+        "inputPerMTok": 0.2907,
+        "outputPerMTok": 1.1
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41727,7 +41728,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.24,
-        "outputPerMTok": 0.698
+        "outputPerMTok": 0.96
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41979,6 +41980,76 @@
       ],
       "slug": "deepseek-deepseek-v4-1-flash-1214",
       "trainingComputeFlop": 4.32e+24,
+      "vendorId": "deepseek"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-18T13:41:46.246Z",
+      "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Deepseek V4.1 Flash 1214 Fast",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 2,
+        "sizeTierBasis": "price+naming",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.01,
+        "inputPerMTok": 0.5,
+        "outputPerMTok": 2
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "contextWindow": "vercel-gateway",
+        "maxOutput": "vercel-gateway",
+        "modalities": "vercel-gateway",
+        "name": "derived",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "vercel-gateway",
+        "pricing.inputPerMTok": "vercel-gateway",
+        "pricing.outputPerMTok": "vercel-gateway",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-14",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "deepseek-deepseek-v4-1-flash-1214-fast",
+      "trainingComputeFlop": null,
       "vendorId": "deepseek"
     },
     {
@@ -53821,9 +53892,9 @@
         "totalB": 4.3
       },
       "pricing": {
-        "cachedInputPerMTok": 0.02,
+        "cachedInputPerMTok": 0.04232,
         "inputPerMTok": 0.05,
-        "outputPerMTok": 0.09
+        "outputPerMTok": 0.1
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -54160,9 +54231,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03825,
-        "inputPerMTok": 0.0765,
-        "outputPerMTok": 0.2295
+        "cachedInputPerMTok": 0.009225,
+        "inputPerMTok": 0.032878,
+        "outputPerMTok": 0.120553
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -54291,7 +54362,7 @@
         "webdev_arena_elo": 1364.13
       },
       "capabilities": {
-        "promptCaching": false,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -54353,9 +54424,9 @@
         "totalB": 31.27
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": 0.2,
-        "outputPerMTok": 0.4
+        "cachedInputPerMTok": 0.1,
+        "inputPerMTok": 0.1,
+        "outputPerMTok": 0.34
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -54374,6 +54445,7 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "openrouter",
         "pricing.inputPerMTok": "openrouter",
         "pricing.outputPerMTok": "openrouter",
         "releaseDate": "models.dev",
@@ -58339,6 +58411,73 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 262144,
+      "firstSeenAt": "2026-12-18T13:41:46.246Z",
+      "id": "literal-labs/whittle-9b",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 81920,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Whittle 9B",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "totalB": 9
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "derived",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-01",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "literal-labs-whittle-9b",
+      "trainingComputeFlop": null,
+      "vendorId": "literal-labs"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": false,
         "reasoning": false,
         "structuredOutput": null,
@@ -59365,7 +59504,7 @@
         "totalB": 8.03
       },
       "pricing": {
-        "cachedInputPerMTok": 0.02448,
+        "cachedInputPerMTok": 0.025,
         "inputPerMTok": 0.02,
         "outputPerMTok": 0.05
       },
@@ -60301,8 +60440,8 @@
         "totalB": 70.55
       },
       "pricing": {
-        "cachedInputPerMTok": 0.13,
-        "inputPerMTok": 0.5466,
+        "cachedInputPerMTok": 0.2733,
+        "inputPerMTok": 0.59,
         "outputPerMTok": 0.71
       },
       "provenance": {
@@ -68863,8 +69002,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.32112,
-        "outputPerMTok": 0.42816
+        "inputPerMTok": 0.37,
+        "outputPerMTok": 0.5
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -79580,8 +79719,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.025,
-        "inputPerMTok": 0.075,
-        "outputPerMTok": 0.4
+        "inputPerMTok": 0.0944,
+        "outputPerMTok": 0.4667
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -80131,8 +80270,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.01,
-        "inputPerMTok": 0.03,
-        "outputPerMTok": 0.15
+        "inputPerMTok": 0.05,
+        "outputPerMTok": 0.16
       },
       "provenance": {
         "benchmarks.swe_bench_vendor": "models.dev",
@@ -99834,7 +99973,7 @@
         "totalB": 114.66
       },
       "pricing": {
-        "cachedInputPerMTok": 0.05,
+        "cachedInputPerMTok": 0.066,
         "inputPerMTok": 0.15,
         "outputPerMTok": 0.6
       },
@@ -100098,7 +100237,7 @@
         "totalB": 19.11
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0275,
+        "cachedInputPerMTok": 0.03,
         "inputPerMTok": 0.05,
         "outputPerMTok": 0.2
       },
@@ -107297,7 +107436,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.027,
         "inputPerMTok": 0.107,
-        "outputPerMTok": 0.637
+        "outputPerMTok": 0.636
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -107370,7 +107509,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.038,
         "inputPerMTok": 0.153,
-        "outputPerMTok": 1.592
+        "outputPerMTok": 1.591
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -109016,6 +109155,74 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": null,
+        "reasoning": false,
+        "structuredOutput": null,
+        "toolCall": false
+      },
+      "coding": [],
+      "contextWindow": 131072,
+      "firstSeenAt": "2026-12-18T13:41:46.246Z",
+      "id": "tether/visionpsy2-850m",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 131072,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "VisionPsy2-850M",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 0.85
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-03",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "tether-visionpsy2-850m",
+      "trainingComputeFlop": null,
+      "vendorId": "tether"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": true,
         "reasoning": false,
         "structuredOutput": null,
@@ -109323,9 +109530,9 @@
         "totalB": 952.38
       },
       "pricing": {
-        "cachedInputPerMTok": 0.17986,
-        "inputPerMTok": 1.058,
-        "outputPerMTok": 4.2849
+        "cachedInputPerMTok": 0.17,
+        "inputPerMTok": 1,
+        "outputPerMTok": 4.05
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -121741,42 +121948,42 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "fetchedAt": "2026-12-18T13:41:46.246Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-18T01:41:59.886Z",
-      "note": "ZIP 94 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 82 个；训练算力 359 行；去重后 445 个模型实体；合规拦截 1 个文件",
+      "fetchedAt": "2026-12-18T13:41:46.246Z",
+      "note": "ZIP 94 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 82 个；训练算力 359 行；去重后 446 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-18T01:41:59.886Z",
-      "note": "请求 372 个开源模型，成功 371，失败 1",
+      "fetchedAt": "2026-12-18T13:41:46.246Z",
+      "note": "请求 374 个开源模型，成功 373，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-18T01:41:59.886Z",
-      "note": "7606 条（对话类 5206 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-18T13:41:46.246Z",
+      "note": "7613 条（对话类 5212 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "fetchedAt": "2026-12-18T13:41:46.246Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "fetchedAt": "2026-12-18T13:41:46.246Z",
       "note": "7/7 个分榜，共 367 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-18T01:41:59.886Z",
-      "note": "models.json 706 条；api.json 330 provider / 10230 条；benchmarks[] 1735 条，已拦截 AA 血缘 195 条，非编程口径跳过 897 条",
+      "fetchedAt": "2026-12-18T13:41:46.246Z",
+      "note": "models.json 708 条；api.json 330 provider / 10243 条；benchmarks[] 1735 条，已拦截 AA 血缘 195 条，非编程口径跳过 897 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "fetchedAt": "2026-12-18T13:41:46.246Z",
       "note": "472 条；已剔除 artificial_analysis 233 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -121786,8 +121993,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-18T01:41:59.886Z",
-      "note": "547 条（language 326 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-18T13:41:46.246Z",
+      "note": "549 条（language 327 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -122171,6 +122378,16 @@
       "motif": "droplet",
       "name": "Architect Inference",
       "nameZh": "Liquid AI"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": null,
+      "id": "literal-labs",
+      "motif": "wanderer",
+      "name": "Literal Labs",
+      "nameZh": "Literal Labs"
     },
     {
       "accentColor": "#7c8da6",
@@ -122651,6 +122868,16 @@
       "motif": "penguin",
       "name": "Tencent",
       "nameZh": "腾讯混元"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": null,
+      "id": "tether",
+      "motif": "wanderer",
+      "name": "Tether",
+      "nameZh": "Tether"
     },
     {
       "accentColor": "#7c8da6",
