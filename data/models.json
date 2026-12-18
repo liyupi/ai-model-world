@@ -39,7 +39,7 @@
     {
       "id": "ale_bench",
       "inEci": false,
-      "models": 172,
+      "models": 173,
       "randomBaseline": null,
       "releaseDate": "2025-06-10",
       "scoreCeiling": null,
@@ -63,7 +63,7 @@
     {
       "id": "apex_agents",
       "inEci": true,
-      "models": 82,
+      "models": 84,
       "randomBaseline": 0,
       "releaseDate": "2026-01-21",
       "scoreCeiling": 100,
@@ -75,7 +75,7 @@
     {
       "id": "arc_agi",
       "inEci": true,
-      "models": 130,
+      "models": 131,
       "randomBaseline": 0,
       "releaseDate": "2019-11-05",
       "scoreCeiling": 100,
@@ -87,7 +87,7 @@
     {
       "id": "arc_agi_2",
       "inEci": true,
-      "models": 131,
+      "models": 132,
       "randomBaseline": 0,
       "releaseDate": "2025-03-24",
       "scoreCeiling": 100,
@@ -327,7 +327,7 @@
     {
       "id": "critpt_v2",
       "inEci": true,
-      "models": 76,
+      "models": 77,
       "randomBaseline": 0,
       "releaseDate": "2026-10-22",
       "scoreCeiling": 100,
@@ -891,7 +891,7 @@
     {
       "id": "posttrainbench",
       "inEci": true,
-      "models": 25,
+      "models": 26,
       "randomBaseline": 0,
       "releaseDate": "2026-03-11",
       "scoreCeiling": 100,
@@ -915,7 +915,7 @@
     {
       "id": "proofbench",
       "inEci": true,
-      "models": 101,
+      "models": 102,
       "randomBaseline": 0,
       "releaseDate": "2026-01-30",
       "scoreCeiling": 100,
@@ -927,7 +927,7 @@
     {
       "id": "rli",
       "inEci": true,
-      "models": 28,
+      "models": 30,
       "randomBaseline": 0,
       "releaseDate": "2025-10-29",
       "scoreCeiling": 100,
@@ -951,7 +951,7 @@
     {
       "id": "simplebench",
       "inEci": true,
-      "models": 131,
+      "models": 132,
       "randomBaseline": 16.67,
       "releaseDate": "2024-10-31",
       "scoreCeiling": 100,
@@ -987,7 +987,7 @@
     {
       "id": "spireclimb",
       "inEci": true,
-      "models": 17,
+      "models": 18,
       "randomBaseline": 0,
       "releaseDate": "2026-10-14",
       "scoreCeiling": 100,
@@ -1011,7 +1011,7 @@
     {
       "id": "spireclimb_sts2_a10",
       "inEci": false,
-      "models": 17,
+      "models": 18,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1285,7 +1285,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-17T13:41:46.728Z",
+  "generatedAt": "2026-12-18T01:41:59.886Z",
   "models": [
     {
       "benchmarks": {
@@ -9590,7 +9590,7 @@
         "totalB": 9.65
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03825,
+        "cachedInputPerMTok": 0.038,
         "inputPerMTok": 0.1,
         "outputPerMTok": 0.15
       },
@@ -13045,7 +13045,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.05,
-        "inputPerMTok": 0.33,
+        "inputPerMTok": 0.35,
         "outputPerMTok": 2.4
       },
       "provenance": {
@@ -13473,7 +13473,7 @@
         "totalB": 180
       },
       "pricing": {
-        "cachedInputPerMTok": 0.05,
+        "cachedInputPerMTok": 0.03,
         "inputPerMTok": 0.15,
         "outputPerMTok": 0.5
       },
@@ -15553,6 +15553,14 @@
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [
+        {
+          "attribution": "third-party",
+          "league": "apex_agents",
+          "score": 57.2,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "terminal_bench",
@@ -18064,7 +18072,7 @@
         {
           "attribution": "third-party",
           "league": "rli",
-          "score": 16.1,
+          "score": 15.83,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -34199,8 +34207,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.007,
-        "inputPerMTok": 0.2574,
-        "outputPerMTok": 1.0287
+        "inputPerMTok": 0.29,
+        "outputPerMTok": 0.89
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -39186,7 +39194,7 @@
         "totalB": 296.35
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0223,
+        "cachedInputPerMTok": 0.028,
         "inputPerMTok": 0.2,
         "outputPerMTok": 0.399
       },
@@ -40474,7 +40482,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.044,
         "inputPerMTok": 1.32,
-        "outputPerMTok": 3.8
+        "outputPerMTok": 3.96
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -40853,7 +40861,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.2,
-        "outputPerMTok": 0.74
+        "outputPerMTok": 0.8
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41224,7 +41232,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.28,
-        "outputPerMTok": 1.1
+        "outputPerMTok": 1.08
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -48102,7 +48110,7 @@
     {
       "benchmarks": {
         "aime": 95.6,
-        "arc_agi_2": 77.1,
+        "arc_agi_2": 77.08,
         "eci": 156.02,
         "fiction_live": null,
         "gpqa_diamond": 94.44,
@@ -48336,7 +48344,7 @@
         {
           "attribution": "third-party",
           "league": "arc_agi_2",
-          "score": 77.1,
+          "score": 77.08,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
@@ -51995,6 +52003,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "rli",
+          "score": 15,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "simplebench",
           "score": 91.7,
           "source": "epoch.ai",
@@ -52338,6 +52354,14 @@
           "attribution": "third-party",
           "league": "posttrainbench",
           "score": 40.61,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "rli",
+          "score": 23.33,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -54136,9 +54160,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.045,
-        "inputPerMTok": 0.09,
-        "outputPerMTok": 0.27
+        "cachedInputPerMTok": 0.03825,
+        "inputPerMTok": 0.0765,
+        "outputPerMTok": 0.2295
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -61613,6 +61637,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 68,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "eci",
           "score": 160.25,
           "source": "epoch.ai",
@@ -62434,11 +62466,12 @@
         "pricing.outputPerMTok": "litellm",
         "releaseDate": "openrouter",
         "releaseDatePrecision": "openrouter",
+        "retiredAt": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-08-21",
       "releaseDatePrecision": "day",
-      "retiredAt": null,
+      "retiredAt": "2026-12-18",
       "scores": [],
       "slug": "meta-muse-spark-1-2-contributor",
       "trainingComputeFlop": null,
@@ -62877,11 +62910,12 @@
         "pricing.outputPerMTok": "litellm",
         "releaseDate": "openrouter",
         "releaseDatePrecision": "openrouter",
+        "retiredAt": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-09-02",
       "releaseDatePrecision": "day",
-      "retiredAt": null,
+      "retiredAt": "2026-12-18",
       "scores": [],
       "slug": "meta-muse-spark-1-3-contributor",
       "trainingComputeFlop": null,
@@ -69505,6 +69539,150 @@
     },
     {
       "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-18T01:41:59.886Z",
+      "id": "mistral/mistral-5-flash",
+      "knowledgeCutoff": null,
+      "license": "LicenseRef-Mistral",
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Flash",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.025,
+        "inputPerMTok": 0.21,
+        "outputPerMTok": 0.6
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "trainingComputeFlop": "epoch.ai",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-17",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "mistral-mistral-5-flash",
+      "trainingComputeFlop": 4.34e+24,
+      "vendorId": "mistral"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-18T01:41:59.886Z",
+      "id": "mistral/mistral-5-nano",
+      "knowledgeCutoff": null,
+      "license": "LicenseRef-Mistral",
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Nano",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.0125,
+        "inputPerMTok": 0.105,
+        "outputPerMTok": 0.3
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "trainingComputeFlop": "epoch.ai",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-17",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "mistral-mistral-5-nano",
+      "trainingComputeFlop": 8.44e+23,
+      "vendorId": "mistral"
+    },
+    {
+      "benchmarks": {
         "aime": 0.28,
         "arc_agi_2": null,
         "eci": 103.29,
@@ -75405,7 +75583,7 @@
         {
           "attribution": "third-party",
           "league": "weirdml",
-          "score": 39.36,
+          "score": 36.68,
           "source": "epoch.ai",
           "sourceUrl": "https://htihle.github.io/weirdml.html",
           "unit": "pct"
@@ -78618,7 +78796,7 @@
         "toolCall": false
       },
       "coding": [],
-      "contextWindow": 128000,
+      "contextWindow": 8192,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
       "knowledgeCutoff": null,
@@ -79828,7 +80006,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": null,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": false
@@ -79857,11 +80035,12 @@
         "totalB": 4.3
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": null,
-        "outputPerMTok": null
+        "cachedInputPerMTok": 0.025,
+        "inputPerMTok": 0.05,
+        "outputPerMTok": 0.15
       },
       "provenance": {
+        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -79870,6 +80049,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -98539,7 +98721,7 @@
     {
       "benchmarks": {
         "aime": 100,
-        "arc_agi_2": null,
+        "arc_agi_2": 95.83,
         "eci": 175.08,
         "fiction_live": null,
         "gpqa_diamond": 96.53,
@@ -98570,6 +98752,14 @@
           "source": "epoch.ai",
           "sourceUrl": "https://cursor.com/cursorbench",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 3372.47,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
         }
       ],
       "contextWindow": 1050000,
@@ -98605,6 +98795,7 @@
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
+        "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
@@ -98640,10 +98831,34 @@
         },
         {
           "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 3372.47,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
           "league": "apex_agents",
           "score": 79.9,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi",
+          "score": 98.5,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi_2",
+          "score": 95.83,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -98744,6 +98959,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "simplebench",
+          "score": 86.6,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "simpleqa_verified",
           "score": 76.4,
           "source": "epoch.ai",
@@ -98752,8 +98975,24 @@
         },
         {
           "attribution": "third-party",
+          "league": "spireclimb",
+          "score": 66.17,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "spireclimb_sts1_a20_heart",
           "score": 68.33,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "spireclimb_sts2_a10",
+          "score": 64,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -103674,9 +103913,9 @@
         "totalB": 27.78
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0375,
-        "inputPerMTok": 0.15,
-        "outputPerMTok": 1.875
+        "cachedInputPerMTok": 0.05,
+        "inputPerMTok": 0.2,
+        "outputPerMTok": 2.5
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -105845,6 +106084,79 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-18T01:41:59.886Z",
+      "id": "sensenova/sensenova-6.9-flash",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 393216,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "SenseNova 6.9 Flash",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "price+naming",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.015,
+        "inputPerMTok": 0.15,
+        "outputPerMTok": 0.6
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-14",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "sensenova-sensenova-6-9-flash",
+      "trainingComputeFlop": null,
+      "vendorId": "sensenova"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": null,
         "reasoning": null,
         "structuredOutput": null,
@@ -107127,8 +107439,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.46,
-        "outputPerMTok": 2.42
+        "inputPerMTok": 1.08,
+        "outputPerMTok": 3.68
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -109428,6 +109740,14 @@
           "score": 86.93,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "proofbench",
+          "score": 18,
+          "source": "epoch.ai",
+          "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
           "unit": "pct"
         },
         {
@@ -121141,6 +121461,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "apex_agents",
+          "score": 62,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "chess_puzzles",
           "score": 39,
           "source": "epoch.ai",
@@ -121199,6 +121527,14 @@
           "attribution": "third-party",
           "league": "mystery_game_puzzles",
           "score": 43,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "posttrainbench",
+          "score": 32.07,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -121405,43 +121741,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-17T13:41:46.728Z",
+      "fetchedAt": "2026-12-18T01:41:59.886Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-17T13:41:46.728Z",
-      "note": "ZIP 94 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 82 个；训练算力 351 行；去重后 445 个模型实体；合规拦截 1 个文件",
+      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "note": "ZIP 94 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 82 个；训练算力 359 行；去重后 445 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-17T13:41:46.728Z",
-      "note": "请求 370 个开源模型，成功 369，失败 1",
+      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "note": "请求 372 个开源模型，成功 371，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-17T13:41:46.728Z",
-      "note": "7586 条（对话类 5191 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "note": "7606 条（对话类 5206 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-17T13:41:46.728Z",
+      "fetchedAt": "2026-12-18T01:41:59.886Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-17T13:41:46.728Z",
+      "fetchedAt": "2026-12-18T01:41:59.886Z",
       "note": "7/7 个分榜，共 367 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-17T13:41:46.728Z",
-      "note": "models.json 703 条；api.json 330 provider / 10180 条；benchmarks[] 1735 条，已拦截 AA 血缘 195 条，非编程口径跳过 897 条",
+      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "note": "models.json 706 条；api.json 330 provider / 10230 条；benchmarks[] 1735 条，已拦截 AA 血缘 195 条，非编程口径跳过 897 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-17T13:41:46.728Z",
-      "note": "472 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "note": "472 条；已剔除 artificial_analysis 233 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -121450,8 +121786,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-17T13:41:46.728Z",
-      "note": "546 条（language 324 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-18T01:41:59.886Z",
+      "note": "547 条（language 326 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -122245,6 +122581,16 @@
       "motif": "dune",
       "name": "Sdaia",
       "nameZh": "SDAIA"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": "https://platform.sensenova.cn",
+      "id": "sensenova",
+      "motif": "wanderer",
+      "name": "SenseNova (China)",
+      "nameZh": "SenseNova (China)"
     },
     {
       "accentColor": "#7c8da6",
