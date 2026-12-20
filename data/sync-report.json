@@ -2004,7 +2004,7 @@
     },
     "liveModels": 797
   },
-  "generatedAt": "2026-12-20T08:04:34.173Z",
+  "generatedAt": "2026-12-20T13:43:52.773Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 160,
@@ -2122,7 +2122,7 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 722 条；api.json 330 provider / 10360 条；benchmarks[] 1764 条，已拦截 AA 血缘 199 条，非编程口径跳过 916 条",
+      "note": "models.json 722 条；api.json 330 provider / 10371 条；benchmarks[] 1764 条，已拦截 AA 血缘 199 条，非编程口径跳过 916 条",
       "ok": true
     },
     "openrouter": {
