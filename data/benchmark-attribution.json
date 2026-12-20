@@ -1,6 +1,50 @@
 {
   "_note": "厂商/榜单自报成绩的归属明细，供前端生成精确的悬停文案。attributionType=vendor-self-reported 用「厂商自报，未经第三方复核」，attributionType=third-party 用「第三方榜单（来源：xxx），未经 Epoch 复核」。注意 swe_bench_pro 混着两类来源，且实测有 18 分的系统性落差（Scale AI 官方榜中位数 41.0，厂商系统卡自评中位数 59.0），直接套用为 swe_bench_verified 校准的档位阈值会系统性低估被 Scale 测过的模型。data/models.json 里 provenance[\"benchmarks.<key>\"] === \"models.dev\" 已足够判断该不该发光，这份文件只在需要精确署名或按来源分档时才用得上。",
   "attribution": {
+    "abacusai/smaug-flash": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "resolve rate",
+        "rawName": "DeepSWE",
+        "score": 56.6,
+        "sourceHost": "abacus.ai",
+        "sourceUrl": "https://abacus.ai/smaug"
+      },
+      "nl2repo": {
+        "attributionType": "vendor-self-reported",
+        "key": "nl2repo",
+        "league": "nl2repo",
+        "metric": "resolve rate",
+        "rawName": "NL2Repo",
+        "score": 73.3,
+        "sourceHost": "abacus.ai",
+        "sourceUrl": "https://abacus.ai/smaug"
+      }
+    },
+    "affine/affine-i-9b": {
+      "swe_bench_verified": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_bench_verified",
+        "league": "swe_bench_vendor",
+        "metric": "%",
+        "rawName": "SWE-bench Verified",
+        "score": 70.1,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/affine-sn120/Affine-I-9B"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "%",
+        "rawName": "Terminal-Bench",
+        "score": 60.2,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/affine-sn120/Affine-I-9B"
+      }
+    },
     "alibaba/qwen-max": {
       "aider_polyglot": {
         "attributionType": "third-party",
@@ -2457,6 +2501,28 @@
         "score": 54,
         "sourceHost": "dev.meta.ai",
         "sourceUrl": "https://dev.meta.ai/models/muse-ember"
+      }
+    },
+    "meta/muse-glimmer-1.5": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": null,
+        "rawName": "DeepSWE",
+        "score": 74.1,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": null,
+        "rawName": "Terminal-Bench",
+        "score": 34.9,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
       }
     },
     "meta/muse-glimmer-30b": {
@@ -5116,5 +5182,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-18T13:41:46.246Z"
+  "generatedAt": "2026-12-20T04:47:41.603Z"
 }
