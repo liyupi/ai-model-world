@@ -234,6 +234,12 @@ export function stripServiceTierSuffix(modelSlug: string): string | null {
   return null;
 }
 
+export function modelMergeKey(vendorId: string, idOrSlug: string): string {
+  const slash = idOrSlug.indexOf('/');
+  const slug = slash >= 0 ? idOrSlug.slice(slash + 1) : idOrSlug;
+  return `${vendorId}|${alnum(slug)}`;
+}
+
 export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
   const {
     runIso,
@@ -251,6 +257,13 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
   } = input;
 
   const prevModels = new Map((previous?.models ?? []).map((m) => [m.id, m]));
+  const prevByMergeKey = new Map<string, ModelRecord[]>();
+  for (const prev of previous?.models ?? []) {
+    const key = modelMergeKey(prev.vendorId, prev.id);
+    const list = prevByMergeKey.get(key) ?? [];
+    list.push(prev);
+    prevByMergeKey.set(key, list);
+  }
 
   // ── 1. 组装模型全集 ────────────────────────────────────────────────
   // 各源的分隔符习惯不同：models.dev 写 `seed-1-6-flash`、OpenRouter 写 `seed-1.6-flash`、
@@ -259,7 +272,7 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
   // 再宽一点（比如连 -instruct / -2507 后缀一起剥）就会把 models.dev 里本就并列的两个模型合成一个。
   const candidates = new Map<string, Candidate>();
   const keyToId = new Map<string, string>();
-  const mergeKey = (vendorId: string, modelSlug: string) => `${vendorId}|${alnum(modelSlug)}`;
+  const mergeKey = (vendorId: string, modelSlug: string) => modelMergeKey(vendorId, modelSlug);
 
   const ensure = (id: string, vendorId: string, modelSlug: string): Candidate => {
     const key = mergeKey(vendorId, modelSlug);
@@ -869,8 +882,23 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
 
     // 能走到这里说明模型至少还在一个上游列表里，所以一定是存活的。
     // 真正的退役判定在下面的「上一轮有、这一轮全没有」循环里。
-    const prev = prevModels.get(c.id);
-    if (prev?.retiredAt) resurrected += 1;
+    // 查找历史记录时同时按字面 id 与 mergeKey 匹配：如果模型曾以 OpenRouter 的点号写法
+    // （anthropic/claude-mythos-5.2）先进快照，后来被 models.dev 以连字符写法
+    // （anthropic/claude-mythos-5-2）收录，它仍是同一个实体，不能丢掉 firstSeenAt。
+    // 若旧快照曾残留假退役分身（同键一条存活、一条误退役），只在全为退役态时才计 resurrected。
+    const prevExact = prevModels.get(c.id);
+    const prevGroup = prevByMergeKey.get(mergeKey(c.vendorId, c.modelSlug)) ?? [];
+    const prevMatches = prevExact
+      ? [prevExact, ...prevGroup.filter((p) => p.id !== prevExact.id)]
+      : prevGroup;
+    if (prevMatches.length > 0 && prevMatches.every((p) => p.retiredAt !== null)) {
+      resurrected += 1;
+    }
+    const firstSeenAt =
+      prevMatches
+        .map((p) => p.firstSeenAt)
+        .filter((t): t is string => Boolean(t))
+        .sort()[0] ?? runIso;
 
     const name = md?.name?.trim() || displayNameFromSlug(c.modelSlug);
     provenance.name = md ? 'models.dev' : 'derived';
@@ -915,14 +943,29 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
       scores,
       trainingComputeFlop,
       provenance,
-      firstSeenAt: prev?.firstSeenAt ?? runIso,
+      firstSeenAt,
     });
   }
 
-  // 上一轮存在、这一轮上游全都没有的模型：保留在快照里并标记退役（角色转幽灵态）
+  // 上一轮存在、这一轮上游全都没有的模型：保留在快照里并标记退役（角色转幽灵态）。
+  // 判断「还在不在」必须同时看字面 id 与 mergeKey：
+  // 跨源规范 id 迁移（例如 OpenRouter 的 anthropic/claude-mythos-5.2 被 models.dev 的
+  // anthropic/claude-mythos-5-2 接管）不是退役；只按 prev.id 查会凭空造出一个退役幽灵分身，
+  // 而且两者的 toSlug() 相同，会直接撞死在 validateSnapshot 的 slug 唯一性校验上。
   let retiredThisRun = 0;
-  for (const prev of prevModels.values()) {
-    if (candidates.has(prev.id)) continue;
+  const seenRetiredKeys = new Set<string>();
+  const migratedAliases: string[] = [];
+  for (const prev of [...prevModels.values()].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))) {
+    const prevKey = modelMergeKey(prev.vendorId, prev.id);
+    const activeId = keyToId.get(prevKey);
+    if (candidates.has(prev.id) || activeId) {
+      if (activeId && activeId !== prev.id) {
+        migratedAliases.push(`${prev.id} → ${activeId}`);
+      }
+      continue;
+    }
+    if (seenRetiredKeys.has(prevKey)) continue;
+    seenRetiredKeys.add(prevKey);
     retiredThisRun += 1;
     models.push({
       ...prev,
@@ -937,6 +980,9 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
       retiredAt: prev.retiredAt ?? runDate,
       provenance: { ...prev.provenance, retiredAt: 'derived' },
     });
+  }
+  if (migratedAliases.length > 0) {
+    log.info(`已合并跨源改名的历史条目（${migratedAliases.length}）：${migratedAliases.join(' · ')}`);
   }
 
   models.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
@@ -979,7 +1025,7 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
         sourceFile: isArena
           ? 'huggingface.co/datasets/lmarena-ai/leaderboard-dataset'
           : isLiveBench
-            ? 'livebench.ai/table_<release>.csv'
+            ? 'livebench.ai/v1/table_<release>.csv'
             : 'models.dev/models.json#benchmarks[]',
         scoreColumn: isArena ? 'rating' : isLiveBench ? 'categories 分组均值' : 'score',
         unit,

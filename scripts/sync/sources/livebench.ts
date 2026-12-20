@@ -232,7 +232,7 @@ export async function fetchLiveBench(fetchedAt: string): Promise<LiveBenchResult
           score,
           release: p.release,
           upstreamModel: model,
-          sourceUrl: `https://livebench.ai/#/?release=${p.release}`,
+          sourceUrl: `https://livebench.ai/#/release/${p.release}`,
         });
         byModel.set(slug, list);
         counts[league] = (counts[league] ?? 0) + 1;

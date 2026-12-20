@@ -18,7 +18,7 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: 内容没变也送审
+        description: 强制送审（忽略内容无变化或上一版被驳回状态）
         type: boolean
         default: false
 
@@ -33,7 +33,7 @@ concurrency:
 env:
   TOY_ID: '34090174887936'
   # 固定版本，升级 CLI 时改这里（最新版本号：https://boss.hdslb.com/toy-cli/toy/latest/VERSION）
-  TOY_CLI_VERSION: v0.6.1
+  TOY_CLI_VERSION: v0.9.0
   TOY_NO_UPDATE_CHECK: '1'
 
 jobs:
@@ -56,6 +56,7 @@ jobs:
           curl -fsSL -o "$RUNNER_TEMP/toy" "https://boss.hdslb.com/toy-cli/toy/releases/${TOY_CLI_VERSION}/toy_linux_amd64"
           chmod +x "$RUNNER_TEMP/toy"
           echo "TOY_BIN=$RUNNER_TEMP/toy" >> "$GITHUB_ENV"
+          echo "TOY_FAILURE_FILE=$RUNNER_TEMP/toy-failure.txt" >> "$GITHUB_ENV"
           "$RUNNER_TEMP/toy" version
 
       - name: 判断要不要送审
@@ -82,21 +83,30 @@ jobs:
         if: steps.decide.outputs.publish == 'true'
         env:
           TOY_CLI_SESSION_TOKEN: ${{ secrets.TOY_CLI_SESSION_TOKEN }}
-        run: '"$TOY_BIN" update "$TOY_ID" .toy-pkg --yes'
+          PREV_VERSION_ID: ${{ steps.decide.outputs.prev_version_id }}
+          WAS_TRANSIENT_RETRY: ${{ steps.decide.outputs.transient_retry }}
+        run: npx tsx scripts/toy/submit.ts
 
       - name: 失败时开 issue
         if: failure()
         uses: actions/github-script@v7
         with:
           script: |
+            const fs = require('fs');
             const title = 'B 站 Toy 自动发布失败';
             const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            let reason = '';
+            try {
+              const file = process.env.TOY_FAILURE_FILE;
+              if (file && fs.existsSync(file)) reason = fs.readFileSync(file, 'utf8').trim();
+            } catch {}
             const body = [
               `### ${new Date().toISOString()}`,
               '',
               `运行链接：${runUrl}`,
               '',
-              '常见原因：上一版被驳回（先人工处理再手动发布一次）、登录凭据过期（本机 `toy login` 后更新 Secret，命令见工作流文件顶部）、自检没过。',
+              ...(reason ? [`**失败原因**：${reason}`, ''] : []),
+              '常见原因：上一版被驳回（先人工处理再勾选 `force` 手动触发工作流）、登录凭据过期（本机 `toy login` 后更新 Secret，命令见工作流文件顶部）、自检没过。',
             ].join('\n');
             const { data: issues } = await github.rest.issues.listForRepo({
               owner: context.repo.owner,

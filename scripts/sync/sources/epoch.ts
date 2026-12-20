@@ -198,22 +198,16 @@ const CODING_BENCHMARKS: EpochCodingSpec[] = [
     note: 'Main score 是 0–1 小数（0.08–0.535），乘 100 后落在 8–53.5，与 models.dev 侧的自报值（13.4–53.4）同量纲，可以并进同一个赛制。Aggregation 全文件为 Mean@5。',
   },
   {
-    // FrontierSWE 的 Dominance 是**池内相对胜率**，不是解题率：
-    // 它等于「在当前候选池里能赢过多少比例的其他模型」，池子一变分数就变。
-    // 实测 glm-5.2 在 Epoch 这边是 0.67，在厂商自报里是 74.4——同一个模型、
-    // 同一个指标名、不同的池子，所以这两个数本来就对不上。
-    //
-    // 量纲仍标 pct 而不是 index，两个理由：
-    //   1. 乘 100 之后落在 20–88，与 models.dev 侧的自报值（73.5–81.2）同一个标度，
-    //      同一个赛制里必须只有一种量纲，否则前端的分位池会混着两种标度。
-    //   2. 「赢过多少比例的对手」终究是一个比例，写成百分数不算撒谎。
-    // 但它**不是**「解决了百分之多少的任务」，这一点写进 docs/DATA.md 备注了。
+    // FrontierSWE 早期在 Epoch 的列名是 Dominance（池内相对胜率），2026-12 起上游改成了
+    // Score（0–1 小数，实测 0.041–0.699，benchmark_metadata.csv 同步更新为 score_column=Score, scale=1.0）。
+    // 优先取 Score、保留 Dominance 兜底；乘 100 后与 models.dev 侧新自报值（如 Claude Fable 5.2 的 69.9）对齐。
+    // 前端分位池按「赛制 + 测量方」隔离，Epoch 第三方实测不会与历史厂商自报混算。
     league: 'frontier_swe',
     filePatterns: [/^frontierswe(_external)?\.csv$/i],
-    scoreColumns: ['Dominance'],
+    scoreColumns: ['Score', 'Dominance'],
     scale: 'fraction',
     unit: 'pct',
-    note: 'Dominance 是池内相对胜率（0.2–0.88），乘 100 与厂商自报侧对齐标度。同文件的 Average rank / Implementation rank 等是名次，方向相反，不用。',
+    note: 'Score 是 0–1 小数（实测 0.041–0.699），乘 100 落成百分数；保留 Dominance 作为旧表头兜底。同文件的 Average rank 等是名次，方向相反，不用。',
   },
   {
     // AlgoTune 的 Score 是**加速倍率**（实测 1.31–2.05，即 1.3~2 倍），

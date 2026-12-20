@@ -32,12 +32,15 @@ export const ENDPOINTS = {
   litellm:
     'https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json',
   huggingfaceModel: 'https://huggingface.co/api/models',
-  /** LiveBench 官方榜单。宽表 CSV + 分组定义 JSON，release 日期拼在文件名里。 */
-  liveBenchTable: (release: string) => `https://livebench.ai/table_${release}.csv`,
-  liveBenchCategories: (release: string) => `https://livebench.ai/categories_${release}.json`,
-  /** release 清单的权威出处是仓库里的 LIVE_BENCH_RELEASES 常量，抓不到时回落到内置清单。 */
+  /**
+   * LiveBench v1 官方榜单。2026-12 LiveBench 2.0 上线后，v1 的宽表 CSV 与分组 JSON
+   * 整体迁到了 `/v1/` 子路径，仓库的 `livebench/common.py` 冻结在 `v1` 分支。
+   */
+  liveBenchTable: (release: string) => `https://livebench.ai/v1/table_${release}.csv`,
+  liveBenchCategories: (release: string) => `https://livebench.ai/v1/categories_${release}.json`,
+  /** release 清单的权威出处是仓库 v1 分支里的 LIVE_BENCH_RELEASES 常量，抓不到时回落到内置清单。 */
   liveBenchReleasesSource:
-    'https://raw.githubusercontent.com/LiveBench/LiveBench/main/livebench/common.py',
+    'https://raw.githubusercontent.com/LiveBench/LiveBench/v1/livebench/common.py',
   /**
    * LMArena 官方榜单数据集（CC-BY 4.0）。走 Hugging Face 的 datasets-server，
    * 它直接返回 JSON，省掉引入 parquet 解析依赖。读的是权利人自己的发布，
