@@ -685,6 +685,90 @@
       "unit": "pct"
     },
     {
+      "id": "livebench_v2_browser",
+      "inEci": false,
+      "models": 32,
+      "randomBaseline": null,
+      "releaseDate": "2026-12-16",
+      "scoreCeiling": null,
+      "scoreColumn": "categories 分组均值",
+      "sourceFile": "livebench.ai/data/<release>/table.csv",
+      "supersededBy": null,
+      "unit": "pct"
+    },
+    {
+      "id": "livebench_v2_coding",
+      "inEci": false,
+      "models": 32,
+      "randomBaseline": null,
+      "releaseDate": "2026-12-16",
+      "scoreCeiling": null,
+      "scoreColumn": "categories 分组均值",
+      "sourceFile": "livebench.ai/data/<release>/table.csv",
+      "supersededBy": null,
+      "unit": "pct"
+    },
+    {
+      "id": "livebench_v2_data_analysis",
+      "inEci": false,
+      "models": 32,
+      "randomBaseline": null,
+      "releaseDate": "2026-12-16",
+      "scoreCeiling": null,
+      "scoreColumn": "categories 分组均值",
+      "sourceFile": "livebench.ai/data/<release>/table.csv",
+      "supersededBy": null,
+      "unit": "pct"
+    },
+    {
+      "id": "livebench_v2_design",
+      "inEci": false,
+      "models": 32,
+      "randomBaseline": null,
+      "releaseDate": "2026-12-16",
+      "scoreCeiling": null,
+      "scoreColumn": "categories 分组均值",
+      "sourceFile": "livebench.ai/data/<release>/table.csv",
+      "supersededBy": null,
+      "unit": "pct"
+    },
+    {
+      "id": "livebench_v2_long_agentic",
+      "inEci": false,
+      "models": 32,
+      "randomBaseline": null,
+      "releaseDate": "2026-12-16",
+      "scoreCeiling": null,
+      "scoreColumn": "categories 分组均值",
+      "sourceFile": "livebench.ai/data/<release>/table.csv",
+      "supersededBy": null,
+      "unit": "pct"
+    },
+    {
+      "id": "livebench_v2_reasoning",
+      "inEci": false,
+      "models": 32,
+      "randomBaseline": null,
+      "releaseDate": "2026-12-16",
+      "scoreCeiling": null,
+      "scoreColumn": "categories 分组均值",
+      "sourceFile": "livebench.ai/data/<release>/table.csv",
+      "supersededBy": null,
+      "unit": "pct"
+    },
+    {
+      "id": "livebench_v2_research",
+      "inEci": false,
+      "models": 32,
+      "randomBaseline": null,
+      "releaseDate": "2026-12-16",
+      "scoreCeiling": null,
+      "scoreColumn": "categories 分组均值",
+      "sourceFile": "livebench.ai/data/<release>/table.csv",
+      "supersededBy": null,
+      "unit": "pct"
+    },
+    {
       "id": "livecodebench",
       "inEci": false,
       "models": 8,
@@ -1297,7 +1381,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-20T04:47:41.603Z",
+  "generatedAt": "2026-12-20T08:04:34.173Z",
   "models": [
     {
       "benchmarks": {
@@ -1395,16 +1479,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 77.1,
+          "league": "livebench_agentic_coding",
+          "score": 61.06,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 61.06,
+          "league": "livebench_coding",
+          "score": 77.1,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -4054,16 +4138,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 67.5,
+          "league": "livebench_agentic_coding",
+          "score": 1.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 1.67,
+          "league": "livebench_coding",
+          "score": 67.5,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -4558,16 +4642,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 69.61,
+          "league": "livebench_agentic_coding",
+          "score": 13.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 13.33,
+          "league": "livebench_coding",
+          "score": 69.61,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -5072,16 +5156,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 68.97,
+          "league": "livebench_agentic_coding",
+          "score": 6.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 6.67,
+          "league": "livebench_coding",
+          "score": 68.97,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -5330,16 +5414,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 48.88,
+          "league": "livebench_agentic_coding",
+          "score": 1.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 1.67,
+          "league": "livebench_coding",
+          "score": 48.88,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -5786,16 +5870,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 66.03,
+          "league": "livebench_agentic_coding",
+          "score": 3.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 3.33,
+          "league": "livebench_coding",
+          "score": 66.03,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -6338,16 +6422,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 74.98,
+          "league": "livebench_agentic_coding",
+          "score": 31.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 31.67,
+          "league": "livebench_coding",
+          "score": 74.98,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -6821,16 +6905,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 71.79,
+          "league": "livebench_agentic_coding",
+          "score": 31.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 31.67,
+          "league": "livebench_coding",
+          "score": 71.79,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -7402,16 +7486,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 68.2,
+          "league": "livebench_agentic_coding",
+          "score": 10,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 10,
+          "league": "livebench_coding",
+          "score": 68.2,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -10934,16 +11018,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 71.79,
+          "league": "livebench_agentic_coding",
+          "score": 39.29,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 39.29,
+          "league": "livebench_coding",
+          "score": 71.79,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -11355,16 +11439,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 64.94,
+          "league": "livebench_agentic_coding",
+          "score": 46.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 46.67,
+          "league": "livebench_coding",
+          "score": 64.94,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -11789,16 +11873,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 78.18,
+          "league": "livebench_agentic_coding",
+          "score": 41.36,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 41.36,
+          "league": "livebench_coding",
+          "score": 78.18,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -12232,16 +12316,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 74.22,
+          "league": "livebench_agentic_coding",
+          "score": 43.59,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 43.59,
+          "league": "livebench_coding",
+          "score": 74.22,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -12900,16 +12984,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 75.69,
+          "league": "livebench_agentic_coding",
+          "score": 61.36,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 61.36,
+          "league": "livebench_coding",
+          "score": 75.69,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -13337,16 +13421,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 72.55,
+          "league": "livebench_agentic_coding",
+          "score": 61.62,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 61.62,
+          "league": "livebench_coding",
+          "score": 72.55,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -13527,16 +13611,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 72.87,
+          "league": "livebench_agentic_coding",
+          "score": 64.65,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 64.65,
+          "league": "livebench_coding",
+          "score": 72.87,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -14683,6 +14767,14 @@
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 53.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1048576,
@@ -14815,6 +14907,62 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 49.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 53.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 74.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 73.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 24.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 75.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 77.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "mystery_game_puzzles",
           "score": 26,
           "source": "epoch.ai",
@@ -14875,6 +15023,14 @@
           "score": 75.7,
           "source": "models.dev",
           "sourceUrl": "https://qwen.ai/blog?id=qwen4-max",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 47.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -15045,6 +15201,62 @@
           "score": 94,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 80.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 47.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 83.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 79.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 46.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 92.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 84.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -15436,6 +15648,14 @@
           "source": "models.dev",
           "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 65.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1048576,
@@ -15494,6 +15714,62 @@
           "score": 57.2,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 0,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 65.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 79.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 72.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 43.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 87.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 81.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -16958,16 +17234,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 76.07,
+          "league": "livebench_agentic_coding",
+          "score": 33.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 33.33,
+          "league": "livebench_coding",
+          "score": 76.07,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -17632,16 +17908,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 85.99,
+          "league": "livebench_agentic_coding",
+          "score": 62.17,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 62.17,
+          "league": "livebench_coding",
+          "score": 85.99,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -18150,16 +18426,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 86.38,
+          "league": "livebench_agentic_coding",
+          "score": 66.06,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 66.06,
+          "league": "livebench_coding",
+          "score": 86.38,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -18674,6 +18950,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 79.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "cursorbench",
           "score": 61.3,
           "source": "epoch.ai",
@@ -18946,6 +19230,62 @@
           "score": 93.88,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 86.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 79.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 81.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 86.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 82.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 88.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 94.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -19506,16 +19846,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 72.17,
+          "league": "livebench_agentic_coding",
+          "score": 33.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 33.33,
+          "league": "livebench_coding",
+          "score": 72.17,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -19854,16 +20194,24 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 76.39,
+          "league": "livebench_v2_coding",
+          "score": 68.8,
           "source": "livebench",
-          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
           "league": "livebench_agentic_coding",
           "score": 51.36,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_coding",
+          "score": 76.39,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -20150,6 +20498,62 @@
           "score": 76.39,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 69.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 68.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 53.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 79.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 47.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 82.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 84.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -22428,16 +22832,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 79.65,
+          "league": "livebench_agentic_coding",
+          "score": 39.7,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 39.7,
+          "league": "livebench_coding",
+          "score": 79.65,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -22946,16 +23350,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 78.18,
+          "league": "livebench_agentic_coding",
+          "score": 48.99,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 48.99,
+          "league": "livebench_coding",
+          "score": 78.18,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -23536,16 +23940,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 82.09,
+          "league": "livebench_agentic_coding",
+          "score": 50.66,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 50.66,
+          "league": "livebench_coding",
+          "score": 82.09,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -24062,16 +24466,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 81.83,
+          "league": "livebench_agentic_coding",
+          "score": 50.51,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 50.51,
+          "league": "livebench_coding",
+          "score": 81.83,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -24675,16 +25079,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 81.45,
+          "league": "livebench_agentic_coding",
+          "score": 65.2,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 65.2,
+          "league": "livebench_coding",
+          "score": 81.45,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -25193,16 +25597,24 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 89.25,
+          "league": "livebench_v2_coding",
+          "score": 79.3,
           "source": "livebench",
-          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
           "league": "livebench_agentic_coding",
           "score": 71.72,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_coding",
+          "score": 89.25,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -25514,6 +25926,62 @@
           "score": 89.25,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 88.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 79.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 80.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 84.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 72.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 92.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 88.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -26993,16 +27461,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 76.07,
+          "league": "livebench_agentic_coding",
+          "score": 48.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 48.33,
+          "league": "livebench_coding",
+          "score": 76.07,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -27486,16 +27954,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 79.27,
+          "league": "livebench_agentic_coding",
+          "score": 42.63,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 42.63,
+          "league": "livebench_coding",
+          "score": 79.27,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -27979,16 +28447,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 80.68,
+          "league": "livebench_agentic_coding",
+          "score": 59.39,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 59.39,
+          "league": "livebench_coding",
+          "score": 80.68,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -28416,16 +28884,24 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 91.37,
+          "league": "livebench_v2_coding",
+          "score": 68.7,
           "source": "livebench",
-          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
           "league": "livebench_agentic_coding",
           "score": 56.31,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_coding",
+          "score": 91.37,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -28721,6 +29197,62 @@
           "score": 91.37,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 89.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 68.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 59.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 81.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 62.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 91.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 88,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -35743,16 +36275,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 73.19,
+          "league": "livebench_agentic_coding",
+          "score": 20,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 20,
+          "league": "livebench_coding",
+          "score": 73.19,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -37440,16 +37972,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 69.61,
+          "league": "livebench_agentic_coding",
+          "score": 25,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 25,
+          "league": "livebench_coding",
+          "score": 69.61,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -37620,16 +38152,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 75.69,
+          "league": "livebench_agentic_coding",
+          "score": 46.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 46.67,
+          "league": "livebench_coding",
+          "score": 75.69,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -38008,16 +38540,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 73.19,
+          "league": "livebench_agentic_coding",
+          "score": 36.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 36.67,
+          "league": "livebench_coding",
+          "score": 73.19,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -38738,16 +39270,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 69.23,
+          "league": "livebench_agentic_coding",
+          "score": 37.63,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 37.63,
+          "league": "livebench_coding",
+          "score": 69.23,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -39360,16 +39892,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 74.98,
+          "league": "livebench_agentic_coding",
+          "score": 46.77,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 46.77,
+          "league": "livebench_coding",
+          "score": 74.98,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -39698,16 +40230,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 68.2,
+          "league": "livebench_agentic_coding",
+          "score": 65.1,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 65.1,
+          "league": "livebench_coding",
+          "score": 68.2,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -39886,16 +40418,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 69.99,
+          "league": "livebench_agentic_coding",
+          "score": 42.63,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 42.63,
+          "league": "livebench_coding",
+          "score": 69.99,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -40654,16 +41186,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 77.16,
+          "league": "livebench_agentic_coding",
+          "score": 54.95,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 54.95,
+          "league": "livebench_coding",
+          "score": 77.16,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -41434,6 +41966,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 64.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
           "attribution": "vendor-self-reported",
           "league": "nl2repo",
           "score": 68.2,
@@ -41658,6 +42198,62 @@
           "score": 93.18,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 67.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 64.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 79.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 80.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 38.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 89.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 78.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -41946,6 +42542,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 67.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontier_code",
           "score": 43.87,
           "source": "epoch.ai",
@@ -42153,6 +42757,62 @@
           "score": 89.84,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 70.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 67.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 79.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 77.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 45.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 91.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 82.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -43429,16 +44089,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 66.03,
+          "league": "livebench_agentic_coding",
+          "score": 16.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 16.67,
+          "league": "livebench_coding",
+          "score": 66.03,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -43823,16 +44483,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 66.41,
+          "league": "livebench_agentic_coding",
+          "score": 5,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 5,
+          "league": "livebench_coding",
+          "score": 66.41,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -43994,16 +44654,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 65.39,
+          "league": "livebench_agentic_coding",
+          "score": 1.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 1.67,
+          "league": "livebench_coding",
+          "score": 65.39,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -44268,16 +44928,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 67.5,
+          "league": "livebench_agentic_coding",
+          "score": 23.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 23.33,
+          "league": "livebench_coding",
+          "score": 67.5,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -44665,16 +45325,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 75.69,
+          "league": "livebench_agentic_coding",
+          "score": 33.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 33.33,
+          "league": "livebench_coding",
+          "score": 75.69,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -46510,16 +47170,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 73.9,
+          "league": "livebench_agentic_coding",
+          "score": 40,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 40,
+          "league": "livebench_coding",
+          "score": 73.9,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -47168,16 +47828,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 74.6,
+          "league": "livebench_agentic_coding",
+          "score": 55,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 55,
+          "league": "livebench_coding",
+          "score": 74.6,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -48080,16 +48740,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 68.52,
+          "league": "livebench_agentic_coding",
+          "score": 33.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 33.33,
+          "league": "livebench_coding",
+          "score": 68.52,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -48513,16 +49173,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 76.45,
+          "league": "livebench_agentic_coding",
+          "score": 44.14,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 44.14,
+          "league": "livebench_coding",
+          "score": 76.45,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -49226,16 +49886,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 78.18,
+          "league": "livebench_agentic_coding",
+          "score": 48.99,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 48.99,
+          "league": "livebench_coding",
+          "score": 78.18,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -49642,16 +50302,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 76.07,
+          "league": "livebench_agentic_coding",
+          "score": 45.25,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 45.25,
+          "league": "livebench_coding",
+          "score": 76.07,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -50113,16 +50773,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 77.86,
+          "league": "livebench_agentic_coding",
+          "score": 43.43,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 43.43,
+          "league": "livebench_coding",
+          "score": 77.86,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -50504,16 +51164,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 78.89,
+          "league": "livebench_agentic_coding",
+          "score": 58.28,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 58.28,
+          "league": "livebench_coding",
+          "score": 78.89,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -50886,16 +51546,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 72.49,
+          "league": "livebench_agentic_coding",
+          "score": 54.24,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 54.24,
+          "league": "livebench_coding",
+          "score": 72.49,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -51802,6 +52462,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 83.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "cursorbench",
           "score": 61.5,
           "source": "epoch.ai",
@@ -52039,6 +52707,62 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 80,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 83.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 86.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 80.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 71.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 90.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 92.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "lmca",
           "score": 65.67,
           "source": "epoch.ai",
@@ -52171,6 +52895,14 @@
           "score": 57,
           "source": "models.dev",
           "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 68.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -52396,6 +53128,62 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 77.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 68.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 83.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 77.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 61.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 88.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 86.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "lmca",
           "score": 59.39,
           "source": "epoch.ai",
@@ -52520,6 +53308,14 @@
           "score": 65.2,
           "source": "models.dev",
           "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 79,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -52749,6 +53545,62 @@
           "score": 96.28,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 95.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 79,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 85.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 81.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 82.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 89.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 94.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -53179,7 +54031,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 73.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-12-20T04:47:41.603Z",
       "id": "google/gemini-helium",
@@ -53216,6 +54077,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -53227,12 +54089,70 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-18",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 96.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 73.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 81.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 76,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 72,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 90.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 91.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        }
+      ],
       "slug": "google-gemini-helium",
       "trainingComputeFlop": null,
       "vendorId": "google"
@@ -54815,16 +55735,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 60.33,
+          "league": "livebench_agentic_coding",
+          "score": 40,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 40,
+          "league": "livebench_coding",
+          "score": 60.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -62074,6 +62994,14 @@
           "source": "models.dev",
           "sourceUrl": "https://dev.meta.ai/models/muse-ember",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 56.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1048576,
@@ -62196,6 +63124,62 @@
           "score": 92.3,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 63.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 56.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 80,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 70.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 40.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 90.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 90.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -62525,16 +63509,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 77.16,
+          "league": "livebench_agentic_coding",
+          "score": 58.54,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 58.54,
+          "league": "livebench_coding",
+          "score": 77.16,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -62792,16 +63776,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 77.54,
+          "league": "livebench_agentic_coding",
+          "score": 57.58,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 57.58,
+          "league": "livebench_coding",
+          "score": 77.54,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -63147,16 +64131,24 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 81.06,
+          "league": "livebench_v2_coding",
+          "score": 64,
           "source": "livebench",
-          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
           "league": "livebench_agentic_coding",
           "score": 64.09,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_coding",
+          "score": 81.06,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -63402,6 +64394,62 @@
           "score": 81.06,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 30.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 64,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 79.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 75.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 47.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 89.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 82.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -63982,6 +65030,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 56.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontier_swe",
           "score": 40.24,
           "source": "epoch.ai",
@@ -64173,6 +65229,62 @@
           "score": 54.17,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 60,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 56.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 81.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 71.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 46.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 90.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 93,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -66096,16 +67208,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 57.78,
+          "league": "livebench_agentic_coding",
+          "score": 21.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 21.67,
+          "league": "livebench_coding",
+          "score": 57.78,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -66568,16 +67680,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 70.7,
+          "league": "livebench_agentic_coding",
+          "score": 51.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 51.67,
+          "league": "livebench_coding",
+          "score": 70.7,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -66931,16 +68043,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 54.9,
+          "league": "livebench_agentic_coding",
+          "score": 50,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 50,
+          "league": "livebench_coding",
+          "score": 54.9,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -67274,16 +68386,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 68.2,
+          "league": "livebench_agentic_coding",
+          "score": 40.66,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 40.66,
+          "league": "livebench_coding",
+          "score": 68.2,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -67625,6 +68737,14 @@
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 53.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1000000,
@@ -67685,6 +68805,62 @@
           "score": 73.7,
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 80.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 53.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 71.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 71.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 25.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 82.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 76.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -67808,6 +68984,14 @@
           "source": "models.dev",
           "sourceUrl": "https://www.minimax.io/blog/m4",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 60.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1000000,
@@ -67863,6 +69047,62 @@
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 68.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 60.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 78.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 78,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 50.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 85.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 86.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
         {
           "attribution": "vendor-self-reported",
           "league": "terminal_bench",
@@ -68546,16 +69786,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 66.79,
+          "league": "livebench_agentic_coding",
+          "score": 43.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 43.33,
+          "league": "livebench_coding",
+          "score": 66.79,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -70214,7 +71454,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 66.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-12-18T01:41:59.886Z",
       "id": "mistral/mistral-5-flash",
@@ -70247,6 +71496,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "models.dev",
         "maxOutput": "models.dev",
@@ -70281,6 +71531,62 @@
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 69.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 66.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 81.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 78.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 46.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 91.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 76.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         }
       ],
       "slug": "mistral-mistral-5-flash",
@@ -70305,7 +71611,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 61.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-12-18T01:41:59.886Z",
       "id": "mistral/mistral-5-nano",
@@ -70337,6 +71652,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "models.dev",
         "maxOutput": "models.dev",
@@ -70362,6 +71678,62 @@
           "score": 62.86,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 58,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 61.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 78.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 76.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 39.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 90.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 68.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         }
       ],
@@ -71560,16 +72932,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 77.16,
+          "league": "livebench_agentic_coding",
+          "score": 57.17,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 57.17,
+          "league": "livebench_coding",
+          "score": 77.16,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -71781,6 +73153,14 @@
       "coding": [
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 56,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontier_code",
           "score": 39.43,
           "source": "epoch.ai",
@@ -71950,6 +73330,62 @@
           "score": 88.07,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 17.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 56,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 76.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 80.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 24.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 85.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 80.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -72447,16 +73883,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 63.98,
+          "league": "livebench_agentic_coding",
+          "score": 10,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 10,
+          "league": "livebench_coding",
+          "score": 63.98,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -75620,16 +77056,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 67.44,
+          "league": "livebench_agentic_coding",
+          "score": 38.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 38.33,
+          "league": "livebench_coding",
+          "score": 67.44,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -76072,16 +77508,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 74.28,
+          "league": "livebench_agentic_coding",
+          "score": 31.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 31.67,
+          "league": "livebench_coding",
+          "score": 74.28,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -76674,16 +78110,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 77.86,
+          "league": "livebench_agentic_coding",
+          "score": 48.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 48.33,
+          "league": "livebench_coding",
+          "score": 77.86,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -77031,16 +78467,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 78.57,
+          "league": "livebench_agentic_coding",
+          "score": 46.92,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 46.92,
+          "league": "livebench_coding",
+          "score": 78.57,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -77387,16 +78823,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 73.96,
+          "league": "livebench_agentic_coding",
+          "score": 45.66,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 45.66,
+          "league": "livebench_coding",
+          "score": 73.96,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -77857,16 +79293,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 81.45,
+          "league": "livebench_agentic_coding",
+          "score": 62.17,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 62.17,
+          "league": "livebench_coding",
+          "score": 81.45,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -78388,6 +79824,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 51,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "ale_bench",
           "score": 1932.75,
           "source": "epoch.ai",
@@ -78504,6 +79948,62 @@
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 75.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 51,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 79.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 76.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 38.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 91.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 82.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         },
         {
           "attribution": "third-party",
@@ -80370,16 +81870,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 70.7,
+          "league": "livebench_agentic_coding",
+          "score": 38.74,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 38.74,
+          "league": "livebench_coding",
+          "score": 70.7,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -80797,16 +82297,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 45.76,
+          "league": "livebench_agentic_coding",
+          "score": 19.95,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 19.95,
+          "league": "livebench_coding",
+          "score": 45.76,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -85872,16 +87372,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 75.05,
+          "league": "livebench_agentic_coding",
+          "score": 50,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 50,
+          "league": "livebench_coding",
+          "score": 75.05,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -86391,16 +87891,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 78.57,
+          "league": "livebench_agentic_coding",
+          "score": 11.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 11.67,
+          "league": "livebench_coding",
+          "score": 78.57,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -86885,16 +88385,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 69.61,
+          "league": "livebench_agentic_coding",
+          "score": 48.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 48.33,
+          "league": "livebench_coding",
+          "score": 69.61,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -87167,16 +88667,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 76.07,
+          "league": "livebench_agentic_coding",
+          "score": 35,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 35,
+          "league": "livebench_coding",
+          "score": 76.07,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -87523,16 +89023,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 67.38,
+          "league": "livebench_agentic_coding",
+          "score": 28.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 28.33,
+          "league": "livebench_coding",
+          "score": 67.38,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -87814,16 +89314,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 72.11,
+          "league": "livebench_agentic_coding",
+          "score": 51.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 51.67,
+          "league": "livebench_coding",
+          "score": 72.11,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -88046,16 +89546,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 72.49,
+          "league": "livebench_agentic_coding",
+          "score": 53.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 53.33,
+          "league": "livebench_coding",
+          "score": 72.49,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -88782,16 +90282,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 71.79,
+          "league": "livebench_agentic_coding",
+          "score": 53.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 53.33,
+          "league": "livebench_coding",
+          "score": 71.79,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -88941,16 +90441,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 81.38,
+          "league": "livebench_agentic_coding",
+          "score": 56.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 56.67,
+          "league": "livebench_coding",
+          "score": 81.38,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -89099,16 +90599,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 69.93,
+          "league": "livebench_agentic_coding",
+          "score": 40,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 40,
+          "league": "livebench_coding",
+          "score": 69.93,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -89611,16 +91111,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 76.07,
+          "league": "livebench_agentic_coding",
+          "score": 50.25,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 50.25,
+          "league": "livebench_coding",
+          "score": 76.07,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -91005,16 +92505,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 83.62,
+          "league": "livebench_agentic_coding",
+          "score": 49.39,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 49.39,
+          "league": "livebench_coding",
+          "score": 83.62,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -91389,16 +92889,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 78.18,
+          "league": "livebench_agentic_coding",
+          "score": 55,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 55,
+          "league": "livebench_coding",
+          "score": 78.18,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -91745,16 +93245,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 77.54,
+          "league": "livebench_agentic_coding",
+          "score": 53.84,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 53.84,
+          "league": "livebench_coding",
+          "score": 77.54,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -92386,16 +93886,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 71.62,
+          "league": "livebench_agentic_coding",
+          "score": 41.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 41.67,
+          "league": "livebench_coding",
+          "score": 71.62,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -92726,16 +94226,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 70.84,
+          "league": "livebench_agentic_coding",
+          "score": 46.77,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 46.77,
+          "league": "livebench_coding",
+          "score": 70.84,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -93240,16 +94740,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 82.15,
+          "league": "livebench_agentic_coding",
+          "score": 53.99,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 53.99,
+          "league": "livebench_coding",
+          "score": 82.15,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -96557,6 +98057,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 58.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontier_code",
           "score": 42.42,
           "source": "epoch.ai",
@@ -96789,6 +98297,62 @@
           "score": 90.47,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 70.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 58.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 73.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 76.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 24.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 81.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 48.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -97566,16 +99130,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 80.74,
+          "league": "livebench_agentic_coding",
+          "score": 56.77,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 56.77,
+          "league": "livebench_coding",
+          "score": 80.74,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -98173,6 +99737,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 77.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "ale_bench",
           "score": 2608.82,
           "source": "epoch.ai",
@@ -98355,6 +99927,62 @@
           "score": 94.32,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 93.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 77.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 82.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 81,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 55.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 88.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 79.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -99118,6 +100746,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 77.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "ale_bench",
           "score": 3036.03,
           "source": "epoch.ai",
@@ -99325,6 +100961,62 @@
           "score": 96.21,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 88.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 77.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 81.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 83.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 63.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 90.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 90.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -99595,6 +101287,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 88.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "cursorbench",
           "score": 67.7,
           "source": "epoch.ai",
@@ -99795,6 +101495,62 @@
           "score": 96.53,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 96.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 88.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 82.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 84.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 74.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 90.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 86.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -100637,16 +102393,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 60.21,
+          "league": "livebench_agentic_coding",
+          "score": 16.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 16.67,
+          "league": "livebench_coding",
+          "score": 60.21,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -110399,16 +112155,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 71.02,
+          "league": "livebench_agentic_coding",
+          "score": 49.39,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 49.39,
+          "league": "livebench_coding",
+          "score": 71.02,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -110745,7 +112501,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 46.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-11-21T13:41:34.960Z",
       "id": "thinkingmachines/inkling-2-mini",
@@ -110781,6 +112546,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
         "license": "huggingface",
@@ -110887,6 +112653,62 @@
           "score": 86.93,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 35.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 46.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 71.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 73.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 18.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 78.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 71.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -111019,6 +112841,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 69.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "frontier_swe",
           "score": 25.07,
           "source": "epoch.ai",
@@ -111128,6 +112958,62 @@
           "score": 25.07,
           "source": "epoch.ai",
           "sourceUrl": "https://www.frontierswe.com/",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 37.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 69.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 78.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 65.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 28.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 87.1,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 88.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -112805,16 +114691,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 58.54,
+          "league": "livebench_agentic_coding",
+          "score": 8.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 8.33,
+          "league": "livebench_coding",
+          "score": 58.54,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -112914,16 +114800,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 68.97,
+          "league": "livebench_agentic_coding",
+          "score": 21.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 21.67,
+          "league": "livebench_coding",
+          "score": 68.97,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -113107,16 +114993,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 54.26,
+          "league": "livebench_agentic_coding",
+          "score": 10,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 10,
+          "league": "livebench_coding",
+          "score": 54.26,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -113527,16 +115413,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 58.54,
+          "league": "livebench_agentic_coding",
+          "score": 38.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 38.33,
+          "league": "livebench_coding",
+          "score": 58.54,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -115104,16 +116990,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 69.93,
+          "league": "livebench_agentic_coding",
+          "score": 18.54,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 18.54,
+          "league": "livebench_coding",
+          "score": 69.93,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -115410,16 +117296,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 68.59,
+          "league": "livebench_agentic_coding",
+          "score": 56.46,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 56.46,
+          "league": "livebench_coding",
+          "score": 68.59,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -115845,16 +117731,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 76.78,
+          "league": "livebench_agentic_coding",
+          "score": 57.02,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 57.02,
+          "league": "livebench_coding",
+          "score": 76.78,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -116280,16 +118166,24 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 77.16,
+          "league": "livebench_v2_coding",
+          "score": 50.3,
           "source": "livebench",
-          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
           "league": "livebench_agentic_coding",
           "score": 53.99,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_coding",
+          "score": 77.16,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -116587,6 +118481,62 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 49.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 50.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 76.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 75.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 45.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 82.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 89.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "lmca",
           "score": 49.38,
           "source": "epoch.ai",
@@ -116699,16 +118649,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 65.39,
+          "league": "livebench_agentic_coding",
+          "score": 45.81,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 45.81,
+          "league": "livebench_coding",
+          "score": 65.39,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -116825,16 +118775,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 64.44,
+          "league": "livebench_agentic_coding",
+          "score": 33.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 33.33,
+          "league": "livebench_coding",
+          "score": 64.44,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -117743,16 +119693,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 68.85,
+          "league": "livebench_agentic_coding",
+          "score": 30,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 30,
+          "league": "livebench_coding",
+          "score": 68.85,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -118651,6 +120601,14 @@
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 42,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1048576,
@@ -118712,6 +120670,62 @@
           "score": 71.9,
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 77.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 42,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 72.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 73.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 36.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 79.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 84.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -119105,16 +121119,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 62.13,
+          "league": "livebench_agentic_coding",
+          "score": 31.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 31.67,
+          "league": "livebench_coding",
+          "score": 62.13,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -119262,16 +121276,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 60.27,
+          "league": "livebench_agentic_coding",
+          "score": 16.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 16.67,
+          "league": "livebench_coding",
+          "score": 60.27,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2025-05-30",
           "unit": "pct"
@@ -119554,16 +121568,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 71.02,
+          "league": "livebench_agentic_coding",
+          "score": 35,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 35,
+          "league": "livebench_coding",
+          "score": 71.02,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -119737,16 +121751,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 64.24,
+          "league": "livebench_agentic_coding",
+          "score": 3.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 3.33,
+          "league": "livebench_coding",
+          "score": 64.24,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -119932,16 +121946,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 73.13,
+          "league": "livebench_agentic_coding",
+          "score": 41.67,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 41.67,
+          "league": "livebench_coding",
+          "score": 73.13,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -120394,16 +122408,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 73.64,
+          "league": "livebench_agentic_coding",
+          "score": 55,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 55,
+          "league": "livebench_coding",
+          "score": 73.64,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -120797,16 +122811,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 75.37,
+          "league": "livebench_agentic_coding",
+          "score": 55,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 55,
+          "league": "livebench_coding",
+          "score": 75.37,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -121117,16 +123131,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 79.65,
+          "league": "livebench_agentic_coding",
+          "score": 51.77,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 51.77,
+          "league": "livebench_coding",
+          "score": 79.65,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -121660,16 +123674,16 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 78.95,
+          "league": "livebench_agentic_coding",
+          "score": 60.91,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 60.91,
+          "league": "livebench_coding",
+          "score": 78.95,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -122121,16 +124135,24 @@
         },
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 78.95,
+          "league": "livebench_v2_coding",
+          "score": 63.4,
           "source": "livebench",
-          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
           "league": "livebench_agentic_coding",
           "score": 56.77,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_coding",
+          "score": 78.95,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
           "unit": "pct"
@@ -122361,6 +124383,62 @@
           "score": 78.95,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-06-25",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 59.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 63.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 76.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 73.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 20.7,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 77.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 73.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
         },
         {
@@ -122730,6 +124808,14 @@
           "source": "models.dev",
           "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 60.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1000000,
@@ -122863,6 +124949,62 @@
         },
         {
           "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 64.5,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 60.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 72.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 75.8,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 41.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 85.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 86,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "mystery_game_puzzles",
           "score": 43,
           "source": "epoch.ai",
@@ -122927,16 +125069,16 @@
       "coding": [
         {
           "attribution": "third-party",
-          "league": "livebench_coding",
-          "score": 73.9,
+          "league": "livebench_agentic_coding",
+          "score": 3.33,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
         },
         {
           "attribution": "third-party",
-          "league": "livebench_agentic_coding",
-          "score": 3.33,
+          "league": "livebench_coding",
+          "score": 73.9,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-01-08",
           "unit": "pct"
@@ -123087,42 +125229,42 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-20T04:47:41.603Z",
+      "fetchedAt": "2026-12-20T08:04:34.173Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-20T04:47:41.603Z",
+      "fetchedAt": "2026-12-20T08:04:34.173Z",
       "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 10 个；全榜单 83 个；训练算力 359 行；去重后 448 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-20T04:47:41.603Z",
+      "fetchedAt": "2026-12-20T08:04:34.173Z",
       "note": "请求 381 个开源模型，成功 380，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-20T04:47:41.603Z",
-      "note": "7632 条（对话类 5222 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-20T08:04:34.173Z",
+      "note": "7634 条（对话类 5222 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-20T04:47:41.603Z",
-      "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
+      "fetchedAt": "2026-12-20T08:04:34.173Z",
+      "note": "Apache-2.0。v1 采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25），跳过换代前 5 个；2.0 采用最新单期 2026-12-16（来源 livebench.ai/main.js，不跨期合并——相邻期 Coding 中位差 14 分）。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-20T04:47:41.603Z",
+      "fetchedAt": "2026-12-20T08:04:34.173Z",
       "note": "7/7 个分榜，共 367 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-20T04:47:41.603Z",
-      "note": "models.json 722 条；api.json 330 provider / 10353 条；benchmarks[] 1764 条，已拦截 AA 血缘 199 条，非编程口径跳过 916 条",
+      "fetchedAt": "2026-12-20T08:04:34.173Z",
+      "note": "models.json 722 条；api.json 330 provider / 10360 条；benchmarks[] 1764 条，已拦截 AA 血缘 199 条，非编程口径跳过 916 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-20T04:47:41.603Z",
+      "fetchedAt": "2026-12-20T08:04:34.173Z",
       "note": "479 条；已剔除 artificial_analysis 223 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -123132,7 +125274,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-20T04:47:41.603Z",
+      "fetchedAt": "2026-12-20T08:04:34.173Z",
       "note": "549 条（language 324 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }

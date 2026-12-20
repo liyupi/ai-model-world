@@ -3,7 +3,7 @@
   "coding": {
     "_note": "ModelRecord.coding[] 的落地情况。一个赛制一条成绩，跨赛制永不混算。byLeague 是「该赛制覆盖了几个模型」，各赛制之间会重叠（一个模型可以有多条成绩）。flagship 是广场首屏当家门面的命中率——全站覆盖率会被长尾微调模型稀释，首屏才是用户真正看到的东西；without 如实列出仍然没有任何编程成绩的门面。modelsOnlyElo 是只有 WebDev Arena Elo、没有任何百分数成绩的模型：它们能排名，但读不出「解决了几成任务」，前端别把 Elo 塞进百分数的分位池。",
     "byAttribution": {
-      "third-party": 1102,
+      "third-party": 1134,
       "vendor-self-reported": 277
     },
     "byLeague": {
@@ -18,6 +18,7 @@
       "gso": 44,
       "livebench_agentic_coding": 115,
       "livebench_coding": 134,
+      "livebench_v2_coding": 32,
       "livecodebench": 8,
       "livecodebench_pro": 2,
       "livecodebench_v6": 3,
@@ -42,12 +43,12 @@
     "byUnit": {
       "elo": 136,
       "index": 196,
-      "pct": 1047
+      "pct": 1079
     },
     "flagship": {
       "total": 41,
-      "withAnyCoding": 15,
-      "withPercentCoding": 14,
+      "withAnyCoding": 16,
+      "withPercentCoding": 15,
       "without": [
         "ai21/jamba-mini",
         "aisingapore/gemma-sea-lion-v4-27b-it",
@@ -62,7 +63,6 @@
         "inclusionai/ring-2.6-1t",
         "liquid/lfm3-1.7b",
         "minimax/minimax-m4-highspeed",
-        "mistral/mistral-5-flash",
         "morph/morph-v3-large",
         "nousresearch/hermes-2-pro-llama-3-8b",
         "perplexity/sonar-pro-search",
@@ -79,7 +79,7 @@
     },
     "liveModels": 797,
     "modelsOnlyElo": 31,
-    "modelsWithAny": 303
+    "modelsWithAny": 307
   },
   "codingLeaguesBlocked": {
     "_note": "通过了合规过滤、但因为口径不是「写代码 / 软件工程」而没有进入 coding[] 的榜单，以及因为血缘指向 Artificial Analysis / LMArena 而被拦掉的条数。逐条理由写在 scripts/sync/sources/models-dev.ts 的 CODING_LEAGUES 与 sources/epoch.ts 的 CODING_BENCHMARKS 上方。",
@@ -198,23 +198,23 @@
       "total": 852
     },
     "coding.两条以上赛制": {
-      "filled": 257,
-      "pct": 30.2,
+      "filled": 261,
+      "pct": 30.6,
       "total": 852
     },
     "coding.任一百分数成绩": {
-      "filled": 278,
-      "pct": 32.6,
+      "filled": 282,
+      "pct": 33.1,
       "total": 852
     },
     "coding.任一编程成绩": {
-      "filled": 310,
-      "pct": 36.4,
+      "filled": 314,
+      "pct": 36.9,
       "total": 852
     },
     "coding.有第三方复核成绩": {
-      "filled": 274,
-      "pct": 32.2,
+      "filled": 281,
+      "pct": 33,
       "total": 852
     },
     "contextWindow": {
@@ -308,13 +308,13 @@
       "total": 852
     },
     "scores.三条以上榜单": {
-      "filled": 327,
-      "pct": 38.4,
+      "filled": 333,
+      "pct": 39.1,
       "total": 852
     },
     "scores.任一成绩": {
-      "filled": 429,
-      "pct": 50.4,
+      "filled": 430,
+      "pct": 50.5,
       "total": 852
     },
     "trainingComputeFlop": {
@@ -1637,6 +1637,13 @@
       "lech_mazur_writing": 6,
       "livebench_agentic_coding": 116,
       "livebench_coding": 136,
+      "livebench_v2_browser": 32,
+      "livebench_v2_coding": 32,
+      "livebench_v2_data_analysis": 32,
+      "livebench_v2_design": 32,
+      "livebench_v2_long_agentic": 32,
+      "livebench_v2_reasoning": 32,
+      "livebench_v2_research": 32,
       "livecodebench": 8,
       "livecodebench_pro": 2,
       "livecodebench_v6": 3,
@@ -1997,10 +2004,10 @@
     },
     "liveModels": 797
   },
-  "generatedAt": "2026-12-20T04:47:41.603Z",
+  "generatedAt": "2026-12-20T08:04:34.173Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
-    "matchedModels": 134,
+    "matchedModels": 160,
     "releaseSource": "LIVE_BENCH_RELEASES",
     "releasesSkipped": [
       "2024-06-24",
@@ -2019,7 +2026,14 @@
     ],
     "rowsByLeague": {
       "livebench_agentic_coding": 136,
-      "livebench_coding": 182
+      "livebench_coding": 182,
+      "livebench_v2_browser": 34,
+      "livebench_v2_coding": 34,
+      "livebench_v2_data_analysis": 34,
+      "livebench_v2_design": 34,
+      "livebench_v2_long_agentic": 34,
+      "livebench_v2_reasoning": 34,
+      "livebench_v2_research": 34
     },
     "unmatchedSamples": [
       "amazon.nova-lite-v1:0",
@@ -2053,7 +2067,9 @@
       "grok-4-0709",
       "hunyuan-turbos-20250313"
     ],
-    "upstreamModelNames": 182
+    "upstreamModelNames": 213,
+    "v2ReleaseSource": "livebench.ai/main.js",
+    "v2ReleaseUsed": "2026-12-16"
   },
   "quickPromoted": {
     "_note": "走「注册厂商单源快速晋升」进入快照的模型：厂商在 src/data/vendor-registry.ts 里登记过，且被 openrouter 或 vercel-gateway 任一源收录（litellm 单源不算）。目的是大厂新模型上线当天就能进站，不必等第二个网关跟上。",
@@ -2079,23 +2095,7 @@
       "zhipuai/glm-5.3-prime"
     ]
   },
-  "releaseDateConflicts": [
-    {
-      "from": "2026-12-15",
-      "id": "bytedance-seed/seed-2.2-turbo",
-      "to": "2026-12-16"
-    },
-    {
-      "from": "2026-08-13",
-      "id": "google/gemini-flash-latest",
-      "to": "2026-09-02"
-    },
-    {
-      "from": "2025-07-25",
-      "id": "zhipuai/glm-4.5",
-      "to": "2025-07-28"
-    }
-  ],
+  "releaseDateConflicts": [],
   "sources": {
     "derived": {
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
@@ -2110,11 +2110,11 @@
       "ok": true
     },
     "litellm": {
-      "note": "7632 条（对话类 5222 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7634 条（对话类 5222 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
+      "note": "Apache-2.0。v1 采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25），跳过换代前 5 个；2.0 采用最新单期 2026-12-16（来源 livebench.ai/main.js，不跨期合并——相邻期 Coding 中位差 14 分）。",
       "ok": true
     },
     "lmarena": {
@@ -2122,7 +2122,7 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 722 条；api.json 330 provider / 10353 条；benchmarks[] 1764 条，已拦截 AA 血缘 199 条，非编程口径跳过 916 条",
+      "note": "models.json 722 条；api.json 330 provider / 10360 条；benchmarks[] 1764 条，已拦截 AA 血缘 199 条，非编程口径跳过 916 条",
       "ok": true
     },
     "openrouter": {
@@ -2250,7 +2250,5 @@
     "withFlop": 97
   },
   "vendorRegistrySource": "src/data/vendor-registry.ts",
-  "warnings": [
-    "3 个已存在模型的发布日期发生变化，已记入 data/sync-report.json 待审"
-  ]
+  "warnings": []
 }
