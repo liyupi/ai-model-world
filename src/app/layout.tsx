@@ -3,6 +3,7 @@ import './globals.css';
 import './crests.css';
 import { DEFAULT_LANG, getDict, htmlLang } from '@/lib/i18n';
 import { SiteFooter } from '@/components/world/SiteFooter';
+import { ToySafeArea } from '@/components/world/ToySafeArea';
 import { asset } from '@/lib/asset';
 
 const dict = getDict(DEFAULT_LANG);
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
         <style dangerouslySetInnerHTML={{ __html: fontFace }} />
       </head>
       <body className="min-h-full">
+        <ToySafeArea />
         {children}
         <SiteFooter />
       </body>

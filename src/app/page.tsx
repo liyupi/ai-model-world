@@ -37,7 +37,7 @@ export default function Page() {
         站名与导航做成 HUD 叠在天空上；站名下面只放一行状态（更新时间、规模），
         不放任何自我介绍——用户是来看格局的，不是来听站点自述的。
       */}
-      <header className="relative min-h-[124px] shrink-0 pb-2">
+      <header className="toy-safe-top relative min-h-[124px] shrink-0 pb-2">
         <Sky skylineHeight="clamp(48px, 8vh, 78px)" />
         {/* page-shell：与下面的正文用同一个壳，否则宽屏上导航贴着屏幕边、内容却是居中的 */}
         <div className="page-shell relative flex flex-wrap items-start justify-between gap-x-3 gap-y-2 pt-3">

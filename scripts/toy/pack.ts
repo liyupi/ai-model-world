@@ -164,6 +164,8 @@ function main(): void {
   }
 
   const boot = `<script>window.TURBOPACK_CHUNK_BASE_PATH="_next/"</script>`;
+  /** 官方 Toy JS SDK，只在 B 站 Toy 包里注入，不影响 Vercel / EdgeOne 等普通部署 */
+  const toySdk = `<script src="https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js" defer></script>`;
   let html = 0;
   let css = 0;
   let js = 0;
@@ -190,7 +192,7 @@ function main(): void {
       });
       text = text.replace(ROOT_LINK, 'href="index.html"');
       const up = depth === 0 ? './' : '../'.repeat(depth);
-      text = text.replace('<head>', `<head><base href="${up}"/>${boot}`);
+      text = text.replace('<head>', `<head><base href="${up}"/>${boot}${toySdk}`);
       text = text.replace('</head>', `${shim(BASE)}</head>`);
       if (Buffer.byteLength(text) > INLINE_BUDGET) {
         const out = externalizeFlight(text, rel);

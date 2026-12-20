@@ -190,8 +190,10 @@ export const CODING_LEAGUE_ORDER: string[] = [
   'aider_polyglot',
   'swe_bench_multilingual',
   'deepswe',
-  'livebench_coding',
+  // LiveBench 2.0 编程是真实代码库 PR Bug 修复 + 隐藏测试确定性判分，排在冻结的 v1 之前。
+  'livebench_v2_coding',
   'livebench_agentic_coding',
+  'livebench_coding',
   'cursorbench',
   'swe_atlas_codebase_qna',
   'swe_atlas_refactoring',

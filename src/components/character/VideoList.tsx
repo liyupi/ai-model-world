@@ -1,4 +1,4 @@
-import { BiliLink } from './BiliLink';
+import { BiliLink, BiliNavLink } from './BiliLink';
 import { formatView, type VideoRecord } from '@/lib/videos';
 
 /**
@@ -27,7 +27,7 @@ export function VideoList({
   authorMid: number;
 }) {
   if (videos.length === 0) return null;
-  const searchUrl = `https://search.bilibili.com/all?keyword=${encodeURIComponent(`${modelName} ${keyword}`)}`;
+  const searchKeyword = `${modelName} ${keyword}`;
 
   return (
     <section className="mt-8">
@@ -36,14 +36,13 @@ export function VideoList({
           B 站上的 {modelName} 实测
           <span className="ml-3 text-[12px] text-[var(--color-ghost)]">{videos.length} 个视频</span>
         </h2>
-        <a
-          href={searchUrl}
-          target="_blank"
-          rel="noopener noreferrer"
+        <BiliNavLink
+          type="search"
+          id={searchKeyword}
           className="text-[12px] text-[var(--color-ghost)] hover:text-[var(--color-gold)]"
         >
           在 B 站搜「{modelName} {keyword}」↗
-        </a>
+        </BiliNavLink>
       </div>
 
       <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">

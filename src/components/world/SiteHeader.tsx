@@ -32,7 +32,7 @@ export function SiteHeader({
 
   return (
     <>
-      <header className="relative shrink-0 pb-1">
+      <header className="toy-safe-top relative shrink-0 pb-1">
         <Sky skylineHeight="clamp(30px, 4vh, 50px)" />
         <div className={`${shell} relative flex flex-wrap items-center justify-between gap-x-3 gap-y-1 pt-2`}>
           {/* 站名兼回首页的入口。pixel-outline 的描边会溢出行盒，leading 要留余量 */}

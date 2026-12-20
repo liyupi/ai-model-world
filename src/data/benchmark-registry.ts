@@ -299,6 +299,27 @@ const GENERAL: Record<string, Entry> = {
     priority: 48,
     homepage: null,
   },
+  livebench_v2_reasoning: {
+    label: 'LiveBench 2.0 推理',
+    blurb: 'LiveBench 2.0 逻辑与数学推理分项，持续换新题防刷题。',
+    category: '知识与推理',
+    priority: 42,
+    homepage: 'https://livebench.ai/',
+  },
+  livebench_v2_research: {
+    label: 'LiveBench 2.0 深度调研',
+    blurb: 'LiveBench 2.0 深度调研分项：从多份原始材料中查证并撰写完整研究报告。',
+    category: '知识与推理',
+    priority: 44,
+    homepage: 'https://livebench.ai/',
+  },
+  livebench_v2_data_analysis: {
+    label: 'LiveBench 2.0 数据分析',
+    blurb: 'LiveBench 2.0 数据分析分项：表格整理、统计计算与数据洞察。',
+    category: '知识与推理',
+    priority: 46,
+    homepage: 'https://livebench.ai/',
+  },
   weirdml: {
     label: 'WeirdML',
     blurb: '一批刻意古怪的小型机器学习任务，模型要自己写代码训练并拿到成绩。考的是解决陌生问题的能力。',
@@ -314,6 +335,20 @@ const GENERAL: Record<string, Entry> = {
     category: '智能体',
     priority: 10,
     homepage: 'https://metr.org/',
+  },
+  livebench_v2_long_agentic: {
+    label: 'LiveBench 2.0 长程智能体',
+    blurb: 'LiveBench 2.0 长时程任务：在 Linux 沙盒里自主多轮开发应用或长期运维，交卷后由程序打分。',
+    category: '智能体',
+    priority: 15,
+    homepage: 'https://livebench.ai/',
+  },
+  livebench_v2_browser: {
+    label: 'LiveBench 2.0 浏览器操作',
+    blurb: 'LiveBench 2.0 浏览器操作：在真实浏览器里多步操作网页应用完成任务（纯文本模型无法看图记 0 分）。',
+    category: '智能体',
+    priority: 22,
+    homepage: 'https://livebench.ai/',
   },
   os_world: {
     label: 'OSWorld 操作电脑',
@@ -531,6 +566,13 @@ const GENERAL: Record<string, Entry> = {
     category: '多模态',
     priority: 5,
     homepage: null,
+  },
+  livebench_v2_design: {
+    label: 'LiveBench 2.0 文档设计',
+    blurb: 'LiveBench 2.0 设计分项：制作演示文稿、PDF 与文档，按视觉版式与结构规范打分。',
+    category: '多模态',
+    priority: 15,
+    homepage: 'https://livebench.ai/',
   },
   video_mme: {
     label: '视频理解',

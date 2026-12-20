@@ -42,6 +42,15 @@ export const ENDPOINTS = {
   liveBenchReleasesSource:
     'https://raw.githubusercontent.com/LiveBench/LiveBench/v1/livebench/common.py',
   /**
+   * LiveBench 2.0 官方榜单（长周期智能体基准，Apache-2.0）。
+   * 通过站点的 asset-manifest.json → main.js 自动发现最新 release（YYYYMMDD），
+   * 绝不跨 release 合并——实测相邻版本同模型 Coding 分中位差 14 分、最大 28.7 分。
+   */
+  liveBenchAssetManifest: 'https://livebench.ai/asset-manifest.json',
+  liveBenchSiteRoot: 'https://livebench.ai/',
+  liveBenchV2Table: (release: string) => `https://livebench.ai/data/${release}/table.csv`,
+  liveBenchV2Categories: (release: string) => `https://livebench.ai/data/${release}/categories.json`,
+  /**
    * LMArena 官方榜单数据集（CC-BY 4.0）。走 Hugging Face 的 datasets-server，
    * 它直接返回 JSON，省掉引入 parquet 解析依赖。读的是权利人自己的发布，
    * 不是抓 arena.ai 的站，区别见 sources/lmarena.ts 顶部。
@@ -61,6 +70,12 @@ export const LIVEBENCH_FALLBACK_RELEASES = [
   '2024-06-24', '2024-07-26', '2024-08-31', '2024-11-25', '2025-04-02', '2025-04-25',
   '2025-05-30', '2025-11-25', '2025-12-23', '2026-01-08', '2026-06-25',
 ];
+
+/**
+ * LiveBench 2.0 的 release 兜底清单（YYYYMMDD）。
+ * 正常路径通过 livebench.ai/asset-manifest.json → main.js 自动发现新 release，这里只在解析失败时兜底。
+ */
+export const LIVEBENCH_V2_FALLBACK_RELEASES = ['20261014', '20261025', '20261106', '20261216'];
 
 export const HTTP = {
   timeoutMs: 60_000,

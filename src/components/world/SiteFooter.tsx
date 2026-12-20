@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { BiliNavLink } from '@/components/character/BiliLink';
 import { DEFAULT_LANG, getDict } from '@/lib/i18n';
 import { outbound } from '@/lib/outbound';
 
@@ -29,7 +30,7 @@ const ART_SOURCES = [
 ];
 
 /** 站长与他的其他站点。放在页脚最上面一行，是全站唯一的引流位。站长名链到 B 站主页。 */
-const AUTHOR = { name: '程序员鱼皮', href: 'https://space.bilibili.com/12890453' };
+const AUTHOR = { name: '程序员鱼皮', mid: '12890453' };
 
 /**
  * 开源仓库。
@@ -110,22 +111,21 @@ function ExtLink({ href, children }: { href: string; children: React.ReactNode }
 export function SiteFooter() {
   const dict = getDict(DEFAULT_LANG);
   return (
-    <footer className="relative mt-12 border-t border-white/10 bg-black/40">
+    <footer className="toy-safe-bottom relative mt-12 border-t border-white/10 bg-black/40">
       <div className="mx-auto max-w-6xl px-4 py-5 text-[12px] leading-relaxed text-[var(--color-ghost)] sm:px-8">
         {/*
           站长与他的另外两个站。做成一排像素按钮而不是一行小字：
           这是全站唯一的引流位，得让人看见；但只占一行，不抢正文。
         */}
         <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-white/10 pb-4">
-          <a
-            href={AUTHOR.href}
-            target="_blank"
-            rel="noopener noreferrer"
+          <BiliNavLink
+            type="space"
+            id={AUTHOR.mid}
             className="flex items-center gap-1.5 font-pixel text-[13px] text-[var(--color-parchment)] hover:text-[var(--color-gold)]"
           >
             <FishCrest />
             {dict.footer.author}：{AUTHOR.name}
-          </a>
+          </BiliNavLink>
           <span className="hidden opacity-40 sm:inline">|</span>
           <a
             href={TUTORIAL.href}

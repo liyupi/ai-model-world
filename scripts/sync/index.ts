@@ -138,6 +138,8 @@ async function main(): Promise<number> {
     releaseSource: livebench.releaseSource,
     releasesUsed: livebench.releasesUsed,
     releasesSkipped: livebench.releasesSkipped,
+    v2ReleaseSource: livebench.v2ReleaseSource,
+    v2ReleaseUsed: livebench.v2ReleaseUsed,
     counts: livebench.counts,
     byModel: Object.fromEntries(
       [...livebench.byModel.entries()].sort(([a], [b]) => (a < b ? -1 : 1)),
@@ -276,6 +278,8 @@ async function main(): Promise<number> {
       releaseSource: livebench.releaseSource,
       releasesUsed: livebench.releasesUsed,
       releasesSkipped: livebench.releasesSkipped,
+      v2ReleaseSource: livebench.v2ReleaseSource,
+      v2ReleaseUsed: livebench.v2ReleaseUsed,
       rowsByLeague: livebench.counts,
       ...built.liveBenchMatch,
     },

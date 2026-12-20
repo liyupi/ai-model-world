@@ -40,6 +40,7 @@ import { pickLiteLlmField } from './sources/litellm';
 import {
   categoryAverage,
   parseLiveBenchReleases,
+  parseLiveBenchV2Releases,
   stripLiveBenchEffort,
 } from './sources/livebench';
 import type { EpochAggregate, EpochResult } from './sources/types';
@@ -731,6 +732,17 @@ check(
   ['2024-07-26', '2025-04-25', '2026-06-25'],
 );
 check('上游改写法时返回空数组，交给兜底清单', parseLiveBenchReleases('nothing here'), []);
+check(
+  'LiveBench 2.0 release 数组可从前端 JS 自动抽出',
+  parseLiveBenchV2Releases('const Yt=["20261216","20261014","20261025","20261106"],Jt=Yt;'),
+  ['20261014', '20261025', '20261106', '20261216'],
+);
+check(
+  'LiveBench 2.0 过滤非法日期且忽略单个孤立数字',
+  parseLiveBenchV2Releases('const a=["20261399","20261014"];const b=["20261216"];'),
+  [],
+);
+check('LiveBench 2.0 无数组时返回空数组交给兜底', parseLiveBenchV2Releases('nothing here'), []);
 // CSV 是按 task 的宽表，分组平均要自己算；缺任何一个 task 就不给分——半个分组的平均没有意义。
 check(
   '分组平均',
@@ -1342,11 +1354,48 @@ async function runAsyncChecks(): Promise<void> {
     huggingface: { status: { ok: false, fetchedAt: null }, byModelId: new Map(), counts: {} },
     livebench: {
       status: { ok: true, fetchedAt: null },
-      byModel: new Map(),
-      counts: {},
-      releasesUsed: [],
+      byModel: new Map([
+        [
+          'claude-mythos-5-2',
+          [
+            {
+              league: 'livebench_coding',
+              score: 75,
+              coding: true,
+              release: '2026-06-25',
+              upstreamModel: 'claude-mythos-5-2',
+              sourceUrl: 'https://livebench.ai/#/release/2026-06-25',
+            },
+          ],
+        ],
+        [
+          'claude-mythos-5.2',
+          [
+            {
+              league: 'livebench_v2_coding',
+              score: 79.2,
+              coding: true,
+              release: '2026-12-16',
+              upstreamModel: 'claude-mythos-5.2',
+              sourceUrl: 'https://livebench.ai/#/release/2026-12-16',
+            },
+            {
+              league: 'livebench_v2_long_agentic',
+              score: 82.9,
+              coding: false,
+              release: '2026-12-16',
+              upstreamModel: 'claude-mythos-5.2',
+              sourceUrl: 'https://livebench.ai/#/release/2026-12-16',
+            },
+          ],
+        ],
+      ]),
+      counts: { livebench_coding: 1, livebench_v2_coding: 1, livebench_v2_long_agentic: 1 },
+      releasesUsed: ['2026-06-25'],
       releasesSkipped: [],
       releaseSource: 'test',
+      v2ReleaseUsed: '2026-12-16',
+      v2ReleaseSource: 'test',
     },
     lmarena: {
       scores: [],
@@ -1384,6 +1433,27 @@ async function runAsyncChecks(): Promise<void> {
     vendors: built.vendors,
     benchmarks: built.benchmarks,
   };
+  const mythos = built.models.find((m) => m.id === 'anthropic/claude-mythos-5-2');
+  check(
+    'LiveBench v1 与 2.0 分隔符不同时按 league 合并：coding[] 同时拿到两代编程分',
+    mythos?.coding.map((s) => s.league),
+    ['livebench_v2_coding', 'livebench_coding'],
+  );
+  check(
+    'LiveBench 2.0 非编程维度只进 scores[] 不进 coding[]',
+    mythos?.coding.some((s) => s.league === 'livebench_v2_long_agentic'),
+    false,
+  );
+  check(
+    'LiveBench 2.0 非编程维度完整进入 scores[]',
+    mythos?.scores?.find((s) => s.league === 'livebench_v2_long_agentic')?.score,
+    82.9,
+  );
+  check(
+    'LiveBench 2.0 榜单元信息带上真实 releaseDate',
+    built.benchmarks.find((b) => b.id === 'livebench_v2_coding')?.releaseDate,
+    '2026-12-16',
+  );
   check('跨源改名后的完整快照通过合理性校验（零 slug 冲突）', validateSnapshot(builtSnap, null).failures, []);
 }
 

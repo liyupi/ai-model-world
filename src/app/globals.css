@@ -103,6 +103,12 @@
   --room-w: 222px;
   --room-h: 112px;
   --room-figure: 88px;
+
+  /* B 站 Toy App 全屏沉浸态安全区，由 ToySafeArea 运行时写入；普通网页恒为 0px */
+  --toy-safe-top: 0px;
+  --toy-safe-right: 0px;
+  --toy-safe-bottom: 0px;
+  --toy-safe-left: 0px;
 }
 
 @media (max-width: 640px) {
@@ -173,17 +179,27 @@
     margin-inline: auto;
     width: 100%;
     max-width: 1512px;
-    padding-inline: 1rem;
+    padding-left: max(1rem, var(--toy-safe-left, 0px));
+    padding-right: max(1rem, var(--toy-safe-right, 0px));
   }
   @media (min-width: 640px) {
     .page-shell {
-      padding-inline: 2rem;
+      padding-left: max(2rem, var(--toy-safe-left, 0px));
+      padding-right: max(2rem, var(--toy-safe-right, 0px));
     }
   }
   @media (min-width: 1280px) {
     .page-shell {
-      padding-inline: 3rem;
+      padding-left: max(3rem, var(--toy-safe-left, 0px));
+      padding-right: max(3rem, var(--toy-safe-right, 0px));
     }
+  }
+
+  .toy-safe-top {
+    padding-top: var(--toy-safe-top, 0px);
+  }
+  .toy-safe-bottom {
+    padding-bottom: var(--toy-safe-bottom, 0px);
   }
 
   /*

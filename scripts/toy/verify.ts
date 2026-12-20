@@ -109,7 +109,8 @@ async function fingerprint(scope: Page | Frame): Promise<string> {
 
 async function main() {
   const server = serve();
-  const browser = await chromium.launch();
+  const executablePath = process.env.PLAYWRIGHT_EXECUTABLE_PATH || undefined;
+  const browser = await chromium.launch(executablePath ? { executablePath } : undefined);
 
   // ---------------------------------------------------------------- 水合与资源
   console.log('— 页面水合与资源 —');
@@ -387,6 +388,88 @@ async function main() {
     check(landed, '搜索结果可点进详情', landed ? '' : `落在 ${s.url()}`);
   }
   await s.close();
+
+  // ---------------------------------------------------------------- B 站 Toy SDK 适配
+  console.log('\n— B 站 Toy SDK 适配 —');
+  const sdkPage = await browser.newPage({ viewport: { width: 390, height: 844 } });
+  let sdkRequested = false;
+  await sdkPage.route('**/toy-sdk.js', async (route) => {
+    sdkRequested = true;
+    await route.fulfill({
+      status: 200,
+      contentType: 'application/javascript; charset=utf-8',
+      body: `
+        window.__toyCalls = [];
+        window.__toyListeners = [];
+        window.toy = {
+          getContainerState: function() {
+            return Promise.resolve({ safeArea: { top: 48, right: 0, bottom: 34, left: 0 } });
+          },
+          onContainerChange: function(fn) {
+            window.__toyListeners.push(fn);
+            return function() {};
+          },
+          navigate: function(req) {
+            window.__toyCalls.push(req);
+            return Promise.resolve();
+          }
+        };
+      `,
+    });
+  });
+  await sdkPage.goto(`${BASE}/index.html`, { waitUntil: 'networkidle' });
+  await sdkPage.waitForTimeout(800);
+  check(sdkRequested, 'HTML 已注入官方 toy-sdk.js');
+  const safeMetrics = await sdkPage.evaluate(() => {
+    const root = getComputedStyle(document.documentElement);
+    const header = document.querySelector('header');
+    const footer = document.querySelector('footer');
+    return {
+      varTop: root.getPropertyValue('--toy-safe-top').trim(),
+      varBottom: root.getPropertyValue('--toy-safe-bottom').trim(),
+      headerTop: header ? getComputedStyle(header).paddingTop : '',
+      footerBottom: footer ? getComputedStyle(footer).paddingBottom : '',
+    };
+  });
+  check(
+    safeMetrics.varTop === '48px' && safeMetrics.headerTop === '48px',
+    'safeArea 顶部留白已应用到页头',
+    `${safeMetrics.varTop} / header ${safeMetrics.headerTop}`,
+  );
+  check(
+    safeMetrics.varBottom === '34px' && safeMetrics.footerBottom === '34px',
+    'safeArea 底部留白已应用到页脚',
+    `${safeMetrics.varBottom} / footer ${safeMetrics.footerBottom}`,
+  );
+  const dynamicTop = await sdkPage.evaluate(() => {
+    const list = (window as unknown as { __toyListeners?: Array<(s: unknown) => void> }).__toyListeners ?? [];
+    for (const fn of list) fn({ safeArea: { top: 20, right: 0, bottom: 16, left: 0 } });
+    return getComputedStyle(document.documentElement).getPropertyValue('--toy-safe-top').trim();
+  });
+  check(dynamicTop === '20px', 'onContainerChange 动态更新安全区', dynamicTop);
+  await sdkPage.locator('footer a[href*="space.bilibili.com/12890453"]').first().click();
+  await sdkPage.waitForTimeout(300);
+  const spaceCalls = await sdkPage.evaluate(
+    () => (window as unknown as { __toyCalls?: Array<{ type: string; id: string }> }).__toyCalls ?? [],
+  );
+  check(
+    spaceCalls.some((c) => c.type === 'space' && c.id === '12890453'),
+    '页脚 UP 主空间走 toy.navigate(space)',
+    JSON.stringify(spaceCalls),
+  );
+  await sdkPage.goto(`${BASE}/model/deepseek-deepseek-v4-1-flash/index.html`, { waitUntil: 'networkidle' });
+  await sdkPage.waitForTimeout(800);
+  await sdkPage.locator('a[href*="search.bilibili.com"]').first().click();
+  await sdkPage.waitForTimeout(300);
+  const searchCalls = await sdkPage.evaluate(
+    () => (window as unknown as { __toyCalls?: Array<{ type: string; id: string }> }).__toyCalls ?? [],
+  );
+  check(
+    searchCalls.some((c) => c.type === 'search' && /DeepSeek/i.test(c.id)),
+    '详情页「查看评测视频」走 toy.navigate(search)',
+    JSON.stringify(searchCalls),
+  );
+  await sdkPage.close();
 
   await browser.close();
   if (!process.argv.includes('--keep')) server.close();

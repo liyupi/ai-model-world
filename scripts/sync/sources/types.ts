@@ -306,6 +306,8 @@ export interface HuggingFaceResult {
 export interface LiveBenchScore {
   league: string;
   score: number;
+  /** 是否属于编程维度（true 进 coding[] 与 scores[]；false 仅进 scores[]） */
+  coding: boolean;
   /** 这个分数来自哪个 release，同期内也如实记着，便于人工核对 */
   release: string;
   /** 上游的原始模型名（带 effort 后缀），只用于排查 */
@@ -319,7 +321,10 @@ export interface LiveBenchResult {
   byModel: Map<string, LiveBenchScore[]>;
   counts: Record<string, number>;
   releasesUsed: string[];
-  /** 因题目集换代而不采用的 release */
+  /** 因题目集换代而不采用的 v1 release */
   releasesSkipped: string[];
   releaseSource: string;
+  /** LiveBench 2.0 实际采用的最新单期 release（YYYY-MM-DD）；抓不到时为 null */
+  v2ReleaseUsed: string | null;
+  v2ReleaseSource: string;
 }

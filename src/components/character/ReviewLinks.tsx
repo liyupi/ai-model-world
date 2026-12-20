@@ -1,4 +1,5 @@
 import { CompareButton } from '@/components/compare/CompareButton';
+import { BiliNavLink } from '@/components/character/BiliLink';
 import { getDict, type Lang } from '@/lib/i18n';
 
 /**
@@ -8,11 +9,12 @@ import { getDict, type Lang } from '@/lib/i18n';
 const ARTICLE_URL = 'https://ai.codefather.cn/library/2072330710215032834';
 
 /**
- * B 站搜索页。搜索词由模型名现算，所以新模型上线当天这个按钮就是通的，
+ * B 站搜索词由模型名现算，所以新模型上线当天这个按钮就是通的，
  * 不需要维护「模型 → 视频」的对应表，也不需要抓取、存储任何站外内容。
+ * 在 B 站 Toy 容器内走 `toy.navigate({ type: 'search' })` 原生拉起站内搜索，容器外退回普通网页链接。
  */
-function bilibiliSearch(modelName: string): string {
-  return `https://search.bilibili.com/all?keyword=${encodeURIComponent(`${modelName} 测评`)}`;
+function bilibiliQuery(modelName: string): string {
+  return `${modelName} 测评`;
 }
 
 function PlayIcon() {
@@ -55,16 +57,15 @@ export function ReviewLinks({ modelName, slug, lang }: { modelName: string; slug
     <div className="mt-3 flex flex-wrap gap-2">
       {/* 站内的动作排在两个出站链接前面 */}
       <CompareButton slug={slug} className={cls} />
-      <a
-        href={bilibiliSearch(modelName)}
-        target="_blank"
-        rel="noopener noreferrer"
+      <BiliNavLink
+        type="search"
+        id={bilibiliQuery(modelName)}
         title={dict.reviews.videoHint(modelName)}
         className={cls}
       >
         <PlayIcon />
         {dict.reviews.video}
-      </a>
+      </BiliNavLink>
       <a
         href={ARTICLE_URL}
         target="_blank"

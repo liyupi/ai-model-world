@@ -426,9 +426,13 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
       liveBenchUnmatchedNames.push(slug);
       continue;
     }
-    // 多个上游名字归到同一个模型时（`kimi-k2` 与 `kimi-k2-instruct`），
-    // 先到先得；上游遍历顺序由 Map 插入顺序决定，而那是 release 降序，即优先最新。
-    if (!liveBenchByModelId.has(id)) liveBenchByModelId.set(id, scores);
+    // 多个上游名字归到同一个模型时（例如 v1 的 `claude-opus-5-5` 与 v2 的 `claude-opus-5.5`），
+    // 按 league 去重合并，避免后一个名字覆盖或丢失整个 2.0 维度；同 league 先到先得（优先最新 release）。
+    const merged = liveBenchByModelId.get(id) ?? [];
+    for (const s of scores) {
+      if (!merged.some((e) => e.league === s.league)) merged.push(s);
+    }
+    liveBenchByModelId.set(id, merged);
   }
 
   /** 竞技场分的索引与命中记录，后者用于同步报告里的覆盖统计 */
@@ -757,6 +761,7 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
       });
     }
     for (const entry of liveBenchByModelId.get(c.id) ?? []) {
+      if (!entry.coding) continue;
       pushCoding({
         league: entry.league,
         score: entry.score,
@@ -764,7 +769,7 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
         attribution: 'third-party',
         /*
          * 注意这个分数是管线算出来的：上游 CSV 是按 task 的宽表，
-         * `livebench_coding` 是按 categories 分组取的算术平均，那个数字在上游并不存在。
+         * `livebench_coding` 等是按 categories 分组取的算术平均。
          * 尽管如此仍署名 'livebench' 而不是 'derived'——读者要知道的是
          * 「这来自 LiveBench」，均分是我们的呈现方式而不是另一个数据源。
          * 具体 release 的榜单页由 sourceUrl 承载。
@@ -843,6 +848,17 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
         attribution: 'third-party',
         source: 'epoch.ai',
         // 泛化接入的榜：Source link 列有就写，没有就是 null，不伪造。
+        sourceUrl: entry.sourceUrl,
+      });
+    }
+    for (const entry of liveBenchByModelId.get(c.id) ?? []) {
+      if (entry.coding) continue;
+      pushScore({
+        league: entry.league,
+        score: entry.score,
+        unit: 'pct',
+        attribution: 'third-party',
+        source: 'livebench',
         sourceUrl: entry.sourceUrl,
       });
     }
@@ -1018,21 +1034,24 @@ export async function buildSnapshot(input: BuildInput): Promise<BuildOutput> {
         };
       }
       const unit = leagueUnit.get(league) ?? 'pct';
+      const isLiveBenchV2 = league.startsWith('livebench_v2_');
       const isLiveBench = league.startsWith('livebench_');
       const isArena = league.startsWith('arena_');
       return {
         id: league,
         sourceFile: isArena
           ? 'huggingface.co/datasets/lmarena-ai/leaderboard-dataset'
-          : isLiveBench
-            ? 'livebench.ai/v1/table_<release>.csv'
-            : 'models.dev/models.json#benchmarks[]',
+          : isLiveBenchV2
+            ? 'livebench.ai/data/<release>/table.csv'
+            : isLiveBench
+              ? 'livebench.ai/v1/table_<release>.csv'
+              : 'models.dev/models.json#benchmarks[]',
         scoreColumn: isArena ? 'rating' : isLiveBench ? 'categories 分组均值' : 'score',
         unit,
         // 上游没有元信息就是 null，不拿「百分数满分是 100」这类常识去填——前端按 unit 自己知道。
         randomBaseline: null,
         scoreCeiling: null,
-        releaseDate: null,
+        releaseDate: isLiveBenchV2 ? livebench.v2ReleaseUsed : null,
         supersededBy: null,
         inEci: false,
         models: leagueLanding[league],
