@@ -4173,6 +4173,28 @@
         "sourceUrl": "https://poolside.ai/blog/introducing-laguna-xs-2-1"
       }
     },
+    "prime-intellect/intellect-4": {
+      "deepswe": {
+        "attributionType": "vendor-self-reported",
+        "key": "deepswe",
+        "league": "deepswe",
+        "metric": "%",
+        "rawName": "DeepSWE",
+        "score": 58,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": "%",
+        "rawName": "Terminal-Bench",
+        "score": 81,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+      }
+    },
     "reflection/beam-1.0-501b-a23b": {
       "deepswe": {
         "attributionType": "vendor-self-reported",
@@ -5182,5 +5204,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-20T13:43:52.773Z"
+  "generatedAt": "2026-12-21T01:47:27.568Z"
 }
