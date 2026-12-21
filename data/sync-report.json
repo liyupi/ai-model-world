@@ -3,7 +3,7 @@
   "coding": {
     "_note": "ModelRecord.coding[] 的落地情况。一个赛制一条成绩，跨赛制永不混算。byLeague 是「该赛制覆盖了几个模型」，各赛制之间会重叠（一个模型可以有多条成绩）。flagship 是广场首屏当家门面的命中率——全站覆盖率会被长尾微调模型稀释，首屏才是用户真正看到的东西；without 如实列出仍然没有任何编程成绩的门面。modelsOnlyElo 是只有 WebDev Arena Elo、没有任何百分数成绩的模型：它们能排名，但读不出「解决了几成任务」，前端别把 Elo 塞进百分数的分位池。",
     "byAttribution": {
-      "third-party": 1134,
+      "third-party": 1135,
       "vendor-self-reported": 279
     },
     "byLeague": {
@@ -22,7 +22,7 @@
       "livecodebench": 8,
       "livecodebench_pro": 2,
       "livecodebench_v6": 3,
-      "mirrorcode": 53,
+      "mirrorcode": 54,
       "mle_bench": 2,
       "nl2repo": 17,
       "program_bench": 3,
@@ -43,7 +43,7 @@
     "byUnit": {
       "elo": 136,
       "index": 196,
-      "pct": 1081
+      "pct": 1082
     },
     "flagship": {
       "total": 41,
@@ -178,8 +178,8 @@
       "total": 855
     },
     "capabilities.promptCaching": {
-      "filled": 692,
-      "pct": 80.9,
+      "filled": 695,
+      "pct": 81.3,
       "total": 855
     },
     "capabilities.reasoning": {
@@ -283,18 +283,18 @@
       "total": 855
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 520,
-      "pct": 60.8,
+      "filled": 521,
+      "pct": 60.9,
       "total": 855
     },
     "pricing.inputPerMTok": {
-      "filled": 691,
-      "pct": 80.8,
+      "filled": 694,
+      "pct": 81.2,
       "total": 855
     },
     "pricing.outputPerMTok": {
-      "filled": 681,
-      "pct": 79.6,
+      "filled": 684,
+      "pct": 80,
       "total": 855
     },
     "releaseDate": {
@@ -348,7 +348,7 @@
     "frontier_code": 42,
     "frontier_swe": 27,
     "gso": 36,
-    "mirrorcode": 55,
+    "mirrorcode": 56,
     "terminal_bench_2_0": 197
   },
   "epochFilesSkipped": {
@@ -596,9 +596,9 @@
         "landed": 126,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 184,
+        "rows": 186,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 184,
+        "scored": 186,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1163,12 +1163,12 @@
         "curated": true,
         "file": "mirrorcode.csv",
         "inEci": true,
-        "landed": 53,
+        "landed": 54,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 55,
+        "rows": 56,
         "scoreColumn": "mean_score",
-        "scored": 55,
+        "scored": 56,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1196,9 +1196,9 @@
         "landed": 119,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 166,
+        "rows": 167,
         "scoreColumn": "Best score (across scorers)",
-        "scored": 164,
+        "scored": 165,
         "selfRun": true,
         "supersededBy": null,
         "unit": "pct",
@@ -1961,15 +1961,15 @@
       "contextWindow": 788,
       "maxOutput": 757,
       "modalities": 800,
-      "pricing.inputPerMTok": 651,
-      "pricing.outputPerMTok": 642
+      "pricing.inputPerMTok": 654,
+      "pricing.outputPerMTok": 645
     },
     "before": {
       "contextWindow": 709,
       "maxOutput": 676,
       "modalities": 725,
-      "pricing.inputPerMTok": 528,
-      "pricing.outputPerMTok": 521
+      "pricing.inputPerMTok": 533,
+      "pricing.outputPerMTok": 526
     },
     "bySource": {
       "contextWindow": {
@@ -1992,19 +1992,19 @@
         "vercel-gateway": 13
       },
       "pricing.inputPerMTok": {
-        "litellm": 81,
+        "litellm": 79,
         "openrouter": 30,
         "vercel-gateway": 12
       },
       "pricing.outputPerMTok": {
-        "litellm": 79,
+        "litellm": 77,
         "openrouter": 30,
         "vercel-gateway": 12
       }
     },
     "liveModels": 800
   },
-  "generatedAt": "2026-12-21T01:47:27.568Z",
+  "generatedAt": "2026-12-21T13:41:21.996Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 160,
@@ -2110,7 +2110,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7634 条（对话类 5222 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7636 条（对话类 5222 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2122,11 +2122,11 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 725 条；api.json 330 provider / 10593 条；benchmarks[] 1778 条，已拦截 AA 血缘 199 条，非编程口径跳过 928 条",
+      "note": "models.json 725 条；api.json 330 provider / 10626 条；benchmarks[] 1778 条，已拦截 AA 血缘 199 条，非编程口径跳过 928 条",
       "ok": true
     },
     "openrouter": {
-      "note": "479 条；已剔除 artificial_analysis 223 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "482 条；已剔除 artificial_analysis 225 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
