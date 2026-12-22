@@ -3361,6 +3361,38 @@
         "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1"
       }
     },
+    "moonshotai/kimi-k3.2-flash": {
+      "frontier_swe": {
+        "attributionType": "vendor-self-reported",
+        "key": "frontier_swe",
+        "league": "frontier_swe",
+        "metric": null,
+        "rawName": "FrontierSWE",
+        "score": 46.2,
+        "sourceHost": "kimi.com",
+        "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash"
+      },
+      "swe_marathon": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_marathon",
+        "league": "swe_marathon",
+        "metric": null,
+        "rawName": "SWE-marathon",
+        "score": 48.3,
+        "sourceHost": "kimi.com",
+        "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash"
+      },
+      "terminal_bench": {
+        "attributionType": "vendor-self-reported",
+        "key": "terminal_bench",
+        "league": "terminal_bench",
+        "metric": null,
+        "rawName": "Terminal-Bench",
+        "score": 60.6,
+        "sourceHost": "kimi.com",
+        "sourceUrl": "https://www.kimi.com/blog/kimi-k3-2-flash"
+      }
+    },
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "livecodebench": {
         "attributionType": "vendor-self-reported",
@@ -5216,5 +5248,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-22T01:42:38.071Z"
+  "generatedAt": "2026-12-22T13:41:46.296Z"
 }
