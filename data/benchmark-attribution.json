@@ -2393,6 +2393,18 @@
         "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
       }
     },
+    "kwaipilot/kat-coder-v2.5-dev": {
+      "swe_bench_verified": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_bench_verified",
+        "league": "swe_bench_vendor",
+        "metric": "resolved",
+        "rawName": "SWE-Bench Verified",
+        "score": 69.4,
+        "sourceHost": "huggingface.co",
+        "sourceUrl": "https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev"
+      }
+    },
     "meituan/longcat-2.0": {
       "swe_bench_multilingual": {
         "attributionType": "vendor-self-reported",
@@ -5204,5 +5216,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-21T13:41:21.996Z"
+  "generatedAt": "2026-12-22T01:42:38.071Z"
 }
