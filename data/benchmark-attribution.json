@@ -4529,6 +4529,28 @@
         "sourceUrl": "https://subq.ai/introducing-subq-savant"
       }
     },
+    "subquadratic/subq-savant-1.5": {
+      "frontier_code": {
+        "attributionType": "vendor-self-reported",
+        "key": "frontier_code",
+        "league": "frontier_code",
+        "metric": null,
+        "rawName": "FrontierCode",
+        "score": 31.1,
+        "sourceHost": "subq.ai",
+        "sourceUrl": "https://subq.ai/subq-savant-1-5"
+      },
+      "swe_atlas_codebase_qna": {
+        "attributionType": "vendor-self-reported",
+        "key": "swe_atlas_codebase_qna",
+        "league": "swe_atlas_codebase_qna",
+        "metric": null,
+        "rawName": "SWE-Atlas Codebase QnA",
+        "score": 73.7,
+        "sourceHost": "subq.ai",
+        "sourceUrl": "https://subq.ai/subq-savant-1-5"
+      }
+    },
     "tencent/hy3": {
       "claw_eval": {
         "attributionType": "vendor-self-reported",
@@ -5248,5 +5270,5 @@
       }
     }
   },
-  "generatedAt": "2026-12-22T13:41:46.296Z"
+  "generatedAt": "2026-12-23T01:42:04.180Z"
 }

@@ -39,7 +39,7 @@
     {
       "id": "ale_bench",
       "inEci": false,
-      "models": 173,
+      "models": 174,
       "randomBaseline": null,
       "releaseDate": "2025-06-10",
       "scoreCeiling": null,
@@ -75,7 +75,7 @@
     {
       "id": "arc_agi",
       "inEci": true,
-      "models": 131,
+      "models": 133,
       "randomBaseline": 0,
       "releaseDate": "2019-11-05",
       "scoreCeiling": 98.5,
@@ -87,7 +87,7 @@
     {
       "id": "arc_agi_2",
       "inEci": true,
-      "models": 132,
+      "models": 134,
       "randomBaseline": 0,
       "releaseDate": "2025-03-24",
       "scoreCeiling": 98.5,
@@ -327,7 +327,7 @@
     {
       "id": "critpt_v2",
       "inEci": true,
-      "models": 79,
+      "models": 83,
       "randomBaseline": 0,
       "releaseDate": "2026-10-22",
       "scoreCeiling": 100,
@@ -339,7 +339,7 @@
     {
       "id": "cursorbench",
       "inEci": false,
-      "models": 13,
+      "models": 15,
       "randomBaseline": 0,
       "releaseDate": "2026-03-11",
       "scoreCeiling": 100,
@@ -459,7 +459,7 @@
     {
       "id": "frontier_code",
       "inEci": true,
-      "models": 53,
+      "models": 54,
       "randomBaseline": 0,
       "releaseDate": "2026-06-08",
       "scoreCeiling": 100,
@@ -687,7 +687,7 @@
     {
       "id": "livebench_v2_browser",
       "inEci": false,
-      "models": 34,
+      "models": 35,
       "randomBaseline": null,
       "releaseDate": "2026-12-16",
       "scoreCeiling": null,
@@ -699,7 +699,7 @@
     {
       "id": "livebench_v2_coding",
       "inEci": false,
-      "models": 34,
+      "models": 35,
       "randomBaseline": null,
       "releaseDate": "2026-12-16",
       "scoreCeiling": null,
@@ -711,7 +711,7 @@
     {
       "id": "livebench_v2_data_analysis",
       "inEci": false,
-      "models": 34,
+      "models": 35,
       "randomBaseline": null,
       "releaseDate": "2026-12-16",
       "scoreCeiling": null,
@@ -723,7 +723,7 @@
     {
       "id": "livebench_v2_design",
       "inEci": false,
-      "models": 34,
+      "models": 35,
       "randomBaseline": null,
       "releaseDate": "2026-12-16",
       "scoreCeiling": null,
@@ -735,7 +735,7 @@
     {
       "id": "livebench_v2_long_agentic",
       "inEci": false,
-      "models": 34,
+      "models": 35,
       "randomBaseline": null,
       "releaseDate": "2026-12-16",
       "scoreCeiling": null,
@@ -747,7 +747,7 @@
     {
       "id": "livebench_v2_reasoning",
       "inEci": false,
-      "models": 34,
+      "models": 35,
       "randomBaseline": null,
       "releaseDate": "2026-12-16",
       "scoreCeiling": null,
@@ -759,7 +759,7 @@
     {
       "id": "livebench_v2_research",
       "inEci": false,
-      "models": 34,
+      "models": 35,
       "randomBaseline": null,
       "releaseDate": "2026-12-16",
       "scoreCeiling": null,
@@ -867,7 +867,7 @@
     {
       "id": "mirrorcode",
       "inEci": true,
-      "models": 54,
+      "models": 56,
       "randomBaseline": 0,
       "releaseDate": "2026-06-26",
       "scoreCeiling": 100,
@@ -987,7 +987,7 @@
     {
       "id": "precision_chess",
       "inEci": false,
-      "models": 35,
+      "models": 36,
       "randomBaseline": 0,
       "releaseDate": "2026-12-18",
       "scoreCeiling": 100,
@@ -1047,7 +1047,7 @@
     {
       "id": "simplebench",
       "inEci": true,
-      "models": 132,
+      "models": 134,
       "randomBaseline": 16.67,
       "releaseDate": "2024-10-31",
       "scoreCeiling": 100,
@@ -1131,7 +1131,7 @@
     {
       "id": "swe_atlas_codebase_qna",
       "inEci": false,
-      "models": 14,
+      "models": 15,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1381,7 +1381,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-22T13:41:46.296Z",
+  "generatedAt": "2026-12-23T01:42:04.180Z",
   "models": [
     {
       "benchmarks": {
@@ -5993,7 +5993,7 @@
         "totalB": 32.76
       },
       "pricing": {
-        "cachedInputPerMTok": 0.050113,
+        "cachedInputPerMTok": 0.08,
         "inputPerMTok": 0.14944748,
         "outputPerMTok": 0.59
       },
@@ -7609,8 +7609,8 @@
         "totalB": 81.32
       },
       "pricing": {
-        "cachedInputPerMTok": 0.07,
-        "inputPerMTok": 0.1,
+        "cachedInputPerMTok": 0.059375,
+        "inputPerMTok": 0.09495,
         "outputPerMTok": 1.1
       },
       "provenance": {
@@ -22548,6 +22548,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 18.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "webdev_arena_elo",
           "score": 1494.89,
           "source": "epoch.ai",
@@ -22842,6 +22850,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 18.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "mystery_game_puzzles",
           "score": 22,
           "source": "epoch.ai",
@@ -23039,6 +23055,14 @@
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 18.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
         },
         {
           "attribution": "third-party",
@@ -23349,6 +23373,14 @@
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "minutes"
+        },
+        {
+          "attribution": "third-party",
+          "league": "mirrorcode",
+          "score": 18.89,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
         },
         {
           "attribution": "third-party",
@@ -26306,7 +26338,7 @@
     {
       "benchmarks": {
         "aime": 100,
-        "arc_agi_2": null,
+        "arc_agi_2": 95.42,
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
@@ -26328,6 +26360,14 @@
           "score": 88.5,
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "cursorbench",
+          "score": 63.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cursor.com/cursorbench",
           "unit": "pct"
         }
       ],
@@ -26363,6 +26403,7 @@
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
+        "benchmarks.arc_agi_2": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -26396,10 +26437,42 @@
         },
         {
           "attribution": "third-party",
+          "league": "arc_agi",
+          "score": 98.5,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi_2",
+          "score": 95.42,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "chess_puzzles",
           "score": 80,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 84.86,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "cursorbench",
+          "score": 63.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cursor.com/cursorbench",
           "unit": "pct"
         },
         {
@@ -26470,6 +26543,22 @@
           "attribution": "third-party",
           "league": "mystery_game_puzzles",
           "score": 98,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "precision_chess",
+          "score": 38.83,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simplebench",
+          "score": 93.1,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -29745,7 +29834,7 @@
     {
       "benchmarks": {
         "aime": 100,
-        "arc_agi_2": null,
+        "arc_agi_2": 92.08,
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
@@ -29768,6 +29857,22 @@
           "source": "livebench",
           "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "cursorbench",
+          "score": 58.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cursor.com/cursorbench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 2598.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
         }
       ],
       "contextWindow": 1000000,
@@ -29802,6 +29907,7 @@
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
+        "benchmarks.arc_agi_2": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -29835,10 +29941,50 @@
         },
         {
           "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 2598.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi",
+          "score": 97.5,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi_2",
+          "score": 92.08,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "chess_puzzles",
           "score": 57,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 80.57,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "cursorbench",
+          "score": 58.9,
+          "source": "epoch.ai",
+          "sourceUrl": "https://cursor.com/cursorbench",
           "unit": "pct"
         },
         {
@@ -29909,6 +30055,14 @@
           "attribution": "third-party",
           "league": "mystery_game_puzzles",
           "score": 86,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "simplebench",
+          "score": 88.9,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -42717,8 +42871,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.006,
-        "inputPerMTok": 0.29985,
-        "outputPerMTok": 1.08
+        "inputPerMTok": 0.2907,
+        "outputPerMTok": 1
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -50696,7 +50850,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.15,
         "inputPerMTok": 1.5,
-        "outputPerMTok": 9
+        "outputPerMTok": 7.5
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -54881,6 +55035,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 79.14,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "ebr_bench",
           "score": 60.95,
           "source": "epoch.ai",
@@ -56437,9 +56599,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0375,
-        "inputPerMTok": 0.075,
-        "outputPerMTok": 0.225
+        "cachedInputPerMTok": 0.031875,
+        "inputPerMTok": 0.06375,
+        "outputPerMTok": 0.19125
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -63584,7 +63746,7 @@
       "id": "meta/muse-ember",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 524288,
+      "maxOutput": 943718,
       "modalities": {
         "input": [
           "audio",
@@ -64187,6 +64349,14 @@
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 55.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         }
       ],
       "contextWindow": 1048576,
@@ -64244,6 +64414,14 @@
       "retiredAt": null,
       "scores": [
         {
+          "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 62,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
           "attribution": "vendor-self-reported",
           "league": "deepswe",
           "score": 74.1,
@@ -64258,6 +64436,62 @@
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_browser",
+          "score": 48.4,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_coding",
+          "score": 55.6,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_data_analysis",
+          "score": 77.2,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_design",
+          "score": 66.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_long_agentic",
+          "score": 37,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_reasoning",
+          "score": 86.9,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "livebench_v2_research",
+          "score": 81.3,
+          "source": "livebench",
+          "sourceUrl": "https://livebench.ai/#/release/2026-12-16",
+          "unit": "pct"
         },
         {
           "attribution": "vendor-self-reported",
@@ -81134,7 +81368,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": null,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": true
@@ -81186,16 +81420,17 @@
       "params": {
         "activeB": null,
         "confidence": "estimated",
-        "sizeTier": 1,
-        "sizeTierBasis": "naming",
+        "sizeTier": 2,
+        "sizeTierBasis": "price+naming",
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": null,
-        "outputPerMTok": null
+        "cachedInputPerMTok": 0.006,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 1.2
       },
       "provenance": {
+        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
@@ -81205,6 +81440,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -81903,7 +82141,7 @@
       "firstSeenAt": "2026-12-02T01:52:47.399Z",
       "id": "nvidia/cosmos-reason2-8b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 16384,
       "modalities": {
         "input": [
@@ -81931,6 +82169,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82039,7 +82278,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.1-nemotron-70b-instruct",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -82066,6 +82305,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82109,7 +82349,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -82135,6 +82375,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82175,7 +82416,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.1-nemotron-ultra-253b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -82201,6 +82442,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82241,7 +82483,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.3-nemotron-super-49b-v1",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -82268,6 +82510,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82310,7 +82553,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -82337,6 +82580,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82446,7 +82690,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-nemotron-embed-vl-1b-v2",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 2048,
       "modalities": {
         "input": [
@@ -82473,6 +82717,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82513,7 +82758,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-nemotron-rerank-vl-1b-v2",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -82540,6 +82785,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82645,7 +82891,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-content-safety",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -82671,6 +82917,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82711,7 +82958,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-nano-30b-a3b",
       "knowledgeCutoff": "2025-06-25",
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -82730,8 +82977,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.012,
-        "inputPerMTok": 0.06,
-        "outputPerMTok": 0.24
+        "inputPerMTok": 0.05,
+        "outputPerMTok": 0.2
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -82739,6 +82986,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82748,11 +82996,11 @@
         "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
-        "releaseDate": "openrouter",
-        "releaseDatePrecision": "openrouter",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
       },
-      "releaseDate": "2025-12-14",
+      "releaseDate": "2025-12-15",
       "releaseDatePrecision": "day",
       "retiredAt": null,
       "scores": [],
@@ -82783,7 +83031,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 65536,
       "modalities": {
         "input": [
@@ -82812,6 +83060,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -82870,7 +83119,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "knowledgeCutoff": "2025-06",
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -82888,7 +83137,7 @@
         "totalB": 123.61
       },
       "pricing": {
-        "cachedInputPerMTok": 0.025,
+        "cachedInputPerMTok": 0.0375,
         "inputPerMTok": 0.079125,
         "outputPerMTok": 0.422
       },
@@ -82899,6 +83148,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -83026,7 +83276,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
       "knowledgeCutoff": "2025-09",
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 128000,
       "modalities": {
         "input": [
@@ -83059,6 +83309,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -83325,7 +83576,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3.5-content-safety",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -83353,6 +83604,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -83437,7 +83689,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-3.5-lightning",
       "knowledgeCutoff": "2025-09",
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 262144,
       "modalities": {
         "input": [
@@ -83467,6 +83719,7 @@
         "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -83552,7 +83805,7 @@
       "firstSeenAt": "2026-10-21T13:45:39.854Z",
       "id": "nvidia/nemotron-3.5-super-120b-a12b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -83579,6 +83832,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -83719,7 +83973,7 @@
       "firstSeenAt": "2026-10-15T01:52:08.944Z",
       "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "OpenMDW-1.1",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -83749,6 +84003,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -83816,7 +84071,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-cascade-2-30b-a3b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 32768,
       "modalities": {
         "input": [
@@ -83842,6 +84097,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -83883,7 +84139,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-content-safety-reasoning-4b",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 4096,
       "modalities": {
         "input": [
@@ -83909,6 +84165,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -83949,7 +84206,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-mini-4b-instruct",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 8192,
       "modalities": {
         "input": [
@@ -83975,6 +84232,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -84015,7 +84273,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-nano-12b-v2-vl",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 128000,
       "modalities": {
         "input": [
@@ -84044,6 +84302,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -84087,7 +84346,7 @@
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/nemotron-nano-9b-v2",
       "knowledgeCutoff": "2024-09",
-      "license": null,
+      "license": "LicenseRef-NVIDIA",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -84115,6 +84374,7 @@
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -111389,17 +111649,34 @@
       },
       "capabilities": {
         "promptCaching": true,
-        "reasoning": null,
+        "reasoning": true,
         "structuredOutput": null,
-        "toolCall": null
+        "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_atlas_codebase_qna",
+          "score": 73.7,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "frontier_code",
+          "score": 31.1,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 4194304,
       "firstSeenAt": "2026-12-22T01:42:38.071Z",
       "id": "subquadratic/subq-savant-1.5",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 32768,
+      "maxOutput": 4194304,
       "modalities": {
         "input": [
           "image",
@@ -111410,8 +111687,8 @@
           "text"
         ]
       },
-      "name": "Subq Savant 1.5",
-      "openWeights": null,
+      "name": "SubQ Savant 1.5",
+      "openWeights": false,
       "params": {
         "activeB": null,
         "confidence": "estimated",
@@ -111426,22 +111703,44 @@
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
-        "contextWindow": "openrouter",
-        "maxOutput": "openrouter",
-        "modalities": "openrouter",
-        "name": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "coding": "derived",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "openrouter",
-        "pricing.inputPerMTok": "openrouter",
-        "pricing.outputPerMTok": "openrouter",
-        "releaseDate": "vercel-gateway",
-        "releaseDatePrecision": "vercel-gateway",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-21",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "frontier_code",
+          "score": 31.1,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_atlas_codebase_qna",
+          "score": 73.7,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/subq-savant-1-5",
+          "unit": "pct"
+        }
+      ],
       "slug": "subquadratic-subq-savant-1-5",
       "trainingComputeFlop": null,
       "vendorId": "subquadratic"
@@ -126737,43 +127036,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-22T13:41:46.296Z",
+      "fetchedAt": "2026-12-23T01:42:04.180Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-22T13:41:46.296Z",
+      "fetchedAt": "2026-12-23T01:42:04.180Z",
       "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 10 个；全榜单 83 个；训练算力 362 行；去重后 465 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-22T13:41:46.296Z",
+      "fetchedAt": "2026-12-23T01:42:04.180Z",
       "note": "请求 388 个开源模型，成功 387，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-22T13:41:46.296Z",
-      "note": "7685 条（对话类 5258 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-23T01:42:04.180Z",
+      "note": "7695 条（对话类 5261 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-22T13:41:46.296Z",
+      "fetchedAt": "2026-12-23T01:42:04.180Z",
       "note": "Apache-2.0。v1 采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25），跳过换代前 5 个；2.0 采用最新单期 2026-12-16（来源 livebench.ai/main.js，不跨期合并——相邻期 Coding 中位差 14 分）。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-22T13:41:46.296Z",
+      "fetchedAt": "2026-12-23T01:42:04.180Z",
       "note": "7/7 个分榜，共 369 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-22T13:41:46.296Z",
-      "note": "models.json 734 条；api.json 330 provider / 10741 条；benchmarks[] 1807 条，已拦截 AA 血缘 202 条，非编程口径跳过 950 条",
+      "fetchedAt": "2026-12-23T01:42:04.180Z",
+      "note": "models.json 735 条；api.json 330 provider / 10765 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-22T13:41:46.296Z",
-      "note": "489 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-23T01:42:04.180Z",
+      "note": "487 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -126782,8 +127081,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-22T13:41:46.296Z",
-      "note": "566 条（language 330 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-23T01:42:04.180Z",
+      "note": "570 条（language 332 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
