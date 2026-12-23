@@ -134,8 +134,8 @@
       "total": 866
     },
     "benchmarks.eci": {
-      "filled": 238,
-      "pct": 27.5,
+      "filled": 241,
+      "pct": 27.8,
       "total": 866
     },
     "benchmarks.fiction_live": {
@@ -333,7 +333,7 @@
     "_note": "有分数的 CSV 行数，仅用于确认解析器读到了东西。**不是模型数，不要当覆盖率分母用**，见 epochMatch。",
     "aime": 333,
     "arc_agi_2": 326,
-    "eci": 263,
+    "eci": 266,
     "fiction_live": 40,
     "gpqa_diamond": 351,
     "swe_bench_verified": 35,
@@ -774,12 +774,12 @@
         "curated": true,
         "file": "epoch_capabilities_index/eci_scores.csv",
         "inEci": false,
-        "landed": 238,
+        "landed": 241,
         "multiplier": 1,
         "outOfRange": 0,
-        "rows": 289,
+        "rows": 292,
         "scoreColumn": "eci",
-        "scored": 263,
+        "scored": 266,
         "selfRun": true,
         "supersededBy": null,
         "unit": "index",
@@ -1679,10 +1679,10 @@
         "upstreamRows": 326
       },
       "eci": {
-        "landedModels": 238,
-        "matchedModels": 167,
-        "upstreamModels": 244,
-        "upstreamRows": 263
+        "landedModels": 241,
+        "matchedModels": 170,
+        "upstreamModels": 247,
+        "upstreamRows": 266
       },
       "fiction_live": {
         "landedModels": 46,
@@ -2007,7 +2007,7 @@
     },
     "liveModels": 811
   },
-  "generatedAt": "2026-12-23T01:42:04.180Z",
+  "generatedAt": "2026-12-23T13:42:00.194Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 163,
@@ -2098,13 +2098,7 @@
       "zhipuai/glm-5.3-prime"
     ]
   },
-  "releaseDateConflicts": [
-    {
-      "from": "2025-12-14",
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "to": "2025-12-15"
-    }
-  ],
+  "releaseDateConflicts": [],
   "sources": {
     "derived": {
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
@@ -2119,7 +2113,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7695 条（对话类 5261 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7722 条（对话类 5287 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2127,15 +2121,15 @@
       "ok": true
     },
     "lmarena": {
-      "note": "7/7 个分榜，共 369 条 Arena 分",
+      "note": "7/7 个分榜，共 372 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 735 条；api.json 330 provider / 10765 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "note": "models.json 735 条；api.json 330 provider / 10760 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "note": "487 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "488 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -2150,7 +2144,7 @@
   "trainingCompute": {
     "_note": "ModelRecord.trainingComputeFlop 的落地情况，来源 Epoch model_metadata.csv。闭源模型从不公布参数量，训练算力是唯一有第三方估算的「体型」代理，closedFlagships 数的是 openai / anthropic / google / xai 里有 ECI 的模型。without 如实列出没拿到的闭源旗舰——多数是 Epoch 也没估算，不是匹配问题。",
     "closedFlagships": {
-      "total": 110,
+      "total": 113,
       "withFlop": 11,
       "without": [
         "anthropic/claude-3-5-haiku-20241022",
@@ -2171,12 +2165,14 @@
         "anthropic/claude-opus-4-8",
         "anthropic/claude-opus-5",
         "anthropic/claude-opus-5-5",
+        "anthropic/claude-opus-5-6",
         "anthropic/claude-sonnet-4-20250514",
         "anthropic/claude-sonnet-4-5",
         "anthropic/claude-sonnet-4-5-20250929",
         "anthropic/claude-sonnet-4-6",
         "anthropic/claude-sonnet-5",
         "anthropic/claude-sonnet-5-5",
+        "anthropic/claude-sonnet-5-6",
         "google/gemini-2.0-flash",
         "google/gemini-2.5-flash",
         "google/gemini-2.5-flash-lite",
@@ -2199,6 +2195,7 @@
         "google/gemini-4-carbon",
         "google/gemini-4-hydrogen",
         "google/gemini-4-neon",
+        "google/gemini-helium",
         "google/gemma-4-26b-a4b-it",
         "google/gemma-4-31b-it",
         "openai/gpt-3.5-turbo",
@@ -2259,7 +2256,5 @@
     "withFlop": 97
   },
   "vendorRegistrySource": "src/data/vendor-registry.ts",
-  "warnings": [
-    "1 个已存在模型的发布日期发生变化，已记入 data/sync-report.json 待审"
-  ]
+  "warnings": []
 }
