@@ -78,7 +78,7 @@
         "xiaomi/mimo-v2.6-pro-mopd"
       ]
     },
-    "liveModels": 812,
+    "liveModels": 813,
     "modelsOnlyElo": 31,
     "modelsWithAny": 313
   },
@@ -112,9 +112,9 @@
   "counts": {
     "epochParamStrippedMatches": 4,
     "fromModelsDev": 735,
-    "models": 867,
+    "models": 868,
     "pendingDiscoveries": 86,
-    "promotedDiscoveries": 77,
+    "promotedDiscoveries": 78,
     "quickPromotedDiscoveries": 19,
     "releaseDateOutliersDropped": 24,
     "resurrected": 0,
@@ -125,208 +125,208 @@
   "coverage": {
     "benchmarks.aime": {
       "filled": 232,
-      "pct": 26.8,
-      "total": 867
+      "pct": 26.7,
+      "total": 868
     },
     "benchmarks.arc_agi_2": {
       "filled": 134,
-      "pct": 15.5,
-      "total": 867
+      "pct": 15.4,
+      "total": 868
     },
     "benchmarks.eci": {
       "filled": 241,
       "pct": 27.8,
-      "total": 867
+      "total": 868
     },
     "benchmarks.fiction_live": {
       "filled": 46,
       "pct": 5.3,
-      "total": 867
+      "total": 868
     },
     "benchmarks.gpqa_diamond": {
       "filled": 232,
-      "pct": 26.8,
-      "total": 867
+      "pct": 26.7,
+      "total": 868
     },
     "benchmarks.swe_bench_pro": {
       "filled": 83,
       "pct": 9.6,
-      "total": 867
+      "total": 868
     },
     "benchmarks.swe_bench_vendor": {
       "filled": 47,
       "pct": 5.4,
-      "total": 867
+      "total": 868
     },
     "benchmarks.swe_bench_verified": {
       "filled": 48,
       "pct": 5.5,
-      "total": 867
+      "total": 868
     },
     "benchmarks.webdev_arena_elo": {
       "filled": 138,
       "pct": 15.9,
-      "total": 867
+      "total": 868
     },
     "benchmarks.任一编程信号": {
       "filled": 137,
       "pct": 15.8,
-      "total": 867
+      "total": 868
     },
     "benchmarks.任一编程信号(含 WebDev Arena)": {
       "filled": 196,
       "pct": 22.6,
-      "total": 867
+      "total": 868
     },
     "capabilities.promptCaching": {
-      "filled": 703,
+      "filled": 704,
       "pct": 81.1,
-      "total": 867
+      "total": 868
     },
     "capabilities.reasoning": {
       "filled": 745,
-      "pct": 85.9,
-      "total": 867
+      "pct": 85.8,
+      "total": 868
     },
     "capabilities.structuredOutput": {
       "filled": 1,
       "pct": 0.1,
-      "total": 867
+      "total": 868
     },
     "capabilities.toolCall": {
       "filled": 745,
-      "pct": 85.9,
-      "total": 867
+      "pct": 85.8,
+      "total": 868
     },
     "coding.两条以上赛制": {
       "filled": 266,
-      "pct": 30.7,
-      "total": 867
+      "pct": 30.6,
+      "total": 868
     },
     "coding.任一百分数成绩": {
       "filled": 288,
       "pct": 33.2,
-      "total": 867
+      "total": 868
     },
     "coding.任一编程成绩": {
       "filled": 320,
       "pct": 36.9,
-      "total": 867
+      "total": 868
     },
     "coding.有第三方复核成绩": {
       "filled": 284,
-      "pct": 32.8,
-      "total": 867
+      "pct": 32.7,
+      "total": 868
     },
     "contextWindow": {
-      "filled": 855,
+      "filled": 856,
       "pct": 98.6,
-      "total": 867
+      "total": 868
     },
     "id": {
-      "filled": 867,
+      "filled": 868,
       "pct": 100,
-      "total": 867
+      "total": 868
     },
     "knowledgeCutoff": {
       "filled": 326,
       "pct": 37.6,
-      "total": 867
+      "total": 868
     },
     "license": {
       "filled": 362,
-      "pct": 41.8,
-      "total": 867
+      "pct": 41.7,
+      "total": 868
     },
     "maxOutput": {
-      "filled": 822,
+      "filled": 823,
       "pct": 94.8,
-      "total": 867
+      "total": 868
     },
     "modalities.input": {
-      "filled": 867,
+      "filled": 868,
       "pct": 100,
-      "total": 867
+      "total": 868
     },
     "modalities.output": {
-      "filled": 867,
+      "filled": 868,
       "pct": 100,
-      "total": 867
+      "total": 868
     },
     "name": {
-      "filled": 867,
+      "filled": 868,
       "pct": 100,
-      "total": 867
+      "total": 868
     },
     "openWeights": {
       "filled": 745,
-      "pct": 85.9,
-      "total": 867
+      "pct": 85.8,
+      "total": 868
     },
     "params.activeB": {
       "filled": 45,
       "pct": 5.2,
-      "total": 867
+      "total": 868
     },
     "params.confidence!=unknown": {
-      "filled": 805,
-      "pct": 92.8,
-      "total": 867
+      "filled": 806,
+      "pct": 92.9,
+      "total": 868
     },
     "params.sizeTier": {
-      "filled": 402,
+      "filled": 403,
       "pct": 46.4,
-      "total": 867
+      "total": 868
     },
     "params.totalB": {
       "filled": 403,
-      "pct": 46.5,
-      "total": 867
+      "pct": 46.4,
+      "total": 868
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 527,
+      "filled": 528,
       "pct": 60.8,
-      "total": 867
+      "total": 868
     },
     "pricing.inputPerMTok": {
-      "filled": 702,
+      "filled": 703,
       "pct": 81,
-      "total": 867
+      "total": 868
     },
     "pricing.outputPerMTok": {
-      "filled": 692,
+      "filled": 693,
       "pct": 79.8,
-      "total": 867
+      "total": 868
     },
     "releaseDate": {
-      "filled": 867,
+      "filled": 868,
       "pct": 100,
-      "total": 867
+      "total": 868
     },
     "releaseDatePrecision.day": {
-      "filled": 863,
+      "filled": 864,
       "pct": 99.5,
-      "total": 867
+      "total": 868
     },
     "scores.三条以上榜单": {
       "filled": 337,
-      "pct": 38.9,
-      "total": 867
+      "pct": 38.8,
+      "total": 868
     },
     "scores.任一成绩": {
       "filled": 436,
-      "pct": 50.3,
-      "total": 867
+      "pct": 50.2,
+      "total": 868
     },
     "trainingComputeFlop": {
       "filled": 100,
       "pct": 11.5,
-      "total": 867
+      "total": 868
     },
     "vendorId": {
-      "filled": 867,
+      "filled": 868,
       "pct": 100,
-      "total": 867
+      "total": 868
     }
   },
   "epochBenchmarkRows": {
@@ -1627,7 +1627,7 @@
       }
     },
     "nonEpochLeagues": {
-      "arena_document": 53,
+      "arena_document": 57,
       "arena_image_edit": 17,
       "arena_image_to_video": 7,
       "arena_search": 58,
@@ -1961,11 +1961,11 @@
   "fallbackCoverage": {
     "_note": "models.dev 缺项时的兜底源贡献（存活模型口径）。before 是只认 models.dev 时的覆盖数，after 是兜底之后。仲裁顺序：定价 models.dev → LiteLLM → OpenRouter → Vercel；上下文 / 最大输出 / 模态 models.dev → OpenRouter → Vercel → LiteLLM。LiteLLM 只在第一方 provider 有条目、或所有托管商条目一致时才采信；图像/语音按张按分钟的价一律不折算。OpenRouter 的 benchmarks.* 已整段剔除，兜底只读 pricing / context_length / architecture。",
     "after": {
-      "contextWindow": 800,
-      "maxOutput": 768,
-      "modalities": 812,
-      "pricing.inputPerMTok": 662,
-      "pricing.outputPerMTok": 653
+      "contextWindow": 801,
+      "maxOutput": 769,
+      "modalities": 813,
+      "pricing.inputPerMTok": 663,
+      "pricing.outputPerMTok": 654
     },
     "before": {
       "contextWindow": 719,
@@ -1977,37 +1977,37 @@
     "bySource": {
       "contextWindow": {
         "litellm": 4,
-        "openrouter": 42,
+        "openrouter": 43,
         "vercel-gateway": 35
       },
       "maxOutput": {
         "litellm": 6,
-        "openrouter": 42,
+        "openrouter": 43,
         "vercel-gateway": 35
       },
       "modalities": {
-        "openrouter": 42,
+        "openrouter": 43,
         "vercel-gateway": 35
       },
       "pricing.cachedInputPerMTok": {
         "litellm": 59,
-        "openrouter": 27,
+        "openrouter": 28,
         "vercel-gateway": 14
       },
       "pricing.inputPerMTok": {
         "litellm": 80,
-        "openrouter": 29,
+        "openrouter": 30,
         "vercel-gateway": 13
       },
       "pricing.outputPerMTok": {
         "litellm": 78,
-        "openrouter": 29,
+        "openrouter": 30,
         "vercel-gateway": 13
       }
     },
-    "liveModels": 812
+    "liveModels": 813
   },
-  "generatedAt": "2026-12-24T01:42:49.503Z",
+  "generatedAt": "2026-12-24T13:41:57.113Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 163,
@@ -2113,7 +2113,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7760 条（对话类 5317 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7774 条（对话类 5326 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2121,15 +2121,15 @@
       "ok": true
     },
     "lmarena": {
-      "note": "7/7 个分榜，共 372 条 Arena 分",
+      "note": "7/7 个分榜，共 376 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 735 条；api.json 330 provider / 10776 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "note": "models.json 735 条；api.json 330 provider / 10785 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "note": "489 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "489 条；已剔除 artificial_analysis 228 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -2137,7 +2137,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "note": "574 条（language 333 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "575 条（language 334 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -2251,7 +2251,7 @@
         "xai/grok-4.7"
       ]
     },
-    "liveModels": 812,
+    "liveModels": 813,
     "upstreamRows": 362,
     "withFlop": 97
   },
