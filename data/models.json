@@ -399,7 +399,7 @@
     {
       "id": "ebr_bench",
       "inEci": true,
-      "models": 44,
+      "models": 46,
       "randomBaseline": 0,
       "releaseDate": "2026-07-01",
       "scoreCeiling": 100,
@@ -1095,7 +1095,7 @@
     {
       "id": "spireclimb_sts1_a20_heart",
       "inEci": false,
-      "models": 18,
+      "models": 20,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1347,7 +1347,7 @@
     {
       "id": "weirdml",
       "inEci": true,
-      "models": 151,
+      "models": 150,
       "randomBaseline": 0,
       "releaseDate": "2025-01-16",
       "scoreCeiling": 100,
@@ -1381,7 +1381,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-23T13:42:00.194Z",
+  "generatedAt": "2026-12-24T01:42:49.503Z",
   "models": [
     {
       "benchmarks": {
@@ -21511,9 +21511,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 38,
+          "score": 37.98,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -21788,9 +21788,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 38,
+          "score": 37.98,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -21852,9 +21852,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 38,
+          "score": 37.98,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -22120,9 +22120,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 38,
+          "score": 37.98,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -26478,6 +26478,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "ebr_bench",
+          "score": 100,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "eci",
           "score": 174.7,
           "source": "epoch.ai",
@@ -26576,6 +26584,14 @@
           "attribution": "third-party",
           "league": "simpleqa_verified",
           "score": 89.1,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "spireclimb_sts1_a20_heart",
+          "score": 20,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -29999,6 +30015,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "ebr_bench",
+          "score": 80,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "eci",
           "score": 168.94,
           "source": "epoch.ai",
@@ -30089,6 +30113,14 @@
           "attribution": "third-party",
           "league": "simpleqa_verified",
           "score": 72.4,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "spireclimb_sts1_a20_heart",
+          "score": 8.33,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -35785,7 +35817,7 @@
         {
           "attribution": "third-party",
           "league": "aider_polyglot",
-          "score": 70.2,
+          "score": 74.2,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
@@ -35860,7 +35892,7 @@
         {
           "attribution": "third-party",
           "league": "aider_polyglot",
-          "score": 70.2,
+          "score": 74.2,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
@@ -35940,7 +35972,7 @@
         {
           "attribution": "third-party",
           "league": "dtbench",
-          "score": 62.67,
+          "score": 82.67,
           "source": "epoch.ai",
           "sourceUrl": "https://conceptualreasoning.ai/dtbench",
           "unit": "pct"
@@ -35988,7 +36020,7 @@
         {
           "attribution": "third-party",
           "league": "lmca",
-          "score": 15.24,
+          "score": 24.29,
           "source": "epoch.ai",
           "sourceUrl": "https://conceptualreasoning.ai/lmca",
           "unit": "pct"
@@ -36124,9 +36156,9 @@
         {
           "attribution": "third-party",
           "league": "aider_polyglot",
-          "score": 70.2,
+          "score": 55.1,
           "source": "epoch.ai",
-          "sourceUrl": "https://epoch.ai/benchmarks",
+          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
           "unit": "pct"
         },
         {
@@ -36199,9 +36231,9 @@
         {
           "attribution": "third-party",
           "league": "aider_polyglot",
-          "score": 70.2,
+          "score": 55.1,
           "source": "epoch.ai",
-          "sourceUrl": "https://epoch.ai/benchmarks",
+          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
           "unit": "pct"
         },
         {
@@ -36463,7 +36495,7 @@
         {
           "attribution": "third-party",
           "league": "aider_polyglot",
-          "score": 70.2,
+          "score": 74.2,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
@@ -36538,7 +36570,7 @@
         {
           "attribution": "third-party",
           "league": "aider_polyglot",
-          "score": 70.2,
+          "score": 74.2,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
@@ -37684,8 +37716,8 @@
           "attribution": "third-party",
           "league": "aider_polyglot",
           "score": 74.2,
-          "source": "epoch.ai",
-          "sourceUrl": "https://epoch.ai/benchmarks",
+          "source": "models.dev",
+          "sourceUrl": "https://aider.chat/docs/leaderboards/",
           "unit": "pct"
         }
       ],
@@ -37747,8 +37779,8 @@
           "attribution": "third-party",
           "league": "aider_polyglot",
           "score": 74.2,
-          "source": "epoch.ai",
-          "sourceUrl": "https://epoch.ai/benchmarks",
+          "source": "models.dev",
+          "sourceUrl": "https://aider.chat/docs/leaderboards/",
           "unit": "pct"
         },
         {
@@ -37964,7 +37996,7 @@
         {
           "attribution": "third-party",
           "league": "dtbench",
-          "score": 64.8,
+          "score": 62.67,
           "source": "epoch.ai",
           "sourceUrl": "https://conceptualreasoning.ai/dtbench",
           "unit": "pct"
@@ -38020,7 +38052,7 @@
         {
           "attribution": "third-party",
           "league": "lmca",
-          "score": 15.47,
+          "score": 15.24,
           "source": "epoch.ai",
           "sourceUrl": "https://conceptualreasoning.ai/lmca",
           "unit": "pct"
@@ -38496,7 +38528,7 @@
           "league": "aider_polyglot",
           "score": 74.2,
           "source": "epoch.ai",
-          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -38570,7 +38602,7 @@
           "league": "aider_polyglot",
           "score": 74.2,
           "source": "epoch.ai",
-          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -38990,7 +39022,7 @@
           "league": "aider_polyglot",
           "score": 74.2,
           "source": "epoch.ai",
-          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -39090,7 +39122,7 @@
           "league": "aider_polyglot",
           "score": 74.2,
           "source": "epoch.ai",
-          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -39386,7 +39418,7 @@
           "league": "aider_polyglot",
           "score": 74.2,
           "source": "epoch.ai",
-          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -39476,7 +39508,7 @@
           "league": "aider_polyglot",
           "score": 74.2,
           "source": "epoch.ai",
-          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -39756,7 +39788,7 @@
           "league": "aider_polyglot",
           "score": 74.2,
           "source": "epoch.ai",
-          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -39828,7 +39860,7 @@
           "league": "aider_polyglot",
           "score": 74.2,
           "source": "epoch.ai",
-          "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -43455,9 +43487,9 @@
         "totalB": 557.17
       },
       "pricing": {
-        "cachedInputPerMTok": 0.005,
+        "cachedInputPerMTok": 0.005969,
         "inputPerMTok": 0.24,
-        "outputPerMTok": 0.9
+        "outputPerMTok": 0.96
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -51608,7 +51640,7 @@
       "contextWindow": null,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "google/gemini-3.5-transcribe-live",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2025-01",
       "license": null,
       "maxOutput": null,
       "modalities": {
@@ -51634,6 +51666,7 @@
       "provenance": {
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
@@ -52525,7 +52558,7 @@
       "contextWindow": 1048576,
       "firstSeenAt": "2026-09-05T02:46:55.107Z",
       "id": "google/gemini-3.8-flash",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-03",
       "license": null,
       "maxOutput": 65536,
       "modalities": {
@@ -52565,6 +52598,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -54819,7 +54853,7 @@
       "contextWindow": 1048576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "google/gemini-flash-latest",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-03",
       "license": null,
       "maxOutput": 65536,
       "modalities": {
@@ -54853,6 +54887,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -54981,7 +55016,7 @@
       "contextWindow": 1048576,
       "firstSeenAt": "2026-12-20T04:47:41.603Z",
       "id": "google/gemini-helium",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-03",
       "license": null,
       "maxOutput": 65536,
       "modalities": {
@@ -55019,6 +55054,7 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -55199,7 +55235,7 @@
       "contextWindow": 131072,
       "firstSeenAt": "2026-10-07T02:03:24.986Z",
       "id": "google/gemini-nano-banana-2.1",
-      "knowledgeCutoff": null,
+      "knowledgeCutoff": "2026-03",
       "license": null,
       "maxOutput": 32768,
       "modalities": {
@@ -55233,6 +55269,7 @@
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
+        "knowledgeCutoff": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
@@ -56626,9 +56663,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0375,
-        "inputPerMTok": 0.075,
-        "outputPerMTok": 0.225
+        "cachedInputPerMTok": 0.031875,
+        "inputPerMTok": 0.06375,
+        "outputPerMTok": 0.19125
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -59939,8 +59976,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 3.2,
-        "outputPerMTok": 17.6
+        "inputPerMTok": 4,
+        "outputPerMTok": 22
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -63773,7 +63810,7 @@
       "id": "meta/muse-ember",
       "knowledgeCutoff": null,
       "license": null,
-      "maxOutput": 943718,
+      "maxOutput": 524288,
       "modalities": {
         "input": [
           "audio",
@@ -83321,9 +83358,9 @@
         "totalB": 560.52
       },
       "pricing": {
-        "cachedInputPerMTok": 0.06,
-        "inputPerMTok": 0.3,
-        "outputPerMTok": 1.2
+        "cachedInputPerMTok": 0.1,
+        "inputPerMTok": 0.25,
+        "outputPerMTok": 2
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -96073,14 +96110,6 @@
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
-        },
-        {
-          "attribution": "third-party",
-          "league": "weirdml",
-          "score": 57.44,
-          "source": "epoch.ai",
-          "sourceUrl": null,
-          "unit": "pct"
         }
       ],
       "slug": "openai-gpt-5-4-pro",
@@ -103847,9 +103876,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 18.7,
+          "score": 18.69,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -104103,9 +104132,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 18.7,
+          "score": 18.69,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -104151,9 +104180,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 3.4,
+          "score": 3.37,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -104279,9 +104308,9 @@
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
-          "score": 3.4,
+          "score": 3.37,
           "source": "epoch.ai",
-          "sourceUrl": "https://www.tbench.ai/leaderboard/terminal-bench/2.0",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -115934,6 +115963,70 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": null,
+        "reasoning": null,
+        "structuredOutput": null,
+        "toolCall": null
+      },
+      "coding": [],
+      "contextWindow": 872000,
+      "firstSeenAt": "2026-12-24T01:42:49.503Z",
+      "id": "vercel/auto",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 128000,
+      "modalities": {
+        "input": [
+          "image",
+          "pdf",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Auto",
+      "openWeights": null,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "contextWindow": "vercel-gateway",
+        "maxOutput": "vercel-gateway",
+        "modalities": "vercel-gateway",
+        "name": "derived",
+        "releaseDate": "vercel-gateway",
+        "releaseDatePrecision": "vercel-gateway",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-11-25",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "vercel-auto",
+      "trainingComputeFlop": null,
+      "vendorId": "vercel"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": false,
         "reasoning": true,
         "structuredOutput": null,
@@ -126656,7 +126749,7 @@
       "firstSeenAt": "2026-11-23T13:41:39.652Z",
       "id": "zhipuai/glm-5.4",
       "knowledgeCutoff": null,
-      "license": null,
+      "license": "LicenseRef-GLM",
       "maxOutput": 131072,
       "modalities": {
         "input": [
@@ -126670,13 +126763,11 @@
         ]
       },
       "name": "GLM-5.4",
-      "openWeights": false,
+      "openWeights": true,
       "params": {
         "activeB": null,
-        "confidence": "estimated",
-        "sizeTier": 2,
-        "sizeTierBasis": "price",
-        "totalB": null
+        "confidence": "exact",
+        "totalB": 751.23
       },
       "pricing": {
         "cachedInputPerMTok": 0.29879,
@@ -126692,11 +126783,12 @@
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
         "contextWindow": "models.dev",
+        "license": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
         "name": "models.dev",
         "openWeights": "models.dev",
-        "params.sizeTier": "derived",
+        "params.totalB": "huggingface",
         "pricing.cachedInputPerMTok": "models.dev",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
@@ -127063,43 +127155,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-23T13:42:00.194Z",
+      "fetchedAt": "2026-12-24T01:42:49.503Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-23T13:42:00.194Z",
+      "fetchedAt": "2026-12-24T01:42:49.503Z",
       "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 10 个；全榜单 83 个；训练算力 362 行；去重后 465 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-23T13:42:00.194Z",
-      "note": "请求 388 个开源模型，成功 387，失败 1",
+      "fetchedAt": "2026-12-24T01:42:49.503Z",
+      "note": "请求 389 个开源模型，成功 388，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-23T13:42:00.194Z",
-      "note": "7722 条（对话类 5287 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-24T01:42:49.503Z",
+      "note": "7760 条（对话类 5317 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-23T13:42:00.194Z",
+      "fetchedAt": "2026-12-24T01:42:49.503Z",
       "note": "Apache-2.0。v1 采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25），跳过换代前 5 个；2.0 采用最新单期 2026-12-16（来源 livebench.ai/main.js，不跨期合并——相邻期 Coding 中位差 14 分）。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-23T13:42:00.194Z",
+      "fetchedAt": "2026-12-24T01:42:49.503Z",
       "note": "7/7 个分榜，共 372 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-23T13:42:00.194Z",
-      "note": "models.json 735 条；api.json 330 provider / 10760 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "fetchedAt": "2026-12-24T01:42:49.503Z",
+      "note": "models.json 735 条；api.json 330 provider / 10776 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-23T13:42:00.194Z",
-      "note": "488 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-24T01:42:49.503Z",
+      "note": "489 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -127108,8 +127200,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-23T13:42:00.194Z",
-      "note": "570 条（language 332 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-24T01:42:49.503Z",
+      "note": "574 条（language 333 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -128103,6 +128195,16 @@
       "motif": "sun",
       "name": "Upstage",
       "nameZh": "Upstage"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": "https://github.com",
+      "id": "vercel",
+      "motif": "wanderer",
+      "name": "Vercel AI Gateway",
+      "nameZh": "Vercel AI Gateway"
     },
     {
       "accentColor": "#7c8da6",
