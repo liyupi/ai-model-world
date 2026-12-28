@@ -1381,7 +1381,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-27T13:41:29.702Z",
+  "generatedAt": "2026-12-28T01:42:50.172Z",
   "models": [
     {
       "benchmarks": {
@@ -42939,8 +42939,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.006,
-        "inputPerMTok": 0.24411,
-        "outputPerMTok": 0.9
+        "inputPerMTok": 0.27,
+        "outputPerMTok": 0.96
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -56875,9 +56875,9 @@
         "totalB": 31.27
       },
       "pricing": {
-        "cachedInputPerMTok": 0.034,
-        "inputPerMTok": 0.069,
-        "outputPerMTok": 0.116
+        "cachedInputPerMTok": 0.025,
+        "inputPerMTok": 0.049,
+        "outputPerMTok": 0.082
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -104392,7 +104392,7 @@
         "totalB": 19.11
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03,
+        "cachedInputPerMTok": 0.0275,
         "inputPerMTok": 0.05,
         "outputPerMTok": 0.2
       },
@@ -127465,42 +127465,42 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-27T13:41:29.702Z",
+      "fetchedAt": "2026-12-28T01:42:50.172Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-27T13:41:29.702Z",
+      "fetchedAt": "2026-12-28T01:42:50.172Z",
       "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 10 个；全榜单 83 个；训练算力 362 行；去重后 465 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-27T13:41:29.702Z",
+      "fetchedAt": "2026-12-28T01:42:50.172Z",
       "note": "请求 391 个开源模型，成功 390，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-27T13:41:29.702Z",
-      "note": "7918 条（对话类 5433 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-28T01:42:50.172Z",
+      "note": "7931 条（对话类 5438 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-27T13:41:29.702Z",
+      "fetchedAt": "2026-12-28T01:42:50.172Z",
       "note": "Apache-2.0。v1 采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25），跳过换代前 5 个；2.0 采用最新单期 2026-12-16（来源 livebench.ai/main.js，不跨期合并——相邻期 Coding 中位差 14 分）。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-27T13:41:29.702Z",
+      "fetchedAt": "2026-12-28T01:42:50.172Z",
       "note": "7/7 个分榜，共 376 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-27T13:41:29.702Z",
-      "note": "models.json 737 条；api.json 330 provider / 10871 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "fetchedAt": "2026-12-28T01:42:50.172Z",
+      "note": "models.json 737 条；api.json 330 provider / 10867 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-27T13:41:29.702Z",
+      "fetchedAt": "2026-12-28T01:42:50.172Z",
       "note": "496 条；已剔除 artificial_analysis 234 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -127510,7 +127510,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-27T13:41:29.702Z",
+      "fetchedAt": "2026-12-28T01:42:50.172Z",
       "note": "574 条（language 332 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
