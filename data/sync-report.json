@@ -116,7 +116,7 @@
     "pendingDiscoveries": 84,
     "promotedDiscoveries": 78,
     "quickPromotedDiscoveries": 19,
-    "releaseDateOutliersDropped": 24,
+    "releaseDateOutliersDropped": 23,
     "resurrected": 0,
     "retiredThisRun": 56,
     "retiredTotal": 56,
@@ -284,8 +284,8 @@
       "total": 871
     },
     "pricing.cachedInputPerMTok": {
-      "filled": 531,
-      "pct": 61,
+      "filled": 530,
+      "pct": 60.8,
       "total": 871
     },
     "pricing.inputPerMTok": {
@@ -332,8 +332,8 @@
   "epochBenchmarkRows": {
     "_note": "有分数的 CSV 行数，仅用于确认解析器读到了东西。**不是模型数，不要当覆盖率分母用**，见 epochMatch。",
     "aime": 333,
-    "arc_agi_2": 325,
-    "eci": 266,
+    "arc_agi_2": 329,
+    "eci": 265,
     "fiction_live": 40,
     "gpqa_diamond": 351,
     "swe_bench_verified": 35,
@@ -342,7 +342,7 @@
   "epochCodingRows": {
     "_note": "Epoch zip 里各编程 CSV 有分数的行数。同样是行数不是模型数——同一个模型会因为不同 reasoning effort / 不同 agent 占多行，聚合时取最好成绩。每个榜选了哪一列、量纲怎么判的，逐条写在 scripts/sync/sources/epoch.ts 的 CODING_BENCHMARKS 上。",
     "aider_polyglot": 69,
-    "ale_bench": 138,
+    "ale_bench": 139,
     "algotune": 18,
     "cursorbench": 69,
     "deepswe": 69,
@@ -432,9 +432,9 @@
         "landed": 174,
         "multiplier": 1,
         "outOfRange": 0,
-        "rows": 150,
+        "rows": 151,
         "scoreColumn": "Performance",
-        "scored": 138,
+        "scored": 139,
         "selfRun": false,
         "supersededBy": null,
         "unit": "index",
@@ -462,9 +462,9 @@
         "landed": 84,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 75,
-        "scoreColumn": "Pass@1 score",
-        "scored": 73,
+        "rows": 76,
+        "scoreColumn": "Mean score",
+        "scored": 74,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -477,9 +477,9 @@
         "landed": 133,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 354,
+        "rows": 358,
         "scoreColumn": "Score",
-        "scored": 345,
+        "scored": 349,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -492,9 +492,9 @@
         "landed": 134,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 331,
+        "rows": 335,
         "scoreColumn": "Score",
-        "scored": 325,
+        "scored": 329,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -672,9 +672,9 @@
         "landed": 83,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 164,
+        "rows": 167,
         "scoreColumn": "Accuracy",
-        "scored": 161,
+        "scored": 164,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -744,12 +744,12 @@
         "curated": false,
         "file": "dtbench_external.csv",
         "inEci": true,
-        "landed": 229,
+        "landed": 231,
         "multiplier": 100,
         "outOfRange": 0,
-        "rows": 258,
+        "rows": 266,
         "scoreColumn": "Accuracy",
-        "scored": 255,
+        "scored": 263,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -777,9 +777,9 @@
         "landed": 241,
         "multiplier": 1,
         "outOfRange": 0,
-        "rows": 292,
+        "rows": 291,
         "scoreColumn": "eci",
-        "scored": 266,
+        "scored": 265,
         "selfRun": true,
         "supersededBy": null,
         "unit": "index",
@@ -1089,12 +1089,12 @@
         "curated": false,
         "file": "lmca_external.csv",
         "inEci": true,
-        "landed": 213,
+        "landed": 215,
         "multiplier": 1,
         "outOfRange": 0,
-        "rows": 220,
+        "rows": 228,
         "scoreColumn": "Score",
-        "scored": 218,
+        "scored": 226,
         "selfRun": false,
         "supersededBy": null,
         "unit": "pct",
@@ -1674,15 +1674,15 @@
       },
       "arc_agi_2": {
         "landedModels": 134,
-        "matchedModels": 96,
-        "upstreamModels": 104,
-        "upstreamRows": 325
+        "matchedModels": 97,
+        "upstreamModels": 105,
+        "upstreamRows": 329
       },
       "eci": {
         "landedModels": 241,
         "matchedModels": 170,
         "upstreamModels": 247,
-        "upstreamRows": 266
+        "upstreamRows": 265
       },
       "fiction_live": {
         "landedModels": 46,
@@ -1710,11 +1710,11 @@
       }
     },
     "matchTiers": {
-      "loose": 34,
+      "loose": 33,
       "param-stripped": 4,
-      "strict": 246
+      "strict": 247
     },
-    "matchedEntities": 312,
+    "matchedEntities": 313,
     "unmatchedSamples": [
       {
         "benchmarks": [
@@ -1955,7 +1955,7 @@
         "organization": "DeepSeek"
       }
     ],
-    "upstreamEntities": 465
+    "upstreamEntities": 466
   },
   "failures": [],
   "fallbackCoverage": {
@@ -1971,8 +1971,8 @@
       "contextWindow": 721,
       "maxOutput": 687,
       "modalities": 737,
-      "pricing.inputPerMTok": 542,
-      "pricing.outputPerMTok": 535
+      "pricing.inputPerMTok": 541,
+      "pricing.outputPerMTok": 534
     },
     "bySource": {
       "contextWindow": {
@@ -1990,24 +1990,24 @@
         "vercel-gateway": 36
       },
       "pricing.cachedInputPerMTok": {
-        "litellm": 59,
-        "openrouter": 29,
+        "litellm": 60,
+        "openrouter": 28,
         "vercel-gateway": 13
       },
       "pricing.inputPerMTok": {
-        "litellm": 79,
+        "litellm": 80,
         "openrouter": 30,
         "vercel-gateway": 13
       },
       "pricing.outputPerMTok": {
-        "litellm": 77,
+        "litellm": 78,
         "openrouter": 30,
         "vercel-gateway": 13
       }
     },
     "liveModels": 815
   },
-  "generatedAt": "2026-12-28T13:41:21.400Z",
+  "generatedAt": "2026-12-29T01:49:29.546Z",
   "livebench": {
     "_note": "LiveBench 官方榜（Apache-2.0，本轮调研里许可证最干净的一份）。release 清单优先从上游仓库的 LIVE_BENCH_RELEASES 常量解析，解析失败才用内置兜底清单——写死清单意味着新 release 不会被自动发现，与「发布后无人维护」的承诺相悖。releasesSkipped 里是题目集换代之前的 release，跨那个断点分数不可比（中位差 27.6 分）。",
     "matchedModels": 163,
@@ -2105,7 +2105,7 @@
       "ok": true
     },
     "epoch.ai": {
-      "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 10 个；全榜单 83 个；训练算力 362 行；去重后 465 个模型实体；合规拦截 1 个文件",
+      "note": "ZIP 95 个条目；取到 7/7 个指标；编程赛制 10 个；全榜单 83 个；训练算力 362 行；去重后 466 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
@@ -2113,7 +2113,7 @@
       "ok": true
     },
     "litellm": {
-      "note": "7932 条（对话类 5439 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "note": "7933 条（对话类 5440 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
@@ -2125,7 +2125,7 @@
       "ok": true
     },
     "models.dev": {
-      "note": "models.json 737 条；api.json 330 provider / 10868 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "note": "models.json 737 条；api.json 330 provider / 10880 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
@@ -2137,7 +2137,7 @@
       "ok": true
     },
     "vercel-gateway": {
-      "note": "573 条（language 331 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "note": "575 条（language 331 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
