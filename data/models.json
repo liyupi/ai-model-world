@@ -1083,7 +1083,7 @@
     {
       "id": "spireclimb",
       "inEci": true,
-      "models": 19,
+      "models": 20,
       "randomBaseline": 0,
       "releaseDate": "2026-10-14",
       "scoreCeiling": 100,
@@ -1107,7 +1107,7 @@
     {
       "id": "spireclimb_sts2_a10",
       "inEci": false,
-      "models": 19,
+      "models": 20,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1381,7 +1381,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-30T13:41:42.968Z",
+  "generatedAt": "2026-12-31T01:42:50.730Z",
   "models": [
     {
       "benchmarks": {
@@ -5757,9 +5757,9 @@
         "totalB": 30.53
       },
       "pricing": {
-        "cachedInputPerMTok": 0.1,
+        "cachedInputPerMTok": 0.05,
         "inputPerMTok": 0.1,
-        "outputPerMTok": 0.3165
+        "outputPerMTok": 0.32
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -19620,7 +19620,7 @@
         {
           "attribution": "third-party",
           "league": "spireclimb",
-          "score": 16.17,
+          "score": 17.5,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -19636,7 +19636,7 @@
         {
           "attribution": "third-party",
           "league": "spireclimb_sts2_a10",
-          "score": 17.33,
+          "score": 20,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -26670,8 +26670,24 @@
         },
         {
           "attribution": "third-party",
+          "league": "spireclimb",
+          "score": 32.83,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "spireclimb_sts1_a20_heart",
           "score": 28.33,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "spireclimb_sts2_a10",
+          "score": 37.33,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -42249,7 +42265,7 @@
         "totalB": 1623.5
       },
       "pricing": {
-        "cachedInputPerMTok": 0.044906,
+        "cachedInputPerMTok": 0.044,
         "inputPerMTok": 1.32,
         "outputPerMTok": 3.96
       },
@@ -56976,9 +56992,9 @@
         "totalB": 31.27
       },
       "pricing": {
-        "cachedInputPerMTok": 0.031,
-        "inputPerMTok": 0.061,
-        "outputPerMTok": 0.103
+        "cachedInputPerMTok": 0.044,
+        "inputPerMTok": 0.087,
+        "outputPerMTok": 0.146
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -70229,7 +70245,7 @@
       "params": {
         "activeB": null,
         "confidence": "exact",
-        "totalB": 206.56
+        "totalB": 413.12
       },
       "pricing": {
         "cachedInputPerMTok": 0.015,
@@ -73698,7 +73714,7 @@
         "webdev_arena_elo": 1229.52
       },
       "capabilities": {
-        "promptCaching": true,
+        "promptCaching": false,
         "reasoning": false,
         "structuredOutput": null,
         "toolCall": true
@@ -73744,7 +73760,7 @@
         "totalB": 122.61
       },
       "pricing": {
-        "cachedInputPerMTok": 0.2,
+        "cachedInputPerMTok": null,
         "inputPerMTok": 2,
         "outputPerMTok": 6
       },
@@ -73765,9 +73781,8 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
-        "pricing.cachedInputPerMTok": "models.dev",
-        "pricing.inputPerMTok": "models.dev",
-        "pricing.outputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "litellm",
+        "pricing.outputPerMTok": "litellm",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "scores": "derived",
@@ -107153,6 +107168,73 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": null,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-31T01:42:50.730Z",
+      "id": "paperinstruments/ultramarine-1.5-flash",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ultramarine 1.5 Flash",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": null,
+        "outputPerMTok": null
+      },
+      "provenance": {
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-17",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "paperinstruments-ultramarine-1-5-flash",
+      "trainingComputeFlop": null,
+      "vendorId": "paperinstruments"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
@@ -110276,6 +110358,77 @@
       "slug": "sakana-sakana-namazu",
       "trainingComputeFlop": null,
       "vendorId": "sakana"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": false,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 32768,
+      "firstSeenAt": "2026-12-31T01:42:50.730Z",
+      "id": "salesforce/sov-omni-1-mini",
+      "knowledgeCutoff": null,
+      "license": "Apache-2.0",
+      "maxOutput": 32768,
+      "modalities": {
+        "input": [
+          "audio",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "SOV-Omni-1-Mini",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "exact",
+        "totalB": 31.39
+      },
+      "pricing": {
+        "cachedInputPerMTok": null,
+        "inputPerMTok": 0.2,
+        "outputPerMTok": 0.4
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "huggingface",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.totalB": "huggingface",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-03",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "salesforce-sov-omni-1-mini",
+      "trainingComputeFlop": null,
+      "vendorId": "salesforce"
     },
     {
       "benchmarks": {
@@ -127678,42 +127831,42 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-30T13:41:42.968Z",
+      "fetchedAt": "2026-12-31T01:42:50.730Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-30T13:41:42.968Z",
+      "fetchedAt": "2026-12-31T01:42:50.730Z",
       "note": "ZIP 96 个条目；取到 7/7 个指标；编程赛制 10 个；全榜单 83 个；训练算力 362 行；去重后 467 个模型实体；合规拦截 3 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-30T13:41:42.968Z",
-      "note": "请求 392 个开源模型，成功 391，失败 1",
+      "fetchedAt": "2026-12-31T01:42:50.730Z",
+      "note": "请求 394 个开源模型，成功 393，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-30T13:41:42.968Z",
-      "note": "7946 条（对话类 5445 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-31T01:42:50.730Z",
+      "note": "7953 条（对话类 5449 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-30T13:41:42.968Z",
+      "fetchedAt": "2026-12-31T01:42:50.730Z",
       "note": "Apache-2.0。v1 采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25），跳过换代前 5 个；2.0 采用最新单期 2026-12-16（来源 livebench.ai/main.js，不跨期合并——相邻期 Coding 中位差 14 分）。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-30T13:41:42.968Z",
+      "fetchedAt": "2026-12-31T01:42:50.730Z",
       "note": "7/7 个分榜，共 377 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-30T13:41:42.968Z",
-      "note": "models.json 738 条；api.json 330 provider / 10890 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
+      "fetchedAt": "2026-12-31T01:42:50.730Z",
+      "note": "models.json 740 条；api.json 330 provider / 10895 条；benchmarks[] 1814 条，已拦截 AA 血缘 205 条，非编程口径跳过 952 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-30T13:41:42.968Z",
+      "fetchedAt": "2026-12-31T01:42:50.730Z",
       "note": "491 条；已剔除 artificial_analysis 234 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
@@ -127723,8 +127876,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-30T13:41:42.968Z",
-      "note": "574 条（language 331 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-31T01:42:50.730Z",
+      "note": "572 条（language 331 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -128518,6 +128671,16 @@
       "motif": "fish",
       "name": "Sakana AI",
       "nameZh": "Sakana AI"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": null,
+      "id": "salesforce",
+      "motif": "wanderer",
+      "name": "Salesforce",
+      "nameZh": "Salesforce"
     },
     {
       "accentColor": "#7c8da6",
